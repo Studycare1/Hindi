@@ -9,7 +9,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'पुस्तक' जातिवाचक संज्ञा है।"
   },
-  {
+{
     id: 2,
     chapter: "Grammar: संज्ञा",
     question: "'कुर्सी' शब्द कौन सा संज्ञा है?",
@@ -17,7 +17,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'कुर्सी' जातिवाचक संज्ञा है।"
   },
-  {
+{
     id: 3,
     chapter: "Grammar: संज्ञा",
     question: "'रक्षाबंधन' कौन संज्ञा है?",
@@ -25,7 +25,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'रक्षाबंधन' जातिवाचक संज्ञा है।"
   },
-  {
+{
     id: 4,
     chapter: "Grammar: संज्ञा",
     question: "'दीवाली' शब्द कौन सा संज्ञा है?",
@@ -33,7 +33,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'दीवाली' जातिवाचक संज्ञा है।"
   },
-  {
+{
     id: 5,
     chapter: "Grammar: संज्ञा",
     question: "'संसार' शब्द कौन सा संज्ञा है?",
@@ -41,7 +41,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'संसार' जातिवाचक संज्ञा है।"
   },
-  {
+{
     id: 6,
     chapter: "Grammar: संज्ञा",
     question: "'विद्यालय' शब्द कौन सा संज्ञा है—",
@@ -49,7 +49,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'विद्यालय' जातिवाचक संज्ञा है।"
   },
-  {
+{
     id: 7,
     chapter: "Grammar: संज्ञा",
     question: "निम्न में से द्रव्यवाचक संज्ञा कौन है?",
@@ -57,7 +57,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'पानी' द्रव्यवाचक संज्ञा है।"
   },
-  {
+{
     id: 8,
     chapter: "Grammar: संज्ञा",
     question: "'तोता' शब्द कौन संज्ञा है?",
@@ -65,7 +65,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'तोता' जातिवाचक संज्ञा है।"
   },
-  {
+{
     id: 9,
     chapter: "Grammar: संज्ञा",
     question: "'दया' शब्द कौन संज्ञा है?",
@@ -73,7 +73,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'दया' भाववाचक संज्ञा है।"
   },
-  {
+{
     id: 10,
     chapter: "Grammar: संज्ञा",
     question: "'ताँबा' शब्द कौन संज्ञा है?",
@@ -81,7 +81,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'ताँबा' द्रव्यवाचक संज्ञा है।"
   },
-  {
+{
     id: 11,
     chapter: "Grammar: संज्ञा",
     question: "'राज्यपाल' शब्द कौन सा संज्ञा है?",
@@ -89,7 +89,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'राज्यपाल' जातिवाचक संज्ञा है।"
   },
-  {
+{
     id: 12,
     chapter: "Grammar: संज्ञा",
     question: "'सूरदास' शब्द कौन संज्ञा है?",
@@ -97,7 +97,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'सूरदास' व्यक्तिवाचक संज्ञा है।"
   },
-  {
+{
     id: 13,
     chapter: "Grammar: संज्ञा",
     question: "'मानवता' शब्द कौन संज्ञा है?",
@@ -105,7 +105,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'मानवता' भाववाचक संज्ञा है।"
   },
-  {
+{
     id: 14,
     chapter: "Grammar: संज्ञा",
     question: "'हीरा' शब्द कौन संज्ञा है?",
@@ -113,7 +113,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'हीरा' द्रव्यवाचक संज्ञा है।"
   },
-  {
+{
     id: 15,
     chapter: "Grammar: संज्ञा",
     question: "'भारतीय' शब्द कौन संज्ञा है?",
@@ -121,7 +121,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'भारतीय' जातिवाचक संज्ञा है।"
   },
-  {
+{
     id: 16,
     chapter: "Grammar: संज्ञा",
     question: "'सभा' शब्द कौन संज्ञा है?",
@@ -129,7 +129,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'सभा' समूहवाचक संज्ञा है।"
   },
-  {
+{
     id: 17,
     chapter: "Grammar: संज्ञा",
     question: "अर्थ के आधार पर संज्ञा के कितने भेद हैं?",
@@ -137,7 +137,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "अर्थ के आधार पर संज्ञा के पाँच भेद हैं।"
   },
-  {
+{
     id: 18,
     chapter: "Grammar: संज्ञा",
     question: "'गंगा' (नदी) शब्द किस संज्ञा का उदाहरण है?",
@@ -145,7 +145,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'गंगा' व्यक्तिवाचक संज्ञा है।"
   },
-  {
+{
     id: 19,
     chapter: "Grammar: सर्वनाम",
     question: "'तुम्हें क्या चाहिए' सर्वनाम है",
@@ -153,7 +153,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'क्या' प्रश्नवाचक सर्वनाम है।"
   },
-  {
+{
     id: 20,
     chapter: "Grammar: सर्वनाम",
     question: "वह कौन है, जो पढ़ा रहा है—किस सर्वनाम का उदाहरण है?",
@@ -161,7 +161,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'जो' संबंधवाचक सर्वनाम है।"
   },
-  {
+{
     id: 21,
     chapter: "Grammar: सर्वनाम",
     question: "'मुझे पाँच छात्रवृत्ति मिलती थी'—सर्वनाम है",
@@ -169,7 +169,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'मुझे' पुरुषवाचक सर्वनाम है।"
   },
-  {
+{
     id: 22,
     chapter: "Grammar: सर्वनाम",
     question: "'रोटी मत खाओ, क्योंकि वह जली है'—कौन सर्वनाम है?",
@@ -177,7 +177,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'वह' निश्चयवाचक सर्वनाम है।"
   },
-  {
+{
     id: 23,
     chapter: "Grammar: सर्वनाम",
     question: "'हम ऐसा क्यों नहीं कर सकते?'—कौन सर्वनाम है?",
@@ -185,7 +185,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'क्यों' प्रश्नवाचक सर्वनाम है।"
   },
-  {
+{
     id: 24,
     chapter: "Grammar: सर्वनाम",
     question: "हिन्दी में कुल कितने सर्वनाम हैं?",
@@ -193,7 +193,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "हिन्दी में कुल आठ सर्वनाम हैं।"
   },
-  {
+{
     id: 25,
     chapter: "Grammar: सर्वनाम",
     question: "'वह कौन है, जो वहाँ सो रहा है'—किस सर्वनाम का उदाहरण है?",
@@ -201,7 +201,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'जो' संबंधवाचक सर्वनाम है।"
   },
-  {
+{
     id: 26,
     chapter: "Grammar: सर्वनाम",
     question: "'वह कौन है जो कल आया था'—किस सर्वनाम का उदाहरण है?",
@@ -209,7 +209,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'जो' संबंधवाचक सर्वनाम है।"
   },
-  {
+{
     id: 27,
     chapter: "Grammar: सर्वनाम",
     question: "'कौन खा रहा है?'—किस सर्वनाम का उदाहरण है?",
@@ -217,7 +217,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'कौन' प्रश्नवाचक सर्वनाम है।"
   },
-  {
+{
     id: 28,
     chapter: "Grammar: विशेषण",
     question: "'आलस' का विशेषण है",
@@ -225,7 +225,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'आलसी' विशेषण है।"
   },
-  {
+{
     id: 29,
     chapter: "Grammar: विशेषण",
     question: "'ऊँच' शब्द का विशेषण है",
@@ -233,7 +233,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'ऊँचा' विशेषण है।"
   },
-  {
+{
     id: 30,
     chapter: "Grammar: विशेषण",
     question: "'नमक' शब्द का विशेषण है",
@@ -241,7 +241,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'नमकीन' विशेषण है।"
   },
-  {
+{
     id: 31,
     chapter: "Grammar: विशेषण",
     question: "'समाज' शब्द का विशेषण है",
@@ -249,7 +249,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'सामाजिक' विशेषण है।"
   },
-  {
+{
     id: 32,
     chapter: "Grammar: विशेषण",
     question: "'प्रेम' शब्द का विशेषण है",
@@ -257,7 +257,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'प्रेमी' विशेषण है।"
   },
-  {
+{
     id: 33,
     chapter: "Grammar: विशेषण",
     question: "'जाति' शब्द का विशेषण है",
@@ -265,7 +265,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'जातीय' विशेषण है।"
   },
-  {
+{
     id: 34,
     chapter: "Grammar: विशेषण",
     question: "निम्न में सार्वनामिक विशेषण है",
@@ -273,7 +273,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'ऐसा' सार्वनामिक विशेषण है।"
   },
-  {
+{
     id: 35,
     chapter: "Grammar: विशेषण",
     question: "निम्न में 'सार्वनामिक विशेषण' का उदाहरण कौन है?",
@@ -281,7 +281,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'कौन' सार्वनामिक विशेषण है।"
   },
-  {
+{
     id: 36,
     chapter: "Grammar: विशेषण",
     question: "'बीस किलो चावल' कौन विशेषण है?",
@@ -289,7 +289,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'बीस किलो' परिमाण बोधक विशेषण है।"
   },
-  {
+{
     id: 37,
     chapter: "Grammar: विशेषण",
     question: "'अजय' शब्द का विशेषण है—",
@@ -297,7 +297,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'अजित' विशेषण है।"
   },
-  {
+{
     id: 38,
     chapter: "Grammar: विशेषण",
     question: "'करुणा' शब्द का विशेषण क्या होगा?",
@@ -305,7 +305,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'कारुणिक' विशेषण है।"
   },
-  {
+{
     id: 39,
     chapter: "Grammar: विशेषण",
     question: "'स्वर्ण' शब्द का विशेषण क्या होगा?",
@@ -313,7 +313,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'स्वर्णिम' विशेषण है।"
   },
-  {
+{
     id: 40,
     chapter: "Grammar: विशेषण",
     question: "'दिन' शब्द का विशेषण क्या होगा?",
@@ -321,7 +321,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'दैनिक' विशेषण है।"
   },
-  {
+{
     id: 41,
     chapter: "Grammar: विशेषण",
     question: "'आत्म' शब्द का विशेषण क्या होगा?",
@@ -329,7 +329,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'आत्मिक' विशेषण है।"
   },
-  {
+{
     id: 42,
     chapter: "Grammar: विशेषण",
     question: "'नाटक' शब्द का विशेषण क्या है?",
@@ -337,7 +337,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'नाटकीय' विशेषण है।"
   },
-  {
+{
     id: 43,
     chapter: "Grammar: विशेषण",
     question: "'मुझे सिर भर दूध चाहिए'—इस वाक्य में 'सिर भर' किस विशेषण का उदाहरण है?",
@@ -345,7 +345,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'सिर भर' परिमाणबोधक विशेषण है।"
   },
-  {
+{
     id: 44,
     chapter: "Grammar: विशेषण",
     question: "'मामा' शब्द का विशेषण क्या है?",
@@ -353,7 +353,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'ममेरा' विशेषण है।"
   },
-  {
+{
     id: 45,
     chapter: "Grammar: कारक",
     question: "'वह कुल्हाड़ी से वृक्ष काटता है'—कारक है",
@@ -361,7 +361,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'से' करण कारक है।"
   },
-  {
+{
     id: 46,
     chapter: "Grammar: कारक",
     question: "निम्न में 'संबोधन कारक' का विभक्ति चिह्न कौन है?",
@@ -369,7 +369,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'अरे' संबोधन कारक का चिह्न है।"
   },
-  {
+{
     id: 47,
     chapter: "Grammar: कारक",
     question: "'शीला ने सावित्री को जी भर कोसा'—किस कारक का उदाहरण है?",
@@ -377,7 +377,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'को' संप्रदान कारक है।"
   },
-  {
+{
     id: 48,
     chapter: "Grammar: कारक",
     question: "'वह घर से बाहर आया'—किस कारक का उदाहरण है?",
@@ -385,7 +385,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'से' अपादान कारक है।"
   },
-  {
+{
     id: 49,
     chapter: "Grammar: कारक",
     question: "'कौआ पेड़ पर बैठा है'—किस कारक का उदाहरण है?",
@@ -393,7 +393,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'पर' अधिकरण कारक है।"
   },
-  {
+{
     id: 50,
     chapter: "Grammar: कारक",
     question: "'हे भगवान! इस गरीब को रक्षा कर'—किस कारक का उदाहरण है?",
@@ -401,7 +401,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'हे भगवान' संबोधन कारक है।"
   },
-  {
+{
     id: 51,
     chapter: "Grammar: कारक",
     question: "'कारक' के कितने भेद हैं?",
@@ -409,7 +409,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "कारक के आठ भेद हैं।"
   },
-  {
+{
     id: 52,
     chapter: "Grammar: कारक",
     question: "'कबूतर छत पर बैठा है'—किस कारक का उदाहरण है?",
@@ -417,7 +417,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'पर' अधिकरण कारक है।"
   },
-  {
+{
     id: 53,
     chapter: "Grammar: कारक",
     question: "'बच्चे घर में हैं'—किस कारक का उदाहरण है?",
@@ -425,7 +425,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'में' अधिकरण कारक है।"
   },
-  {
+{
     id: 54,
     chapter: "Grammar: कारक",
     question: "'हिमालय से गंगा निकलती है'—किस कारक का उदाहरण है?",
@@ -433,7 +433,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'से' अपादान कारक है।"
   },
-  {
+{
     id: 55,
     chapter: "Grammar: कारक",
     question: "'वर्षा के लिए मेघ चाहिए'—किस कारक का उदाहरण है?",
@@ -441,7 +441,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'के लिए' संप्रदान कारक है।"
   },
-  {
+{
     id: 56,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'रवीन्द्र' का संधि-विच्छेद है—",
@@ -449,7 +449,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'रवीन्द्र' = रवि + इंद्र।"
   },
-  {
+{
     id: 57,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'मन्वंतर' का संधि-विच्छेद है—",
@@ -457,7 +457,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'मन्वंतर' = मनु + अंतर।"
   },
-  {
+{
     id: 58,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'षड्दर्शन' का संधि-विच्छेद है—",
@@ -465,7 +465,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'षड्दर्शन' = षट् + दर्शन।"
   },
-  {
+{
     id: 59,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'जगदम्बा' का संधि-विच्छेद है—",
@@ -473,7 +473,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'जगदम्बा' = जगत् + अम्बा।"
   },
-  {
+{
     id: 60,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'महेश' का संधि-विच्छेद है—",
@@ -481,7 +481,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'महेश' = महा + ईश।"
   },
-  {
+{
     id: 61,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'सदाचार' का संधि-विच्छेद है—",
@@ -489,7 +489,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'सदाचार' = सत् + आचार।"
   },
-  {
+{
     id: 62,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'तपोबल' का संधि-विच्छेद है—",
@@ -497,7 +497,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'तपोबल' = तपः + बल।"
   },
-  {
+{
     id: 63,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'राजेन्द्र' का संधि-विच्छेद है—",
@@ -505,7 +505,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'राजेन्द्र' = राजा + इन्द्र।"
   },
-  {
+{
     id: 64,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'सज्जन' का संधि-विच्छेद है—",
@@ -513,7 +513,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'सज्जन' = सम् + जन।"
   },
-  {
+{
     id: 65,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'उच्चारण' शब्द का संधि-विच्छेद है—",
@@ -521,7 +521,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'उच्चारण' = उत् + चारण।"
   },
-  {
+{
     id: 66,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'निश्चय' का संधि-विच्छेद है—",
@@ -529,7 +529,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'निश्चय' = निः + चय।"
   },
-  {
+{
     id: 67,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'अन्याय' का संधि-विच्छेद है—",
@@ -537,7 +537,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'अन्याय' = अ + न्याय।"
   },
-  {
+{
     id: 68,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'निराधार' शब्द का संधि-विच्छेद क्या है?",
@@ -545,7 +545,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'निराधार' = निः + आधार।"
   },
-  {
+{
     id: 69,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'यथेष्ट' शब्द का संधि-विच्छेद है—",
@@ -553,7 +553,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'यथेष्ट' = यथा + इष्ट।"
   },
-  {
+{
     id: 70,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'सूक्ति' का संधि-विच्छेद क्या है?",
@@ -561,7 +561,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'सूक्ति' = सु + उक्ति।"
   },
-  {
+{
     id: 71,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'प्रातः काल' शब्द का संधि-विच्छेद है—",
@@ -569,7 +569,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'प्रातः काल' = प्रातः + काल।"
   },
-  {
+{
     id: 72,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'सत्याग्रह' शब्द का संधि-विच्छेद है—",
@@ -577,7 +577,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'सत्याग्रह' = सत् + आग्रह।"
   },
-  {
+{
     id: 73,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'महोत्सव' शब्द का संधि-विच्छेद है—",
@@ -585,7 +585,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'महोत्सव' = महा + उत्सव।"
   },
-  {
+{
     id: 74,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'निरोग' शब्द का संधि-विच्छेद है—",
@@ -593,7 +593,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'निरोग' = निः + रोग।"
   },
-  {
+{
     id: 75,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'वार्तालाप' शब्द का संधि-विच्छेद क्या है?",
@@ -601,7 +601,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'वार्तालाप' = वार्ता + आलाप।"
   },
-  {
+{
     id: 76,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'ग्रहणीय' शब्द का संधि-विच्छेद क्या है?",
@@ -609,7 +609,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'ग्रहणीय' = ग्रहण + ईय।"
   },
-  {
+{
     id: 77,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'गुरुत्वाकर्षण' शब्द का संधि-विच्छेद क्या है?",
@@ -617,7 +617,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'गुरुत्वाकर्षण' = गुरुत्व + आकर्षण।"
   },
-  {
+{
     id: 78,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'हितैषी' शब्द का संधि-विच्छेद क्या है?",
@@ -625,7 +625,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'हितैषी' = हित + ऐषी।"
   },
-  {
+{
     id: 79,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'नायक' शब्द का संधि-विच्छेद क्या है?",
@@ -633,7 +633,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'नायक' = नि + अक।"
   },
-  {
+{
     id: 80,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'उदगम' शब्द का संधि-विच्छेद क्या है?",
@@ -641,7 +641,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'उदगम' = उत् + गम।"
   },
-  {
+{
     id: 81,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'हितैषी' शब्द का संधि-विच्छेद क्या है?",
@@ -649,7 +649,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'हितैषी' = हित + ऐषी।"
   },
-  {
+{
     id: 82,
     chapter: "Grammar: संधि-विच्छेद",
     question: "'सदैव' शब्द का संधि-विच्छेद क्या है?",
@@ -657,7 +657,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'सदैव' = सदा + एव।"
   },
-  {
+{
     id: 83,
     chapter: "Grammar: लिंग निर्णय",
     question: "'आम' शब्द है",
@@ -665,7 +665,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'आम' पुल्लिंग है।"
   },
-  {
+{
     id: 84,
     chapter: "Grammar: लिंग निर्णय",
     question: "'भवन' शब्द है",
@@ -673,7 +673,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'भवन' पुल्लिंग है।"
   },
-  {
+{
     id: 85,
     chapter: "Grammar: लिंग निर्णय",
     question: "'नदी' शब्द है",
@@ -681,7 +681,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'नदी' स्त्रीलिंग है।"
   },
-  {
+{
     id: 86,
     chapter: "Grammar: लिंग निर्णय",
     question: "'विवाह' शब्द है",
@@ -689,7 +689,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'विवाह' पुल्लिंग है।"
   },
-  {
+{
     id: 87,
     chapter: "Grammar: लिंग निर्णय",
     question: "'कवि' शब्द का स्त्रीलिंग रूप है",
@@ -697,7 +697,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'कवि' का स्त्रीलिंग रूप 'कवयित्री' है।"
   },
-  {
+{
     id: 88,
     chapter: "Grammar: लिंग निर्णय",
     question: "'गुस्सा' शब्द है",
@@ -705,7 +705,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'गुस्सा' पुल्लिंग है।"
   },
-  {
+{
     id: 89,
     chapter: "Grammar: लिंग निर्णय",
     question: "'अनुपम' शब्द है",
@@ -713,7 +713,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'अनुपम' पुल्लिंग है।"
   },
-  {
+{
     id: 90,
     chapter: "Grammar: लिंग निर्णय",
     question: "'मनीविद' शब्द कौन लिंग है?",
@@ -721,7 +721,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "उत्तर कुंजी के अनुसार 'मनीविद' स्त्रीलिंग है।"
   },
-  {
+{
     id: 91,
     chapter: "Grammar: लिंग निर्णय",
     question: "'सेना' शब्द है",
@@ -729,7 +729,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'सेना' स्त्रीलिंग है।"
   },
-  {
+{
     id: 92,
     chapter: "Grammar: लिंग निर्णय",
     question: "'अंदरख' शब्द है",
@@ -737,7 +737,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "उत्तर कुंजी के अनुसार 'अंदरख' स्त्रीलिंग है।"
   },
-  {
+{
     id: 93,
     chapter: "Grammar: लिंग निर्णय",
     question: "'धर्म' शब्द है",
@@ -745,7 +745,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'धर्म' पुल्लिंग है।"
   },
-  {
+{
     id: 94,
     chapter: "Grammar: लिंग निर्णय",
     question: "'गुड़' शब्द कौन लिंग है—",
@@ -761,7 +761,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'गगनचुम्बी' तत्पुरुष समास है।"
   },
-  {
+{
     id: 96,
     chapter: "Grammar: समास",
     question: "'यथाशक्ति' कौन-सा समास है?",
@@ -769,7 +769,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'यथाशक्ति' अव्ययीभाव समास है।"
   },
-  {
+{
     id: 97,
     chapter: "Grammar: समास",
     question: "'जी-जान' कौन-सा समास है?",
@@ -777,7 +777,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'जी-जान' द्वंद्व समास है।"
   },
-  {
+{
     id: 98,
     chapter: "Grammar: समास",
     question: "'पंच पात्र' कौन-सा समास है?",
@@ -785,7 +785,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'पंच पात्र' द्विगु समास है।"
   },
-  {
+{
     id: 99,
     chapter: "Grammar: समास",
     question: "'चन्द्रमुखी' कौन-सा समास है?",
@@ -793,7 +793,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'चन्द्रमुखी' बहुव्रीहि समास है।"
   },
-  {
+{
     id: 100,
     chapter: "Grammar: समास",
     question: "'लाभदायक' कौन-सा समास है?",
@@ -801,7 +801,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'लाभदायक' तत्पुरुष समास है।"
   },
-  {
+{
     id: 101,
     chapter: "Grammar: समास",
     question: "'वचनग्रह' कौन-सा समास है?",
@@ -809,7 +809,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'वचनग्रह' तत्पुरुष समास है।"
   },
-  {
+{
     id: 102,
     chapter: "Grammar: समास",
     question: "'कमल नयन' कौन-सा समास है?",
@@ -817,7 +817,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'कमल नयन' कर्मधारय समास है।"
   },
-  {
+{
     id: 103,
     chapter: "Grammar: समास",
     question: "'नीलाम्बर' कौन-सा समास है?",
@@ -825,7 +825,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'नीलाम्बर' बहुव्रीहि समास है।"
   },
-  {
+{
     id: 104,
     chapter: "Grammar: समास",
     question: "'विद्यार्थी' कौन-सा समास है?",
@@ -833,7 +833,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'विद्यार्थी' तत्पुरुष समास है।"
   },
-  {
+{
     id: 105,
     chapter: "Grammar: समास",
     question: "'यथासमय' समास है",
@@ -841,7 +841,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'यथासमय' अव्ययीभाव समास है।"
   },
-  {
+{
     id: 106,
     chapter: "Grammar: समास",
     question: "'प्रतिदिन' शब्द कौन-सा समास है?",
@@ -849,7 +849,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'प्रतिदिन' अव्ययीभाव समास है।"
   },
-  {
+{
     id: 107,
     chapter: "Grammar: समास",
     question: "'अनादर' शब्द कौन-सा समास है?",
@@ -857,7 +857,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'अनादर' अव्ययीभाव समास है।"
   },
-  {
+{
     id: 108,
     chapter: "Grammar: समास",
     question: "'त्रिलोक' शब्द कौन समास है?",
@@ -865,7 +865,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'त्रिलोक' द्विगु समास है।"
   },
-  {
+{
     id: 109,
     chapter: "Grammar: समास",
     question: "'शिवालय' शब्द कौन समास है?",
@@ -873,7 +873,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'शिवालय' तत्पुरुष समास है।"
   },
-  {
+{
     id: 110,
     chapter: "Grammar: समास",
     question: "'नवयुवक' शब्द कौन समास है?",
@@ -881,7 +881,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'नवयुवक' कर्मधारय समास है।"
   },
-  {
+{
     id: 111,
     chapter: "Grammar: समास",
     question: "'तीर्थयात्रा' शब्द कौन समास है?",
@@ -889,7 +889,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'तीर्थयात्रा' तत्पुरुष समास है।"
   },
-  {
+{
     id: 112,
     chapter: "Grammar: समास",
     question: "'नीलगाय' शब्द कौन समास है?",
@@ -897,7 +897,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'नीलगाय' कर्मधारय समास है।"
   },
-  {
+{
     id: 113,
     chapter: "Grammar: समास",
     question: "'यथासंभव' शब्द कौन समास है?",
@@ -905,7 +905,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'यथासंभव' अव्ययीभाव समास है।"
   },
-  {
+{
     id: 114,
     chapter: "Grammar: समास",
     question: "दो पदों का योग किसमें होता है?",
@@ -913,7 +913,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "दो पदों का योग समास में होता है।"
   },
-  {
+{
     id: 115,
     chapter: "Grammar: समास",
     question: "'विद्याधर' शब्द कौन समास है?",
@@ -921,7 +921,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'विद्याधर' तत्पुरुष समास है।"
   },
-  {
+{
     id: 116,
     chapter: "Grammar: समास",
     question: "'कविश्रेष्ठ' शब्द कौन समास है?",
@@ -929,7 +929,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'कविश्रेष्ठ' कर्मधारय समास है।"
   },
-  {
+{
     id: 117,
     chapter: "Grammar: समास",
     question: "'चक्रपाणि' शब्द कौन समास है?",
@@ -937,7 +937,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'चक्रपाणि' बहुव्रीहि समास है।"
   },
-  {
+{
     id: 118,
     chapter: "Grammar: समास",
     question: "'अजान्म' शब्द कौन समास है?",
@@ -945,7 +945,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'अजान्म' अव्ययीभाव समास है।"
   },
-  {
+{
     id: 119,
     chapter: "Grammar: समास",
     question: "'हाथ-पैर' शब्द कौन समास है?",
@@ -953,7 +953,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'हाथ-पैर' द्वंद्व समास है।"
   },
-  {
+{
     id: 120,
     chapter: "Grammar: समास",
     question: "'देशभक्ति' शब्द कौन समास है?",
@@ -961,7 +961,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'देशभक्ति' तत्पुरुष समास है।"
   },
-  {
+{
     id: 121,
     chapter: "Grammar: समास",
     question: "'नील-पीत' शब्द कौन समास है?",
@@ -969,7 +969,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'नील-पीत' द्वंद्व समास है।"
   },
-  {
+{
     id: 122,
     chapter: "Grammar: समास",
     question: "'पंच-प्राण' शब्द कौन समास है?",
@@ -977,7 +977,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'पंच-प्राण' द्विगु समास है।"
   },
-  {
+{
     id: 123,
     chapter: "Grammar: समास",
     question: "'चौपाया' शब्द कौन समास है?",
@@ -985,7 +985,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'चौपाया' बहुव्रीहि समास है।"
   },
-  {
+{
     id: 124,
     chapter: "Grammar: समास",
     question: "'महायुद्ध' शब्द में कौन समास है?",
@@ -993,7 +993,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'महायुद्ध' कर्मधारय समास है।"
   },
-  {
+{
     id: 125,
     chapter: "Grammar: समास",
     question: "'यथामति' शब्द का अर्थ क्या है?",
@@ -1001,7 +1001,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'यथामति' का अर्थ बुद्धि के अनुसार है।"
   },
-  {
+{
     id: 126,
     chapter: "Grammar: समास",
     question: "'त्रिभुवन' शब्द कौन समास का उदाहरण है?",
@@ -1009,7 +1009,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'त्रिभुवन' द्विगु समास है।"
   },
-  {
+{
     id: 127,
     chapter: "Grammar: प्रत्यय",
     question: "'प्रकाशित' में कौन-सा प्रत्यय है?",
@@ -1017,7 +1017,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'प्रकाशित' में 'इत' प्रत्यय है।"
   },
-  {
+{
     id: 128,
     chapter: "Grammar: प्रत्यय",
     question: "'बुढ़ापन' में कौन-सा प्रत्यय है?",
@@ -1025,7 +1025,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'बुढ़ापन' में 'पन' प्रत्यय है।"
   },
-  {
+{
     id: 129,
     chapter: "Grammar: प्रत्यय",
     question: "'दर्शनीय' शब्द में प्रत्यय है",
@@ -1033,7 +1033,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'दर्शनीय' में 'ईय' प्रत्यय है।"
   },
-  {
+{
     id: 130,
     chapter: "Grammar: प्रत्यय",
     question: "'पढ़ाई' शब्द में कौन-सा प्रत्यय है?",
@@ -1041,7 +1041,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'पढ़ाई' में 'आई' प्रत्यय है।"
   },
-  {
+{
     id: 131,
     chapter: "Grammar: प्रत्यय",
     question: "'विभागीय' शब्द में प्रत्यय है?",
@@ -1049,7 +1049,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'विभागीय' में 'ईय' प्रत्यय है।"
   },
-  {
+{
     id: 132,
     chapter: "Grammar: प्रत्यय",
     question: "'पढ़नेवाला' शब्द में प्रत्यय है",
@@ -1057,7 +1057,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'पढ़नेवाला' में 'वाला' प्रत्यय है।"
   },
-  {
+{
     id: 133,
     chapter: "Grammar: प्रत्यय",
     question: "'हास्यास्पद' शब्द में प्रत्यय है",
@@ -1065,7 +1065,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'हास्यास्पद' में 'यस्पद' प्रत्यय है।"
   },
-  {
+{
     id: 134,
     chapter: "Grammar: प्रत्यय",
     question: "'कौरव' शब्द में प्रत्यय है",
@@ -1073,7 +1073,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'कौरव' में 'अ' प्रत्यय है।"
   },
-  {
+{
     id: 135,
     chapter: "Grammar: प्रत्यय",
     question: "'शक्ति' शब्द में प्रत्यय है—",
@@ -1081,7 +1081,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'शक्ति' में 'क्ति' प्रत्यय है।"
   },
-  {
+{
     id: 136,
     chapter: "Grammar: प्रत्यय",
     question: "'मिलनशील' शब्द में प्रत्यय है—",
@@ -1089,7 +1089,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'मिलनशील' में 'शील' प्रत्यय है।"
   },
-  {
+{
     id: 137,
     chapter: "Grammar: प्रत्यय",
     question: "'नकलची' शब्द में प्रत्यय क्या है?",
@@ -1097,7 +1097,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'नकलची' में 'ची' प्रत्यय है।"
   },
-  {
+{
     id: 138,
     chapter: "Grammar: प्रत्यय",
     question: "'सड़का' शब्द में प्रत्यय है?",
@@ -1105,7 +1105,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'सड़का' में 'आ' प्रत्यय है।"
   },
-  {
+{
     id: 139,
     chapter: "Grammar: प्रत्यय",
     question: "'चरेरा' शब्द में प्रत्यय है?",
@@ -1113,7 +1113,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'चरेरा' में 'एरा' प्रत्यय है।"
   },
-  {
+{
     id: 140,
     chapter: "Grammar: प्रत्यय",
     question: "'टिकाऊ' शब्द में प्रत्यय है?",
@@ -1121,7 +1121,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'टिकाऊ' में 'आऊ' प्रत्यय है।"
   },
-  {
+{
     id: 141,
     chapter: "Grammar: प्रत्यय",
     question: "'चढ़ता' शब्द में प्रत्यय है?",
@@ -1129,7 +1129,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'चढ़ता' में 'ता' प्रत्यय है।"
   },
-  {
+{
     id: 142,
     chapter: "Grammar: प्रत्यय",
     question: "'ममेरा' शब्द में प्रत्यय है?",
@@ -1137,7 +1137,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'ममेरा' में 'एरा' प्रत्यय है।"
   },
-  {
+{
     id: 143,
     chapter: "Grammar: प्रत्यय",
     question: "'पूछिया' शब्द में प्रत्यय है?",
@@ -1145,7 +1145,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'पूछिया' में 'इया' प्रत्यय है।"
   },
-  {
+{
     id: 144,
     chapter: "Grammar: प्रत्यय",
     question: "'मुखड़ा' शब्द में प्रत्यय है?",
@@ -1153,7 +1153,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'मुखड़ा' में 'ड़ा' प्रत्यय है।"
   },
-  {
+{
     id: 145,
     chapter: "Grammar: प्रत्यय",
     question: "'शत्रुता' शब्द में प्रत्यय है?",
@@ -1161,7 +1161,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'शत्रुता' में 'ता' प्रत्यय है।"
   },
-  {
+{
     id: 146,
     chapter: "Grammar: उपसर्ग",
     question: "'भरपेट' में कौन-सा उपसर्ग है?",
@@ -1169,7 +1169,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'भरपेट' में 'भर' उपसर्ग है।"
   },
-  {
+{
     id: 147,
     chapter: "Grammar: उपसर्ग",
     question: "'पुनर्जन्म' में कौन-सा उपसर्ग है?",
@@ -1177,7 +1177,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'पुनर्जन्म' में 'पुनः' उपसर्ग है।"
   },
-  {
+{
     id: 148,
     chapter: "Grammar: उपसर्ग",
     question: "'प्रत्येक' में कौन-सा उपसर्ग है?",
@@ -1185,7 +1185,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'प्रत्येक' में 'प्रति' उपसर्ग है।"
   },
-  {
+{
     id: 149,
     chapter: "Grammar: उपसर्ग",
     question: "'दुर्जन' में कौन-सा उपसर्ग है?",
@@ -1193,7 +1193,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'दुर्जन' में 'दुर्' उपसर्ग है।"
   },
-  {
+{
     id: 150,
     chapter: "Grammar: उपसर्ग",
     question: "'निर्वाह' शब्द में उपसर्ग है",
@@ -1201,7 +1201,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'निर्वाह' में 'निर' उपसर्ग है।"
   },
-  {
+{
     id: 151,
     chapter: "Grammar: उपसर्ग",
     question: "'बेईमान' शब्द में उपसर्ग है",
@@ -1209,7 +1209,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'बेईमान' में 'बे' उपसर्ग है।"
   },
-  {
+{
     id: 152,
     chapter: "Grammar: उपसर्ग",
     question: "'निडर' शब्द में उपसर्ग है",
@@ -1217,7 +1217,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'निडर' में 'नि' उपसर्ग है।"
   },
-  {
+{
     id: 153,
     chapter: "Grammar: उपसर्ग",
     question: "'उपकार' शब्द में उपसर्ग है",
@@ -1225,7 +1225,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'उपकार' में 'उप' उपसर्ग है।"
   },
-  {
+{
     id: 154,
     chapter: "Grammar: उपसर्ग",
     question: "'निर्भय' शब्द में उपसर्ग है—",
@@ -1233,7 +1233,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'निर्भय' में 'निर' उपसर्ग है।"
   },
-  {
+{
     id: 155,
     chapter: "Grammar: उपसर्ग",
     question: "'उपहार' शब्द में उपसर्ग क्या है?",
@@ -1241,7 +1241,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'उपहार' में 'उप' उपसर्ग है।"
   },
-  {
+{
     id: 156,
     chapter: "Grammar: उपसर्ग",
     question: "'पराकाष्ठा' शब्द में उपसर्ग क्या है?",
@@ -1249,7 +1249,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'पराकाष्ठा' में 'परा' उपसर्ग है।"
   },
-  {
+{
     id: 157,
     chapter: "Grammar: उपसर्ग",
     question: "'निराशा' शब्द में उपसर्ग क्या है?",
@@ -1257,7 +1257,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'निराशा' में 'निर' उपसर्ग है।"
   },
-  {
+{
     id: 158,
     chapter: "Grammar: उपसर्ग",
     question: "'दुर्बल' शब्द में उपसर्ग क्या है?",
@@ -1265,7 +1265,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'दुर्बल' में 'दुर्' उपसर्ग है।"
   },
-  {
+{
     id: 159,
     chapter: "Grammar: उपसर्ग",
     question: "'अध्यक्ष' शब्द में उपसर्ग क्या है?",
@@ -1273,7 +1273,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'अध्यक्ष' में 'अधि' उपसर्ग है।"
   },
-  {
+{
     id: 160,
     chapter: "Grammar: उपसर्ग",
     question: "'अवगुण' शब्द में उपसर्ग क्या है?",
@@ -1281,7 +1281,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'अवगुण' में 'अव' उपसर्ग है।"
   },
-  {
+{
     id: 161,
     chapter: "Grammar: उपसर्ग",
     question: "'संग्रह' शब्द में उपसर्ग है?",
@@ -1289,7 +1289,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'संग्रह' में 'सम्' उपसर्ग है।"
   },
-  {
+{
     id: 162,
     chapter: "Grammar: उपसर्ग",
     question: "'अनुकूल' शब्द में उपसर्ग क्या है?",
@@ -1297,7 +1297,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'अनुकूल' में 'अनु' उपसर्ग है।"
   },
-  {
+{
     id: 163,
     chapter: "Grammar: मुहावरे",
     question: "'अंटी मारना' मुहावरे का अर्थ है—",
@@ -1305,7 +1305,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'अंटी मारना' का अर्थ चाल चलना है।"
   },
-  {
+{
     id: 164,
     chapter: "Grammar: मुहावरे",
     question: "'ईंट से ईंट बजाना' मुहावरे का अर्थ है—",
@@ -1313,7 +1313,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'ईंट से ईंट बजाना' का अर्थ विनाश करना है।"
   },
-  {
+{
     id: 165,
     chapter: "Grammar: मुहावरे",
     question: "'खिल्ली उड़ाना' मुहावरे का अर्थ है—",
@@ -1321,7 +1321,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'खिल्ली उड़ाना' का अर्थ व्यंग्य करना है।"
   },
-  {
+{
     id: 166,
     chapter: "Grammar: मुहावरे",
     question: "'दाने-दाने को तरसना' मुहावरे का अर्थ क्या है?",
@@ -1329,7 +1329,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'दाने-दाने को तरसना' का अर्थ भुखमरी की स्थिति है।"
   },
-  {
+{
     id: 167,
     chapter: "Grammar: मुहावरे",
     question: "'नाक कटना' मुहावरे का अर्थ है—",
@@ -1337,7 +1337,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'नाक कटना' का अर्थ अपमानित होना है।"
   },
-  {
+{
     id: 168,
     chapter: "Grammar: मुहावरे",
     question: "'सब्जबाग दिखाना' मुहावरे का अर्थ है—",
@@ -1345,7 +1345,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'सब्जबाग दिखाना' का अर्थ लालच देना है।"
   },
-  {
+{
     id: 169,
     chapter: "Grammar: मुहावरे",
     question: "'गाल बजाना' मुहावरे का अर्थ है—",
@@ -1353,7 +1353,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'गाल बजाना' का अर्थ डींग हाँकना है।"
   },
-  {
+{
     id: 170,
     chapter: "Grammar: मुहावरे",
     question: "'अंधे की लकड़ी' मुहावरे का अर्थ है",
@@ -1361,7 +1361,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'अंधे की लकड़ी' का अर्थ एकमात्र सहारा है।"
   },
-  {
+{
     id: 171,
     chapter: "Grammar: मुहावरे",
     question: "'काठ मारना' मुहावरे का अर्थ है",
@@ -1369,7 +1369,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'काठ मारना' का अर्थ स्तब्ध रहना है।"
   },
-  {
+{
     id: 172,
     chapter: "Grammar: मुहावरे",
     question: "'ईद का चाँद होना' मुहावरे का अर्थ है",
@@ -1377,7 +1377,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'ईद का चाँद होना' का अर्थ बहुत दिनों पर दिखना है।"
   },
-  {
+{
     id: 173,
     chapter: "Grammar: मुहावरे",
     question: "'गाला छूटना' मुहावरे का अर्थ है",
@@ -1385,7 +1385,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'गाला छूटना' का अर्थ पिंड छूटना है।"
   },
-  {
+{
     id: 174,
     chapter: "Grammar: मुहावरे",
     question: "'खून-पसीना एक करना' मुहावरे का अर्थ है",
@@ -1393,7 +1393,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'खून-पसीना एक करना' का अर्थ कठिन परिश्रम करना है।"
   },
-  {
+{
     id: 175,
     chapter: "Grammar: मुहावरे",
     question: "'गुलर का फूल होना' मुहावरे का अर्थ है",
@@ -1401,7 +1401,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'गुलर का फूल होना' का अर्थ लापता होना है।"
   },
-  {
+{
     id: 176,
     chapter: "Grammar: मुहावरे",
     question: "'बात बनाना' मुहावरे का अर्थ क्या है?",
@@ -1409,7 +1409,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'बात बनाना' का अर्थ बहस छिड़ना है।"
   },
-  {
+{
     id: 177,
     chapter: "Grammar: मुहावरे",
     question: "'घर का न घाट का'—मुहावरे का अर्थ क्या है?",
@@ -1417,7 +1417,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'घर का न घाट का' का अर्थ कहीं का नहीं है।"
   },
-  {
+{
     id: 178,
     chapter: "Grammar: मुहावरे",
     question: "'पीठ दिखाना' मुहावरे का अर्थ क्या है?",
@@ -1425,7 +1425,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'पीठ दिखाना' का अर्थ हारकर भाग जाना है।"
   },
-  {
+{
     id: 179,
     chapter: "Grammar: मुहावरे",
     question: "'लाल-पीला होना' मुहावरे का अर्थ क्या है?",
@@ -1433,7 +1433,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'लाल-पीला होना' का अर्थ क्रोध करना है।"
   },
-  {
+{
     id: 180,
     chapter: "Grammar: मुहावरे",
     question: "'हाँथ के तवे चाटना' मुहावरे का अर्थ क्या है?",
@@ -1441,7 +1441,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'हाँथ के तवे चाटना' का अर्थ कठिन परिश्रम करना है।"
   },
-  {
+{
     id: 181,
     chapter: "Grammar: मुहावरे",
     question: "'कौड़ी तोड़ मँगाना' मुहावरे का अर्थ क्या है?",
@@ -1449,7 +1449,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'कौड़ी तोड़ मँगाना' का अर्थ बहुत अधिक रुपये खर्च करना है।"
   },
-  {
+{
     id: 182,
     chapter: "Grammar: मुहावरे",
     question: "'हाथ का मैल होना'—मुहावरे का अर्थ क्या है?",
@@ -1457,7 +1457,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'हाथ का मैल होना' का अर्थ कौड़ी जैसा होना है।"
   },
-  {
+{
     id: 183,
     chapter: "Grammar: पर्यायवाची शब्द",
     question: "'अमृत' का पर्यायवाची है—",
@@ -1465,7 +1465,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'अमृत' का पर्यायवाची सुधा है।"
   },
-  {
+{
     id: 184,
     chapter: "Grammar: पर्यायवाची शब्द",
     question: "'अरि' का पर्यायवाची है—",
@@ -1473,7 +1473,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'अरि' का पर्यायवाची दुश्मन है।"
   },
-  {
+{
     id: 185,
     chapter: "Grammar: पर्यायवाची शब्द",
     question: "'सुन्दर' का पर्यायवाची शब्द है—",
@@ -1481,7 +1481,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'सुन्दर' का पर्यायवाची मनोहर है।"
   },
-  {
+{
     id: 186,
     chapter: "Grammar: पर्यायवाची शब्द",
     question: "'कमल' का पर्यायवाची शब्द है—",
@@ -1489,7 +1489,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'कमल' का पर्यायवाची सरोज है।"
   },
-  {
+{
     id: 187,
     chapter: "Grammar: पर्यायवाची शब्द",
     question: "'कमल' का पर्यायवाची है",
@@ -1497,7 +1497,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'कमल' का पर्यायवाची जलज है।"
   },
-  {
+{
     id: 188,
     chapter: "Grammar: पर्यायवाची शब्द",
     question: "'घर' शब्द का पर्यायवाची है",
@@ -1505,7 +1505,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'घर' का पर्यायवाची निकेतन है।"
   },
-  {
+{
     id: 189,
     chapter: "Grammar: पर्यायवाची शब्द",
     question: "'घर' शब्द का पर्यायवाची है",
@@ -1513,15 +1513,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'घर' का पर्यायवाची गेह है।"
   },
-  {
-    id: 190,
-    chapter: "Grammar: पर्यायवाची शब्द",
-    question: "'महादेव' शब्द का पर्यायवाची है—",
-    options: ["सुधी", "कोविद", "बुध", "शंकर"],
-    answer: 3,
-    explanation: "'महादेव' का पर्यायवाची शंकर है।"
-  },
-  {
+{
     id: 190,
     chapter: "Grammar: पर्यायवाची शब्द",
     question: "'ब्रह्मा' शब्द का पर्यायवाची क्या है?",
@@ -1529,7 +1521,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "उत्तर कुंजी के अनुसार 'ब्रह्मा' का पर्यायवाची बवाल है।"
   },
-  {
+{
     id: 191,
     chapter: "Grammar: पर्यायवाची शब्द",
     question: "'शिव' शब्द का पर्यायवाची क्या है?",
@@ -1537,7 +1529,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'शिव' का पर्यायवाची रुद्र है।"
   },
-  {
+{
     id: 192,
     chapter: "Grammar: पर्यायवाची शब्द",
     question: "'सूर्य' का पर्यायवाची शब्द क्या है?",
@@ -1545,7 +1537,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'सूर्य' का पर्यायवाची प्रभाकर है।"
   },
-  {
+{
     id: 193,
     chapter: "Grammar: विलोम शब्द",
     question: "'आरंभ' का विलोम है—",
@@ -1553,7 +1545,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'आरंभ' का विलोम अंत है।"
   },
-  {
+{
     id: 194,
     chapter: "Grammar: विलोम शब्द",
     question: "'अधम' का विलोम है—",
@@ -1561,7 +1553,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'अधम' का विलोम उत्तम है।"
   },
-  {
+{
     id: 195,
     chapter: "Grammar: विलोम शब्द",
     question: "'आँख' का विपरीतार्थक है—",
@@ -1569,7 +1561,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "उत्तर कुंजी के अनुसार 'आँख' का विपरीतार्थक शुष्क है।"
   },
-  {
+{
     id: 196,
     chapter: "Grammar: विलोम शब्द",
     question: "'आलसी' का विलोम है—",
@@ -1577,7 +1569,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'आलसी' का विलोम परिश्रमी है।"
   },
-  {
+{
     id: 197,
     chapter: "Grammar: विलोम शब्द",
     question: "'आस्तिक' का विपरीतार्थक शब्द है—",
@@ -1585,7 +1577,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'आस्तिक' का विलोम नास्तिक है।"
   },
-  {
+{
     id: 198,
     chapter: "Grammar: विलोम शब्द",
     question: "'कायर' का विलोम है—",
@@ -1593,7 +1585,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'कायर' का विलोम बहादुर है।"
   },
-  {
+{
     id: 199,
     chapter: "Grammar: विलोम शब्द",
     question: "'अपमान' शब्द का विलोम है",
@@ -1601,7 +1593,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'अपमान' का विलोम सम्मान है।"
   },
-  {
+{
     id: 200,
     chapter: "Grammar: विलोम शब्द",
     question: "'अल्पायु' शब्द का विलोम है",
@@ -1609,7 +1601,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'अल्पायु' का विलोम दीर्घायु है।"
   },
-  {
+{
     id: 201,
     chapter: "Grammar: विलोम शब्द",
     question: "'अग्रज' शब्द का विलोम है",
@@ -1617,7 +1609,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'अग्रज' का विलोम अनुज है।"
   },
-  {
+{
     id: 202,
     chapter: "Grammar: विलोम शब्द",
     question: "'आय' शब्द का विलोम होगा",
@@ -1625,7 +1617,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'आय' का विलोम व्यय है।"
   },
-  {
+{
     id: 203,
     chapter: "Grammar: विलोम शब्द",
     question: "'गुण' शब्द का विलोम है",
@@ -1633,7 +1625,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'गुण' का विलोम दोष है।"
   },
-  {
+{
     id: 204,
     chapter: "Grammar: विलोम शब्द",
     question: "'क्रूरिम' शब्द का विलोम है",
@@ -1641,7 +1633,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'क्रूरिम' का विलोम प्राकृत है।"
   },
-  {
+{
     id: 205,
     chapter: "Grammar: विलोम शब्द",
     question: "'यश' शब्द का विलोम है",
@@ -1649,7 +1641,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "उत्तर कुंजी के अनुसार 'यश' का विलोम दिन है।"
   },
-  {
+{
     id: 206,
     chapter: "Grammar: विलोम शब्द",
     question: "'आदान' शब्द का विलोम है",
@@ -1657,7 +1649,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'आदान' का विलोम प्रदान है।"
   },
-  {
+{
     id: 207,
     chapter: "Grammar: विलोम शब्द",
     question: "'दुर्बल' शब्द का विलोम है—",
@@ -1665,7 +1657,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'दुर्बल' का विलोम दृढ़ है।"
   },
-  {
+{
     id: 208,
     chapter: "Grammar: विलोम शब्द",
     question: "'अह्रा' शब्द का विलोम क्या है?",
@@ -1673,7 +1665,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "उत्तर कुंजी के अनुसार 'अह्रा' का विलोम ईष्र्या है।"
   },
-  {
+{
     id: 209,
     chapter: "Grammar: विलोम शब्द",
     question: "'जड़' शब्द का विलोम क्या है?",
@@ -1681,7 +1673,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'जड़' का विलोम चेतन है।"
   },
-  {
+{
     id: 210,
     chapter: "Grammar: विलोम शब्द",
     question: "'खण्डन' शब्द का विलोम क्या होगा?",
@@ -1689,7 +1681,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'खण्डन' का विलोम मण्डन है।"
   },
-  {
+{
     id: 211,
     chapter: "Grammar: विलोम शब्द",
     question: "'सफल' शब्द का विलोम शब्द क्या है?",
@@ -1697,7 +1689,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'सफल' का विलोम असफल है।"
   },
-  {
+{
     id: 212,
     chapter: "Grammar: विलोम शब्द",
     question: "'प्रशंसा' शब्द का विलोम शब्द क्या है?",
@@ -1705,7 +1697,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'प्रशंसा' का विलोम निंदा है।"
   },
-  {
+{
     id: 213,
     chapter: "Grammar: विलोम शब्द",
     question: "'परिश्रम' शब्द का विलोम क्या है?",
@@ -1713,7 +1705,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'परिश्रम' का विलोम विश्राम है।"
   },
-  {
+{
     id: 214,
     chapter: "Grammar: विलोम शब्द",
     question: "'अपगति' शब्द का विलोम क्या है?",
@@ -1721,7 +1713,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'अपगति' का विलोम अगति है।"
   },
-  {
+{
     id: 215,
     chapter: "Grammar: विलोम शब्द",
     question: "'कृष्ण' शब्द का विलोम क्या है?",
@@ -1729,7 +1721,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'कृष्ण' का विलोम शुक्ल है।"
   },
-  {
+{
     id: 216,
     chapter: "Grammar: विलोम शब्द",
     question: "'आग्रह' शब्द का विलोम क्या है?",
@@ -1745,7 +1737,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "वन में चरने वाला = वनचर।"
   },
-  {
+{
     id: 218,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "स्वीकार करने योग्य—",
@@ -1753,7 +1745,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "स्वीकार करने योग्य = स्वीकार्य।"
   },
-  {
+{
     id: 219,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "जिस पुरुष की स्त्री मर गई हो—",
@@ -1761,7 +1753,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "जिसकी स्त्री मर गई हो = विधुर।"
   },
-  {
+{
     id: 220,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "जानने की इच्छा रखने वाले को कहते हैं—",
@@ -1769,7 +1761,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "जानने की इच्छा रखने वाला = जिज्ञासु।"
   },
-  {
+{
     id: 221,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "जो मापने में समर्थ हो—",
@@ -1777,7 +1769,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "जो मापने में समर्थ हो = मापदंड।"
   },
-  {
+{
     id: 222,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "'जो बहुत बोलता है' उसे एक शब्द में कहा जाता है—",
@@ -1785,7 +1777,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "बहुत बोलने वाला = वाचाल।"
   },
-  {
+{
     id: 223,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "'जहाँ पहुँचना कठिन है' कहलाता है—",
@@ -1793,7 +1785,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "जहाँ पहुँचना कठिन है = दुर्गम।"
   },
-  {
+{
     id: 224,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "'वह स्थान जहाँ सैन्य रहती है' कहलाता है—",
@@ -1801,7 +1793,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "सैन्य स्थान = छावनी।"
   },
-  {
+{
     id: 225,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "'जिसने यश प्राप्त किया है' उसे एक शब्द में कहा जाता है—",
@@ -1809,7 +1801,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "यश प्राप्त किया है = यशस्वी।"
   },
-  {
+{
     id: 226,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "'छात्रों के रहने का स्थान' कहलाता है—",
@@ -1817,7 +1809,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "छात्रों के रहने का स्थान = छात्रावास।"
   },
-  {
+{
     id: 227,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "'गिरा हुआ'—के लिए एक शब्द है—",
@@ -1825,7 +1817,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "गिरा हुआ = पतित।"
   },
-  {
+{
     id: 228,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "'आँखों के सामने'—के लिए एक शब्द है—",
@@ -1833,7 +1825,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "आँखों के सामने = प्रत्यक्ष।"
   },
-  {
+{
     id: 229,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "'जो स्त्री अभिनय करती हो' के लिए एक शब्द है—",
@@ -1841,7 +1833,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "अभिनय करने वाली स्त्री = अभिनेत्री।"
   },
-  {
+{
     id: 230,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "'मरण तक' के लिए एक शब्द है—",
@@ -1849,7 +1841,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "मरण तक = आमरण।"
   },
-  {
+{
     id: 231,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "'कार्य करने वाला'—के लिए एक शब्द है—",
@@ -1857,7 +1849,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "कार्य करने वाला = कार्यकर्ता।"
   },
-  {
+{
     id: 232,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "'जो नया आया हुआ हो'—के लिए एक शब्द है—",
@@ -1865,7 +1857,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "नया आया हुआ = नवागंतुक।"
   },
-  {
+{
     id: 233,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "'शिक्षा प्राप्त करने वाला' के लिए एक शब्द क्या होगा?",
@@ -1873,7 +1865,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "शिक्षा प्राप्त करने वाला = शिक्षार्थी।"
   },
-  {
+{
     id: 234,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "'तोष बुद्धि वाला' के लिए शब्द क्या होगा?",
@@ -1881,7 +1873,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "तोष बुद्धि वाला = कुशाग्र बुद्धि।"
   },
-  {
+{
     id: 235,
     chapter: "Grammar: अनेक शब्दों के लिए एक शब्द",
     question: "'युग का निर्माण करने वाला'—के लिए एक शब्द क्या है?",
@@ -1889,7 +1881,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "युग का निर्माण करने वाला = युगनिर्माता।"
   },
-  {
+{
     id: 236,
     chapter: "Grammar: वर्ण एवं उच्चारण स्थान",
     question: "'द' का उच्चारण स्थान क्या है?",
@@ -1897,7 +1889,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'द' का उच्चारण स्थान दंत है।"
   },
-  {
+{
     id: 237,
     chapter: "Grammar: वर्ण एवं उच्चारण स्थान",
     question: "'ध' का उच्चारण-स्थान क्या है?",
@@ -1905,7 +1897,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'ध' का उच्चारण-स्थान मूर्धा है।"
   },
-  {
+{
     id: 238,
     chapter: "Grammar: वर्ण एवं उच्चारण स्थान",
     question: "'ज' का उच्चारण-स्थान क्या है?",
@@ -1913,7 +1905,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'ज' का उच्चारण-स्थान तालु है।"
   },
-  {
+{
     id: 239,
     chapter: "Grammar: वर्ण एवं उच्चारण स्थान",
     question: "'न' का उच्चारण-स्थान क्या है?",
@@ -1921,7 +1913,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'न' का उच्चारण-स्थान दंत है।"
   },
-  {
+{
     id: 240,
     chapter: "Grammar: वर्ण एवं उच्चारण स्थान",
     question: "'च' का उच्चारण-स्थान क्या है?",
@@ -1929,7 +1921,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'च' का उच्चारण-स्थान तालु है।"
   },
-  {
+{
     id: 241,
     chapter: "Grammar: वर्ण एवं उच्चारण स्थान",
     question: "'फ' का उच्चारण-स्थान क्या है?",
@@ -1937,7 +1929,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'फ' का उच्चारण-स्थान ओष्ठ है।"
   },
-  {
+{
     id: 242,
     chapter: "Grammar: वर्ण एवं उच्चारण स्थान",
     question: "'भ' का उच्चारण-स्थान क्या है?",
@@ -1945,7 +1937,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'भ' का उच्चारण-स्थान ओष्ठ है।"
   },
-  {
+{
     id: 243,
     chapter: "Grammar: वर्ण एवं उच्चारण स्थान",
     question: "'क' का उच्चारण-स्थान क्या है?",
@@ -1953,7 +1945,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'क' का उच्चारण-स्थान कंठ है।"
   },
-  {
+{
     id: 244,
     chapter: "Grammar: वर्ण एवं उच्चारण स्थान",
     question: "'स' का उच्चारण-स्थान क्या है?",
@@ -1961,7 +1953,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'स' का उच्चारण-स्थान दंत है।"
   },
-  {
+{
     id: 245,
     chapter: "Grammar: वर्ण एवं उच्चारण स्थान",
     question: "'वर्ग' का उच्चारण-स्थान क्या है?",
@@ -1969,7 +1961,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'वर्ग' का उच्चारण-स्थान ओष्ठ है।"
   },
-  {
+{
     id: 246,
     chapter: "Grammar: वर्ण एवं उच्चारण स्थान",
     question: "निम्नलिखित में कौन वर्ण घोष है?",
@@ -1977,7 +1969,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'ग' घोष वर्ण है।"
   },
-  {
+{
     id: 247,
     chapter: "Grammar: वर्ण एवं उच्चारण स्थान",
     question: "निम्नलिखित में कौन वर्ण स्पर्श व्यंजन का उदाहरण है?",
@@ -1985,7 +1977,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'म' स्पर्श व्यंजन है।"
   },
-  {
+{
     id: 248,
     chapter: "Grammar: शब्द",
     question: "'बेईमान' शब्द की प्रकृति है",
@@ -1993,7 +1985,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'बेईमान' विदेशज शब्द है।"
   },
-  {
+{
     id: 249,
     chapter: "Grammar: शब्द",
     question: "'शत' शब्द है",
@@ -2001,7 +1993,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'शत' तत्सम शब्द है।"
   },
-  {
+{
     id: 250,
     chapter: "Grammar: शब्द",
     question: "'विराम' का शाब्दिक अर्थ क्या है?",
@@ -2009,7 +2001,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'विराम' का शाब्दिक अर्थ उत्सव है।"
   },
-  {
+{
     id: 251,
     chapter: "Grammar: शब्द",
     question: "जब कोई शब्द वाक्य में पिरो दिए जाते हैं, तब क्या कहलाते हैं?",
@@ -2017,7 +2009,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "वाक्य में पिरोए शब्द = पद।"
   },
-  {
+{
     id: 252,
     chapter: "Grammar: शब्द",
     question: "'शष्प' शब्द है—",
@@ -2025,7 +2017,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'शष्प' तत्सम शब्द है।"
   },
-  {
+{
     id: 253,
     chapter: "Grammar: शब्द",
     question: "'अग्नि' का तद्भव रूप क्या है?",
@@ -2033,7 +2025,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'अग्नि' का तद्भव रूप 'आग' है।"
   },
-  {
+{
     id: 254,
     chapter: "Grammar: शब्द",
     question: "निम्नलिखित में से तत्सम शब्द कौन है?",
@@ -2041,7 +2033,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'ज्येष्ठ' तत्सम शब्द है।"
   },
-  {
+{
     id: 255,
     chapter: "Grammar: शब्द",
     question: "रचना के आधार पर शब्द के कितने भेद होते हैं?",
@@ -2049,7 +2041,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "रचना के आधार पर शब्द के तीन भेद हैं।"
   },
-  {
+{
     id: 256,
     chapter: "Grammar: शब्दों का शुद्धीकरण",
     question: "निम्न में शुद्ध शब्द है",
@@ -2057,7 +2049,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "उत्तर कुंजी के अनुसार 'परसिया' शुद्ध है।"
   },
-  {
+{
     id: 257,
     chapter: "Grammar: शब्दों का शुद्धीकरण",
     question: "निम्न में शुद्ध शब्द कौन है?",
@@ -2065,7 +2057,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'सहृद' शुद्ध शब्द है।"
   },
-  {
+{
     id: 258,
     chapter: "Grammar: शब्दों का शुद्धीकरण",
     question: "निम्न में से शुद्ध शब्द कौन है?",
@@ -2073,7 +2065,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'वार्षिकी' शुद्ध शब्द है।"
   },
-  {
+{
     id: 259,
     chapter: "Grammar: शब्दों का शुद्धीकरण",
     question: "निम्न में से शुद्ध शब्द कौन है?",
@@ -2081,7 +2073,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'पार्लमेंट' शुद्ध शब्द है।"
   },
-  {
+{
     id: 260,
     chapter: "Grammar: शब्दों का शुद्धीकरण",
     question: "निम्नलिखित में शुद्ध शब्द कौन है?",
@@ -2089,7 +2081,7 @@ let grammarQuestions = [
     answer: 3,
     explanation: "'प्रमेय' शुद्ध शब्द है।"
   },
-  {
+{
     id: 261,
     chapter: "Grammar: काल",
     question: "'लड़के ने पुस्तक पढ़ी है'—किस काल का उदाहरण है?",
@@ -2097,7 +2089,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'पढ़ी है' पूर्ण भूतकाल है।"
   },
-  {
+{
     id: 262,
     chapter: "Grammar: काल",
     question: "'मोहन जाता है'—किस काल का उदाहरण है?",
@@ -2105,7 +2097,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'जाता है' वर्तमान काल है।"
   },
-  {
+{
     id: 263,
     chapter: "Grammar: काल",
     question: "'श्याम ने खाया'—किस काल का उदाहरण है?",
@@ -2113,7 +2105,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'खाया' भूतकाल है।"
   },
-  {
+{
     id: 264,
     chapter: "Grammar: काल",
     question: "'सोहन पढ़ता है'—किस काल का उदाहरण है?",
@@ -2121,7 +2113,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'पढ़ता है' वर्तमान काल है।"
   },
-  {
+{
     id: 265,
     chapter: "Grammar: काल",
     question: "'नरेश जायेगा'—किस काल का उदाहरण है?",
@@ -2129,7 +2121,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'जायेगा' भविष्यत् काल है।"
   },
-  {
+{
     id: 266,
     chapter: "Grammar: काल",
     question: "'रवि ने खाया'—किस काल का उदाहरण है?",
@@ -2137,7 +2129,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'खाया' भूतकाल है।"
   },
-  {
+{
     id: 267,
     chapter: "Grammar: काल",
     question: "'बच्चे गेंद खेल रहे थे'—किस काल का उदाहरण है?",
@@ -2145,7 +2137,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'खेल रहे थे' भूतकाल है।"
   },
-  {
+{
     id: 268,
     chapter: "Grammar: काल",
     question: "'वर्तमानकाल' के कितने भेद होते हैं?",
@@ -2153,7 +2145,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'वर्तमानकाल' के दो भेद होते हैं।"
   },
-  {
+{
     id: 269,
     chapter: "Grammar: वाक्य",
     question: "मैंने भोजन नहीं किया और इसलिए मेरी भूख नहीं मिटी—किस वाक्य का उदाहरण है?",
@@ -2161,7 +2153,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "यह मिश्र वाक्य है।"
   },
-  {
+{
     id: 270,
     chapter: "Grammar: वाक्य",
     question: "'सूर्योदय हुआ और कुहासा जाता रहा'—",
@@ -2169,7 +2161,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "यह संयुक्त वाक्य है।"
   },
-  {
+{
     id: 271,
     chapter: "Grammar: वाक्य",
     question: "'बादल फिरे और मयूर नाचने लगे'-कौन वाक्य है?",
@@ -2177,7 +2169,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "यह संयुक्त वाक्य है।"
   },
-  {
+{
     id: 272,
     chapter: "Grammar: वाक्य",
     question: "मनुष्य के विचारों को पूर्णता से प्रकट करने वाले पदसमूह को क्या कहते हैं?",
@@ -2185,7 +2177,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "पदसमूह = वाक्य।"
   },
-  {
+{
     id: 273,
     chapter: "Grammar: वाक्य",
     question: "रचना की दृष्टि से वाक्य के कितने प्रकार हैं?",
@@ -2193,7 +2185,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "रचना की दृष्टि से वाक्य के तीन प्रकार हैं।"
   },
-  {
+{
     id: 274,
     chapter: "Grammar: वाक्य",
     question: "'परिश्रमी छात्र अवश्य सफल होंगे'—किस वाक्य का उदाहरण है?",
@@ -2201,7 +2193,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "यह सरल वाक्य है।"
   },
-  {
+{
     id: 275,
     chapter: "Grammar: वाक्य शुद्धीकरण",
     question: "शुद्ध वाक्य है",
@@ -2209,7 +2201,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'वह बिल्कुल भी बात करना नहीं चाहती थी' शुद्ध वाक्य है।"
   },
-  {
+{
     id: 276,
     chapter: "Grammar: वाक्य शुद्धीकरण",
     question: "निम्न में शुद्ध वाक्य कौन है?",
@@ -2217,7 +2209,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'यहाँ कोई देवी हैं, तुम यहाँ जाओ' शुद्ध वाक्य है।"
   },
-  {
+{
     id: 277,
     chapter: "Grammar: वाक्य शुद्धीकरण",
     question: "निम्नलिखित में शुद्ध वाक्य कौन है?",
@@ -2225,7 +2217,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "'यह दशा अच्छी नहीं है' शुद्ध वाक्य है।"
   },
-  {
+{
     id: 278,
     chapter: "Grammar: पदबंध",
     question: "'हमारे विद्यालय के प्राचार्य आ रहे हैं'—पदबंध है",
@@ -2233,7 +2225,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "यह संज्ञा पदबंध है।"
   },
-  {
+{
     id: 279,
     chapter: "Grammar: पदबंध",
     question: "'जाता रहता था'—पदबंध है",
@@ -2241,7 +2233,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'जाता रहता था' क्रिया पदबंध है।"
   },
-  {
+{
     id: 280,
     chapter: "Grammar: पदबंध",
     question: "'काम में लगा हुआ आदमी'—कौन पदबंध है?",
@@ -2249,7 +2241,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "यह विशेषण-पदबंध है।"
   },
-  {
+{
     id: 281,
     chapter: "Grammar: पदबंध",
     question: "'देश पर मर-मिटने वाले लोग' कौन पदबंध है?",
@@ -2257,7 +2249,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "यह संज्ञा पदबंध है।"
   },
-  {
+{
     id: 282,
     chapter: "Grammar: पदबंध",
     question: "हिन्दी में पदबंध के कितने भेद हैं?",
@@ -2265,7 +2257,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "हिन्दी में पदबंध के पाँच भेद हैं।"
   },
-  {
+{
     id: 283,
     chapter: "Grammar: पदबंध",
     question: "'रात को पहरा देनेवाला'—कौन पदबंध है?",
@@ -2273,7 +2265,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "यह संज्ञा पदबंध है।"
   },
-  {
+{
     id: 284,
     chapter: "Grammar: पदबंध",
     question: "'कुल चार'—किस पदबंध का उदाहरण है?",
@@ -2281,7 +2273,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'कुल चार' विशेषण-पदबंध है।"
   },
-  {
+{
     id: 285,
     chapter: "Grammar: क्रिया",
     question: "क्रिया का मूल रूप क्या है?",
@@ -2289,7 +2281,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "क्रिया का मूल रूप धातु है।"
   },
-  {
+{
     id: 286,
     chapter: "Grammar: वचन",
     question: "'सड़क' शब्द का बहुवचन रूप क्या है?",
@@ -2297,7 +2289,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "'सड़क' का बहुवचन 'सड़कें' है।"
   },
-  {
+{
     id: 287,
     chapter: "Grammar: विविध",
     question: "'कर्वां, चर्वां, तर्वां, तर्वां, पर्वां'—किस व्यंजन वर्ण के अन्तर्गत आते हैं?",
@@ -2305,7 +2297,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "ये अन्तःस्थ व्यंजन हैं।"
   },
-  {
+{
     id: 288,
     chapter: "Grammar: विविध",
     question: "निम्न में अव्यय कौन है?",
@@ -2313,7 +2305,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'बल्कि' अव्यय है।"
   },
-  {
+{
     id: 289,
     chapter: "Grammar: विविध",
     question: "'राम सोता है' कौन क्रिया है?",
@@ -2321,7 +2313,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'सोता है' अकर्मक क्रिया है।"
   },
-  {
+{
     id: 290,
     chapter: "Grammar: विविध",
     question: "निम्नलिखित में विस्मयादिबोधक चिह्न कौन है?",
@@ -2329,7 +2321,7 @@ let grammarQuestions = [
     answer: 1,
     explanation: "'!' विस्मयादिबोधक चिह्न है।"
   },
-  {
+{
     id: 291,
     chapter: "Grammar: विविध",
     question: "राजस्थानी, मैथिली, खड़ी बोली आदि साहित्यिक भाषाओं का विकास किस काल में हुआ?",
@@ -2337,7 +2329,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "मध्यकाल में इनका विकास हुआ।"
   },
-  {
+{
     id: 292,
     chapter: "Grammar: विविध",
     question: "रीतिकालीन हिन्दी साहित्य में किस रस की प्रधानता थी?",
@@ -2345,7 +2337,7 @@ let grammarQuestions = [
     answer: 2,
     explanation: "रीतिकाल में श्रृंगार रस प्रधान था।"
   },
-  {
+{
     id: 293,
     chapter: "Grammar: विविध",
     question: "राजा हरिसिंह देव को किस मुसलमान आक्रमणकारी का सामना करना पड़ा?",
@@ -2353,7 +2345,7 @@ let grammarQuestions = [
     answer: 0,
     explanation: "राजा हरिसिंह देव को अलाउद्दीन खिलजी का सामना करना पड़ा।"
   },
-  {
+{
     id: 294,
     chapter: "Grammar: विविध",
     question: "'कुली प्रथा' नामक नाटक के लेखक कौन हैं?",
