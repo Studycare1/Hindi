@@ -302,6 +302,42 @@ window.onerror = function(msg, url, line, col) {
     return '#' + Math.abs(h).toString(16).padStart(8, '0');
   }
 
+  function detectDeviceModel(ua) {
+    let m = ua.match(/Android[^;]*;\s*([^;)]+?)(?:\s+Build|\))/i);
+    if (m) return m[1].trim();
+    m = ua.match(/iPhone\s*OS\s*([\d_]+)/i);
+    if (m) return 'iPhone (iOS ' + m[1].replace(/_/g, '.') + ')';
+    m = ua.match(/iPad[^;]*;\s*CPU\s*OS\s*([\d_]+)/i);
+    if (m) return 'iPad (iOS ' + m[1].replace(/_/g, '.') + ')';
+    if (/Windows NT 10/.test(ua)) return 'Windows 10/11 PC';
+    if (/Windows NT 6\.3/.test(ua)) return 'Windows 8.1 PC';
+    if (/Windows NT 6\.1/.test(ua)) return 'Windows 7 PC';
+    if (/Macintosh/.test(ua)) return 'Mac';
+    if (/Linux/.test(ua) && !/Android/.test(ua)) return 'Linux PC';
+    return 'Unknown Device';
+  }
+
+  function detectOS(ua) {
+    let m = ua.match(/Android\s*([\d.]+)/i);
+    if (m) return 'Android ' + m[1];
+    m = ua.match(/iPhone\s*OS\s*([\d_]+)/i);
+    if (m) return 'iOS ' + m[1].replace(/_/g, '.');
+    m = ua.match(/Windows NT ([\d.]+)/i);
+    if (m) return 'Windows NT ' + m[1];
+    if (/Mac OS X/.test(ua)) return 'macOS';
+    if (/Linux/.test(ua)) return 'Linux';
+    return 'Unknown OS';
+  }
+
+  function detectBrowser(ua) {
+    if (/Edg\//.test(ua)) return 'Edge';
+    if (/OPR\//.test(ua) || /Opera/.test(ua)) return 'Opera';
+    if (/Chrome\//.test(ua) && !/Edg\//.test(ua)) return 'Chrome';
+    if (/Firefox\//.test(ua)) return 'Firefox';
+    if (/Safari\//.test(ua) && !/Chrome/.test(ua)) return 'Safari';
+    return 'Unknown Browser';
+  }
+
   function getDeviceInfo() {
     if (deviceInfoCache) return Promise.resolve(deviceInfoCache);
     const ua = navigator.userAgent || '';
@@ -313,23 +349,38 @@ window.onerror = function(msg, url, line, col) {
     const touch = ('ontouchstart' in window) ? 'Touch' : 'No Touch';
     const cores = navigator.hardwareConcurrency || 'unknown';
     const mem = navigator.deviceMemory || 'unknown';
-    const baseHash = simpleHash(ua + '|' + screenStr + '|' + dpr + '|' + tz);
+    const model = detectDeviceModel(ua);
+    const os = detectOS(ua);
+    const browser = detectBrowser(ua);
+    const baseHash = simpleHash(model + '|' + os + '|' + browser + '|' + screenStr + '|' + dpr + '|' + tz);
 
     const fpPromise = (typeof FingerprintJS !== 'undefined' && FingerprintJS.load)
       ? FingerprintJS.load().then(fp => fp.get()).then(res => res.visitorId).catch(() => null)
       : Promise.resolve(null);
     const ipPromise = fetch('https://api.ipify.org?format=json')
       .then(r => r.json()).then(d => d.ip || 'unknown').catch(() => 'unknown');
+    const chPromise = (navigator.userAgentData && navigator.userAgentData.getHighEntropyValues)
+      ? navigator.userAgentData.getHighEntropyValues(['model', 'platform', 'platformVersion', 'architecture', 'uaFullVersion'])
+          .then(d => d).catch(() => null)
+      : Promise.resolve(null);
 
-    return Promise.all([fpPromise, ipPromise]).then(([fpId, ip]) => {
+    return Promise.all([fpPromise, ipPromise, chPromise]).then(([fpId, ip, ch]) => {
       const fp = fpId || '';
       const composite = fp ? (fp + '_' + baseHash) : baseHash;
+      const chModel = (ch && ch.model) ? ch.model : '';
+      const finalModel = chModel || model;
+      const chPlatform = (ch && ch.platform) ? ch.platform : '';
+      const chPlatformVer = (ch && ch.platformVersion) ? ch.platformVersion : '';
+      const chArch = (ch && ch.architecture) ? ch.architecture : '';
       deviceInfoCache = {
         ip: ip || 'unknown',
         fpVisitorId: fp || 'not-available',
         deviceHash: composite,
         backupHash: baseHash,
         ua, screen: screenStr, dpr, tz, lang, platform, touch, cores, mem,
+        model: finalModel, uaModel: model, chModel,
+        chPlatform, chPlatformVer, chArch,
+        os, browser,
         at: new Date().toISOString()
       };
       return deviceInfoCache;
