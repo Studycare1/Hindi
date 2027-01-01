@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studycare - Brilliant Hindi Model Paper 4 (Forensic)</title>
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: { sans: ['Poppins','system-ui','sans-serif'], hindi: ['"Noto Sans Devanagari"','"Mangal"','serif'] },
+      colors: {
+        primary:'#0b5cff', primaryDark:'#073fd1', primaryLight:'#e7efff',
+        correct:'#0aa17a', wrong:'#e0344d', unattempted:'#94a3b8',
+        ink:'#0f172a', paper:'#f4f7ff'
+      }
+    }
+  }
+}
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --blue:#0b5cff; --blue-d:#073fd1; --ink:#0f172a;
+    --paper:#f4f7ff; --card:#ffffff;
+    --green:#0aa17a; --red:#e0344d; --slate:#64748b;
+  }
+  *{ -webkit-tap-highlight-color: transparent; }
+  html,body{ overscroll-behavior-y:contain; }
+  body{
+    background:
+      radial-gradient(1100px 500px at 12% -8%, #cfe0ff 0%, transparent 60%),
+      radial-gradient(900px 480px at 90% 0%, #dbe9ff 0%, transparent 55%),
+      linear-gradient(180deg,#eef3ff 0%, #e8eeff 40%, #f6f9ff 100%);
+    color:var(--ink);
+    font-family:'Poppins','Noto Sans Devanagari',system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    min-height:100vh;
+  }
+  .glass { background: rgba(255,255,255,.78); backdrop-filter: blur(14px) saturate(140%); border:1px solid rgba(255,255,255,.9); }
+  .card { background: var(--card); border:1px solid #e3ebff; border-radius:20px; }
+
+  #main-title{
+    font-size: 2.4rem;
+    letter-spacing:-.5px;
+    background: linear-gradient(180deg,#3b82ff 0%, #0b5cff 55%, #0849c7 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 4px 10px rgba(11,92,255,.25));
+    transition: transform .15s ease;
+  }
+  #main-title:hover{ transform: scale(1.02); }
+  @media(min-width:768px){ #main-title{ font-size: 3.1rem; } }
+
+  .btn-3d {
+    position:relative; display:inline-flex; align-items:center; justify-content:center;
+    gap:.55rem; font-weight:700; color:#fff; border-radius:16px;
+    padding:.95rem 1.4rem; background:linear-gradient(180deg,#3b82ff 0%, #0b5cff 55%, #0849c7 100%);
+    box-shadow: 0 1px 0 #0a4bd6, 0 2px 0 #083fb8, 0 3px 0 #06349a, 0 4px 0 #052a7c, 0 10px 20px rgba(11,92,255,.35);
+    transform: translateY(0); transition: transform .08s ease, box-shadow .08s ease, filter .15s ease;
+    border:1px solid rgba(255,255,255,.25);
+    text-shadow: 0 1px 0 rgba(0,0,0,.18);
+    user-select:none; cursor:pointer;
+  }
+  .btn-3d:hover{ transform: translateY(-1px); filter:brightness(1.05); }
+  .btn-3d:active{ transform: translateY(3px); box-shadow: 0 1px 0 #052a7c, 0 2px 0 #052a7c, inset 0 1px 2px rgba(0,0,0,.18); }
+  .btn-3d:disabled{ filter:grayscale(.3) brightness(.9); cursor:not-allowed; transform:none; }
+
+  .btn-3d-light{
+    color:#0b5cff; background:linear-gradient(180deg,#ffffff 0%, #eef3ff 100%);
+    box-shadow: 0 1px 0 #d6e2ff, 0 2px 0 #c3d5ff, 0 3px 0 #b1c7ff, 0 4px 0 #9fb9ff, 0 8px 14px rgba(11,92,255,.18);
+    border:1px solid #dbe6ff; text-shadow:none;
+  }
+  .btn-3d-green{
+    background: linear-gradient(180deg,#1cd48f 0%, #0aa17a 55%, #088a68 100%);
+    box-shadow: 0 1px 0 #0a8f6b, 0 2px 0 #088a68, 0 3px 0 #067656, 0 4px 0 #056146, 0 10px 20px rgba(10,161,122,.35);
+  }
+
+  .tab-btn{ position:relative; padding:.7rem 1.1rem; border-radius:14px; font-weight:700; font-size:.86rem; white-space:nowrap; transition: all .18s ease; border:1px solid #e3ebff; color:#334155; background:#f7faff; cursor:pointer; }
+  .tab-btn.active{ color:#fff; background:linear-gradient(180deg,#3b82ff, #0b5cff 60%, #0849c7); border-color:#0b5cff; box-shadow: 0 6px 16px rgba(11,92,255,.3); }
+
+  .question-card{
+    background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+    border:1px solid #e3ebff;
+    border-radius: 22px;
+    box-shadow: 0 2px 4px rgba(15,23,42,.03), 0 12px 28px rgba(11,92,255,.06);
+    position:relative; overflow:hidden;
+    animation: cardIn .35s ease both;
+  }
+  .question-card::before{
+    content:""; position:absolute; left:0; top:0; bottom:0; width:6px;
+    background: linear-gradient(180deg,#3b82ff, #0b5cff 60%, #0849c7);
+    border-radius:22px 0 0 22px;
+  }
+  @keyframes cardIn{ from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none} }
+
+  .qnum-badge{
+    display:inline-flex; align-items:center; justify-content:center;
+    min-width:2.6em; height:2.6em; padding:0 .6em;
+    background: linear-gradient(180deg,#3b82ff, #0b5cff 60%, #0849c7);
+    color:#fff; font-weight:800; font-size:.9rem; border-radius:14px;
+    margin-right:.6rem; vertical-align:middle; flex-shrink:0;
+  }
+
+  .qtext{ font-size:1.045rem; line-height:1.85; color:#0f172a; font-weight:600; }
+  @media(min-width:768px){ .qtext{ font-size:1.11rem; } }
+
+  .option-label{
+    position:relative; display:flex; align-items:flex-start; gap:.75rem;
+    padding:.9rem 1rem; border-radius:16px; cursor:pointer;
+    border:1.6px solid #e5edff; background:#ffffff;
+    transition: all .16s ease;
+  }
+  .option-label:hover{ border-color:#9db9ff; background:#f6f9ff; transform:translateY(-1px); }
+
+  .letter-box{
+    flex-shrink:0; width:2.1rem; height:2.1rem; display:flex; align-items:center; justify-content:center;
+    border-radius:11px; font-weight:800; font-size:.85rem; color:#46557a;
+    background:linear-gradient(180deg,#ffffff,#eef3ff); border:1.6px solid #d6e2ff;
+  }
+  .option-radio{ display:none; }
+  .option-radio:checked + .option-label{ border-color:#0b5cff; background: linear-gradient(180deg,#f3f7ff, #e7efff); }
+  .option-radio:checked + .option-label .letter-box{ background: linear-gradient(180deg,#3b82ff, #0b5cff 60%, #0849c7); border-color:#0b5cff; color:#fff; }
+
+  .option-correct{ background: linear-gradient(180deg,#effcf6, #d8f8ea) !important; border-color:#0aa17a !important; }
+  .option-correct .letter-box{ background: linear-gradient(180deg,#1cd48f, #0aa17a 60%, #088a68) !important; color:#fff !important; border-color:#0aa17a !important; }
+  .option-wrong{ background: linear-gradient(180deg,#fff1f3, #ffe1e5) !important; border-color:#e0344d !important; }
+  .option-wrong .letter-box{ background: linear-gradient(180deg,#f0546a, #e0344d 60%, #b71f3b) !important; color:#fff !important; border-color:#e0344d !important; }
+
+  .badge-mark{ display:inline-flex; align-items:center; font-size:10.5px; font-weight:800; color:#0b5cff; background:#e7efff; padding:3px 9px; border-radius:999px; margin-left:.5em; vertical-align:middle; border:1px solid #d6e2ff; }
+  .badge-correct{ background: linear-gradient(180deg,#1cd48f, #0aa17a); color:#fff; font-size:10.5px; font-weight:800; padding:3px 8px; border-radius:999px; }
+  .badge-wrong{ background: linear-gradient(180deg,#f0546a, #e0344d); color:#fff; font-size:10.5px; font-weight:800; padding:3px 8px; border-radius:999px; }
+
+  .timer-pill{
+    background: linear-gradient(180deg,#ffffff,#eef3ff);
+    color:#0b5cff; font-weight:800; font-size:1rem;
+    padding:.45rem 1rem; border-radius:12px;
+    border:1px solid #dbe6ff;
+    font-variant-numeric: tabular-nums;
+    min-width:96px; text-align:center;
+  }
+  .timer-warn{ color:#e0344d; animation: pulse 1.2s infinite; }
+  @keyframes pulse{ 0%,100%{opacity:1} 50%{opacity:.55} }
+
+  .progress-bar-outer{ height:6px; background:#e7efff; border-radius:999px; overflow:hidden; }
+  .progress-bar-inner{ height:100%; background:linear-gradient(90deg,#3b82ff,#0b5cff); border-radius:999px; transition: width .35s ease; }
+
+  .fingerprint-hash{ font-family:ui-monospace,monospace; font-size:10px; background:#eef3ff; padding:3px 6px; border-radius:5px; word-break:break-all; }
+
+  .admin-row{ transition: background .12s ease; }
+  .admin-row:hover{ background:#f3f7ff; cursor:pointer; }
+
+  .modal-scroll::-webkit-scrollbar{ width:8px; }
+  .modal-scroll::-webkit-scrollbar-thumb{ background:#c9d8ff; border-radius:8px; }
+
+  .pill-heading{ display:inline-flex; align-items:center; font-size:.78rem; font-weight:800; color:#0b5cff; background:#e7efff; padding:5px 12px; border-radius:999px; }
+
+  @media (max-width:640px){
+    .btn-3d{ padding:.85rem 1.1rem; font-size:.92rem; }
+    .qnum-badge{ min-width:2.2em; height:2.2em; font-size:.8rem; }
+    .qtext{ font-size:.98rem; }
+    #main-title{ font-size: 2rem; }
+  }
+  @keyframes popIn { 0%{opacity:0;transform:scale(.95)} 100%{opacity:1;transform:scale(1)} }
+</style>
+</head>
+<body class="pb-24">
+
+<!-- ========== HEADER ========== -->
+<div class="pt-8 pb-4 relative">
+  <div class="max-w-5xl mx-auto px-4 flex items-center justify-between">
+    <div>
+      <div class="text-[18px] font-black tracking-[4px] text-primary/70 uppercase mb-1">Studycare</div>
+      <h1 id="main-title" class="font-extrabold cursor-pointer select-none tracking-tight leading-tight">
+        XII <span style="background:linear-gradient(180deg,#60a5fa,#0b5cff 60%,#0849c7);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;">Brilliant Paper 4</span>
+      </h1>
+      <p class="text-sm md:text-base text-slate-500 font-semibold mt-1">• हिन्दी • 100 MCQs • 195 Minutes</p>
+    </div>
+    <div class="hidden md:flex items-center gap-2">
+      <div class="pill-heading">🔒 Forensic Mode</div>
+      <div class="pill-heading">📘 Bihar Board</div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== START SCREEN ========== -->
+<div class="max-w-3xl mx-auto px-4 my-4" id="start-screen">
+  <div class="glass rounded-3xl p-6 md:p-8 shadow-[0_10px_40px_-12px_rgba(11,92,255,.25)]">
+    <div class="rounded-2xl p-5 mb-6" style="background:linear-gradient(135deg,#eaf1ff,#dfe9ff); border:1px solid #d6e2ff;">
+      <div class="flex items-start gap-3">
+        <div class="text-2xl">📝</div>
+        <div>
+          <h4 class="text-primary font-bold mb-1">परीक्षार्थियों के लिए निर्देश</h4>
+          <ul class="text-sm space-y-1 text-slate-700 list-disc ml-4">
+            <li>कुल वस्तुनिष्ठ प्रश्न: <b>100</b> (किन्हीं 50 का उत्तर दें) | <b>समय: 3 घंटे 15 मिनट</b></li>
+            <li>खण्ड-अ: वस्तुनिष्ठ प्रश्न (1–100, प्रत्येक 1 अंक)</li>
+            <li>खण्ड-ब: विषयनिष्ठ प्रश्न (निबंध, व्याख्या आदि)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <label class="block text-sm font-bold text-ink mb-2">आपका पूरा नाम</label>
+    <input type="text" id="username"
+      class="w-full px-4 py-3.5 rounded-2xl border-2 border-slate-200 focus:border-primary focus:ring-4 focus:ring-primary/15 outline-none mb-6 transition-all text-lg bg-white"
+      placeholder="शुरू करने के लिए नाम लिखें">
+    <button class="btn-3d w-full text-lg" onclick="startQuiz()">
+      <span class="text-xl">▶</span> टेस्ट शुरू करें
+    </button>
+  </div>
+</div>
+
+<!-- ========== QUIZ SCREEN ========== -->
+<div id="quiz-screen" class="hidden">
+  <div class="sticky top-0 z-40 bg-white/85 backdrop-blur-xl border-b border-slate-200/70 shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-b from-blue-500 to-blue-700 flex items-center justify-center text-white font-black shadow-md">B4</div>
+        <div class="min-w-0">
+          <div class="text-xs text-slate-500 font-semibold">हिन्दी B-4 <span id="progress" class="text-primary font-black"></span></div>
+          <div class="text-sm font-extrabold text-ink truncate">Brilliant Paper 4</div>
+        </div>
+      </div>
+      <div id="timer-display" class="timer-pill">195:00</div>
+    </div>
+    <div class="max-w-5xl mx-auto px-4 pb-2">
+      <div class="progress-bar-outer"><div class="progress-bar-inner" id="progress-bar" style="width:0%"></div></div>
+    </div>
+    <div class="max-w-5xl mx-auto px-4 pb-3 flex gap-2 overflow-x-auto">
+      <button onclick="switchTab('obj')" id="tab-obj" class="tab-btn active">खण्ड-अ • वस्तुनिष्ठ</button>
+      <button onclick="switchTab('desc')" id="tab-desc" class="tab-btn">खण्ड-ब • विषयनिष्ठ</button>
+    </div>
+  </div>
+
+  <div class="max-w-5xl mx-auto px-3 md:px-4 mt-4" id="all-questions-container"></div>
+  <div id="subjective-container" class="hidden max-w-5xl mx-auto px-3 md:px-4 mt-4"><div id="desc-ans-container" class="space-y-4"></div></div>
+
+  <div class="text-center mt-10 mb-6 px-4">
+    <button id="submit-btn" class="btn-3d btn-3d-green w-full md:w-auto text-lg md:px-16" onclick="promptSubmit()">
+      <span class="text-xl">✅</span> टेस्ट सबमिट करें
+    </button>
+  </div>
+
+  <div id="inline-score-display" class="hidden max-w-5xl mx-auto px-3 md:px-4 mb-10">
+    <div class="card p-6 text-center animate-[popIn_.35s_ease-out]">
+      <div class="pill-heading mb-3">📊 आपका परिणाम</div>
+      <div class="flex justify-center flex-wrap gap-8 items-center mt-2">
+        <div><div class="text-5xl font-black text-primary" id="inline-score">0</div><div class="text-xs text-slate-500 font-bold mt-1">स्कोर / 100</div></div>
+        <div class="w-px h-14 bg-slate-200 hidden md:block"></div>
+        <div><div class="text-5xl font-black text-emerald-600" id="inline-percentage">0%</div><div class="text-xs text-slate-500 font-bold mt-1">प्रतिशत</div></div>
+      </div>
+      <div class="flex justify-center flex-wrap gap-3 mt-5 text-sm font-bold">
+        <span class="text-emerald-700 bg-emerald-50 border border-emerald-200 px-4 py-2 rounded-xl" id="inline-correct">✅ 0 सही</span>
+        <span class="text-red-700 bg-red-50 border border-red-200 px-4 py-2 rounded-xl" id="inline-wrong">❌ 0 गलत</span>
+        <span class="text-slate-600 bg-slate-100 border border-slate-200 px-4 py-2 rounded-xl" id="inline-left">⚪ 0 छोड़े</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== ADMIN SCREEN ========== -->
+<div class="hidden max-w-7xl mx-auto my-6 p-4 md:p-6" id="admin-screen">
+  <div class="card p-5 md:p-6 shadow-xl">
+    <div class="flex items-center justify-between flex-wrap gap-3 mb-5">
+      <div>
+        <div class="pill-heading mb-1">🔒 Forensic Admin</div>
+        <h2 class="text-xl md:text-2xl font-extrabold text-ink">Session Analytics</h2>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <input type="text" id="admin-search" onkeyup="filterAdminData()" placeholder="Search name, IP, device..." class="px-3 py-2 rounded-xl border border-slate-200 outline-none text-sm w-56 focus:border-primary">
+        <button class="btn-3d btn-3d-light text-sm py-2 px-4" onclick="loadAdminData()">🔄 Refresh</button>
+        <button class="btn-3d btn-3d-green text-sm py-2 px-4" onclick="exportToCSV()">⬇ CSV</button>
+        <button class="btn-3d btn-3d-light text-sm py-2 px-4" onclick="exitAdmin()">Exit</button>
+      </div>
+    </div>
+    <div class="overflow-x-auto rounded-xl border border-slate-200">
+      <table class="w-full text-sm text-left whitespace-nowrap">
+        <thead class="bg-gradient-to-b from-blue-500 to-blue-700 text-white text-xs uppercase tracking-wider">
+          <tr><th class="p-3">Time</th><th class="p-3">Event</th><th class="p-3">Name</th><th class="p-3">Score</th><th class="p-3">✅</th><th class="p-3">❌</th><th class="p-3">Clicks</th><th class="p-3">Tabs</th><th class="p-3">Device</th></tr>
+        </thead>
+        <tbody id="admin-table-body" class="divide-y divide-slate-100"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ========== MODAL ========== -->
+<div id="userModal" class="hidden fixed inset-0 z-[100] bg-slate-900/60 backdrop-blur-sm flex justify-center items-center p-3">
+  <div class="bg-white rounded-3xl shadow-2xl w-full max-w-5xl max-h-[95vh] flex flex-col overflow-hidden animate-[popIn_.2s_ease-out]">
+    <div class="flex justify-between items-center p-4 border-b bg-slate-50">
+      <h2 id="modal-title" class="text-lg font-extrabold text-primary truncate">User Forensics</h2>
+      <button onclick="closeModal()" class="w-9 h-9 rounded-full bg-white border border-slate-200 text-slate-500 hover:text-red-500 hover:border-red-300 text-2xl leading-none flex items-center justify-center">&times;</button>
+    </div>
+    <div id="modal-body" class="modal-scroll p-4 md:p-6 overflow-y-auto space-y-5 text-sm"></div>
+  </div>
+</div>
+
+<!-- ========== MAIN SCRIPT ========== -->
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+import { getDatabase, ref, push, get, runTransaction } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyARE0CwN3iqfgFfmTrSv-tZ0EDiXiIeaIM",
+  authDomain: "studycare-physics.firebaseapp.com",
+  databaseURL: "https://studycare-physics-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "studycare-physics",
+  storageBucket: "studycare-physics.firebasestorage.app",
+  messagingSenderId: "72712119080",
+  appId: "1:72712119080:web:4476868e6eb2b4ad28661d"
+};
+const app = initializeApp(firebaseConfig);
+const database = getDatabase(app);
+window.firebaseDB = database; window.firebaseRef = ref; window.firebasePush = push; window.firebaseRunTransaction = runTransaction; window.firebaseGet = get;
+
+const LETTERS = ['A','B','C','D'];
+
+// ================== BRILLIANT MODEL PAPER 4 QUESTIONS ==================
+const D=`'कण्य' का उच्चारण स्थान क्या है?|तालु|दंत|मूर्द्धा|कंठ|D
+किस विकल्प के सभी वर्ण मूर्द्धा से बोले जाते हैं?|ज, झ, ञ|ट, ठ, ड, ण|थ, ध, न|ख, घ, ङ|B
+'ह्र' कौन व्यंजन है?|स्पर्श|अंत:स्थ|ऊष्म|ह्रस्व|C
+मात्रा-काल के आधार पर 'क' किस प्रकार का स्वर है?|ह्रस्व|दीर्घ|प्लुत|संयुक्त|A
+निम्नलिखित में औष्ठ्य वर्ण कौन है?|न|म|ण|ङ|B
+निम्नलिखित में से किस शब्द में संधि होने से 'त' का 'द' हो गया है?|उल्लास|संसार|सदाचार|सन्यास|C
+'सम् + योग' को संधि से कौन-सा शब्द बनता है?|संयोग|सम्मान|सम्मुख|सन्योग|A
+संधि में 'अ' और 'इ' के मेल से कौन-सा स्वर बनता है?|ऐ|ए|ई|ओ|B
+'नदी + इश' के मेल से बने 'नदीश' में कौन-सी संधि है?|गुण संधि|यण संधि|दीर्घ संधि|वृद्धि संधि|C
+इनमें से किस शब्द की वर्तनी में त्रुटि है?|सम्मान|अतिथि|व्यक्ति|कल्याण|B
+निम्नलिखित में शुद्ध वर्तनी कौन है?|आकांक्षा|अकांक्षा|आकांशा|आकांक्षा|D
+रिक्त स्थान में 'समक' के लिए अनुरूप क्रिया भरिए-'पीतल के बरतन को चमक धोरे-धोरे ......।'|कम हो गया|कम हो गई|कम हो गए|कम हुआ|B
+'बोलत' शब्द के लिंग की दृष्टि से कौन-सा वाक्य ठीक है?|उसका बोलत बहुत बड़ा।|सारी बोलत खर्च हो गया।|उसके पास बहुत बोलत था।|उसकी बोलत बहुत थी।|D
+किस शब्द के साथ 'सुख गई' का प्रयोग लिंग की दृष्टि से उचित है?|कपड़ा|कुआँ|स्याही|तालाब|C
+'प्रतीक्षा' शब्द कौन लिंग है?|स्त्रीलिंग|पुलिंग|उभयलिंग|इनमें से कोई नहीं|A
+'सांवार' किस संज्ञा का उदाहरण है?|जातिवाचक|गुणवाचक|भाववाचक|व्यक्तिवाचक|D
+'निज' शब्द का विशेषण क्या है?|नज़र|निजी|निजाम|निजीव|B
+'हैला' प्रत्यय जोड़ने पर 'रंग' से कौन-सा विशेषण बनता है?|रंगत|रंगाई|रंगीला|रंगेज|C
+'मामा' से बने विशेषण द्वारा रिक्त स्थान भरिए-'मेरा ...... भाई कल शहर से लौटा।'|मामी|ममता|ममेरा|इनमें से कोई नहीं|C
+हिंदी में वचन के कौन-कौन से भेद माने जाते हैं?|एकवचन और बहुवचन|एकवचन, द्विवचन और बहुवचन|एकवचन और द्विवचन|द्विवचन और बहुवचन|A
+'परलोक' शब्द में उपसर्ग क्या है?|पर|प|लोक|परल|A
+निम्नलिखित में से किस शब्द में 'अधि' उपसर्ग लगा है?|अनुशासन|आगमन|अधिपति|अतिरिक्त|C
+'दादाजी चश्मे से अखबार पढ़ते हैं।' इस वाक्य में 'चश्मे से' किस कारक का उदाहरण है?|संप्रदान कारक|संबंध कारक|अपादान कारक|करण कारक|D
+'बच्चों! कतार में खड़े हो जाओ।' - पुकारने के लिए प्रयुक्त 'बच्चों' किस कारक में है?|संप्रदान कारक|कर्म कारक|अधिकरण कारक|संबोधन कारक|D
+'किसान हल चलाता है।' - वाक्य में प्रयुक्त होने के कारण 'किसान' क्या कहलाएगा?|वर्ण|अक्षर|पद|वाक्यांश|C
+'तुम कल समय से आ जाना।' - इस वाक्य में 'तुम' कौन-सा सर्वनाम है?|पुरुषवाचक|निजवाचक|निश्चयवाचक|संबंधवाचक|A
+निम्नलिखित में से निश्चयवाचक सर्वनाम कौन-सा है?|कोई|यह|क्या|जो|B
+निम्नलिखित में से कौन-सा शब्द अव्यय है?|लड़का|आज|मीठा|चलना|B
+'शिक्षक ने छात्र से कविता पढ़वाई।' - इस वाक्य में 'पढ़वाई' कौन-सी क्रिया है?|प्रेरणार्थक क्रिया|पूर्वकालिक क्रिया|नामधातु क्रिया|अकर्मक क्रिया|A
+'लंबोदर' शब्द रचना की दृष्टि से किस प्रकार का शब्द है?|योगरूढ़|रूढ़|यौगिक|इनमें से कोई नहीं|A
+'तत्सम' शब्द किस भाषा से बिना रूप बदले हिंदी में आए हैं?|तुर्की|फारसी|संस्कृत|अरबी|C
+'चाँद' का तत्सम रूप कौन-सा है?|चाँदनी|चंदा|चंद्र|चंदन|C
+'इक' प्रत्यय से बना शब्द कौन-सा है?|लेखक|मासिक|पाठक|नायक|B
+'सालाना' शब्द किस मूल शब्द और प्रत्यय से बना है?|सा + लाना|साल + ना|साल + आना|सालाना + आ|C
+'आजीवन' शब्द कौन समास है?|अव्ययीभाव|तत्पुरुष|कर्मधारय|द्वंद्व|A
+रेखांकित से अंकित-इस विग्रह के अनुसार 'रेखांकित' में कौन-सा समास है?|कर्म तत्पुरुष|संप्रदान तत्पुरुष|अपादान तत्पुरुष|करण तत्पुरुष|A
+'राजपुर' का सही समास-विग्रह क्या है?|राजा का पुर|राजा और पुर|राजा के लिए पुर|राजा के घर|A
+'कोने में बैठा हुआ छोटा लड़का गीत गा रहा है।' - इस वाक्य में 'कोने में बैठा हुआ छोटा लड़का' कौन-सा पदबंध है?|विशेषण पदबंध|संज्ञा पदबंध|सर्वनाम पदबंध|क्रिया पदबंध|B
+अर्थ के आधार पर 'धीरजी खोल दो!' क्रिया प्रकार का वाक्य है?|आज्ञावाचक|विस्मयादिबोधक|प्रश्नवाचक|निषेधवाचक|A
+रचना के आधार पर वाक्य के कितने भेद होते हैं?|सरल और जटिल|सरल, संयुक्त और मिश्र|सरल, संयुक्त, मिश्र और आज्ञावाचक|सामान्य और विशेष|B
+'अपने पीछे मेरी बहन चल आएगी।' - इस वाक्य की क्रिया किस काल की है?|सामान्य वर्तमान|सामान्य भूत|सिद्ध भूत|सामान्य भविष्यत्|D
+किस वाक्य में कोई अशुद्धि नहीं है?|सब लोगों ने भोजन किया।|सब लोग ने भोजन किए।|सब लोग ने भोजन किया।|सभी लोगों ने भोजन किया।|A
+'उरग' किसका पर्यायवाची शब्द है?|बादल|घोड़ा|हाथी|साँप|D
+निम्नलिखित में से कौन-सा शब्द 'कमल' का समानार्थी है?|भ्रमर|सरिता|पंकज|तटाग|C
+'बहुदेववाद' का विलोम शब्द कौन-सा है?|भौतिकवाद|ईश्वरवाद|मानववाद|एकेश्वरवाद|D
+किस शब्द का अर्थ 'अजेय' के ठीक विपरीत है?|अज्ञात|अजित|जित|प्रतिज्ञा|C
+'हिज' शब्द किस वाक्यांश के लिए प्रयुक्त होता है?|जो बाद में जन्मा हो|जो दो बार जन्म ले|जो जल में जन्मे|जो पहले जन्मा हो|A
+'जो सब कुछ जानता हो'-इसके लिए एक शब्द है-|अल्पज्ञ|कृतज्ञ|सर्वज्ञ|विशेषज्ञ|C
+'किसी का प्रभाव या दबदबा होना' अर्थ के लिए उपयुक्त मुहावरा कौन-सा है?|गाल बजाना|हाथ मलना|दाँत खट्टे करना|दाल में काला होना|B
+'काम में बाधा डालना' अर्थ के लिए उपयुक्त मुहावरा कौन-सा है?|आँख मारना|टाँग अड़ाना|चूड़ी पहनना|प्रसन्न करना|B
+किस वाक्य में 'नाक में दम करना' मुहावरे का उचित प्रयोग हुआ है?|अच्छे अंक लाकर उसने माता-पिता की नाक में दम कर दिया।|थका हुआ यात्री छींकों में नाक में दम करके सो गया।|मीठा भोजन देखकर बच्चे ने नाक में दम कर लिया।|शरारती बच्चों ने दिन भर शोर मचाकर पड़ोसियों की नाक में दम कर दिया।|D
+'अपने पास को बहुत या अपने व्यक्ति को कम महत्व देना'-इस अर्थ वाली लोकोक्ति कौन-सी है?|घर की मुर्गी दाल बराबर|अंधों में काना राजा|जैसी करनी वैसी भरनी|आम के आम गुठलियों के दाम|A
+'उसने कहा था' कहानी में पटक की दुकान कहाँ थी?|लाहौर|उजियारपुर|बोहाड़ीहर|महावीर|A
+'उसने कहा था' कहानी का चौथा भाग 1915 में किस पत्रिका में प्रकाशित हुआ था?|सरस्वती|हिंदी प्रदीप|आलोचना|सारिका|B
+चंद्रधर शर्मा गुलेरी का जन्म कहाँ हुआ था?|शाहजहाँपुर, उत्तर प्रदेश|अमृतसर, पंजाब|वाराणसी, उत्तर प्रदेश|जयपुर, राजस्थान|B
+जयशंकर नारायण बताते हैं कि प्रोफेसर मैकमिलन साहब ने उन्हें क्या कहा था?|ब्रेन ऑफ बंगाल|लॉर्ड मैकाले|राष्ट्रकवि|महामना|C
+पटना कॉलिजिएट में पहले समय जयप्रकाश नारायण ने किस विषय पर लिखे लेख के लिए सर्वोच्च पुरस्कार प्राप्त किया?|पुरानी हिंदी|क्रियाहीन हिंदी|बिहार में हिंदी की वर्तमान स्थिति|पंजाब की भाषा तथा लिपि की समस्या|D
+निम्न में से किस कहानी में 'गैरौन' का उल्लेख है?|रोज|तिरिछ|शिक्षा|ओ सदानीरा|B
+डाक्टर महेश्वर की पत्नी का क्या नाम है?|मालती|बिशनी|कारमेन|मुन्नी|A
+अहोय का नियमित लेखन ...... के बाद आरंभ हुआ।|1918 ई०|1920 ई०|1925 ई०|1930 ई०|C
+'नाम तो कोई निश्चित नहीं किया, वैसे ...... कहते हैं!' - इस कथन में रिक्त स्थान पर बच्चे का कौन-सा नाम आएगा?|टिटी|हेक्टर|बोधा|प्रैक्टा|A
+भगत सिंह की रचना निम्न में से कौन है?|संपूर्ण क्रांति|एक लेख और एक पत्र|ओ सदानीरा|उसने कहा था|B
+भगत सिंह की जन्म-तिथि क्या है?|28 सितंबर 1911|28 सितंबर 1907|28 सितंबर 1914|28 सितंबर 1915|B
+जगदीशचंद्र माथुर के अनुसार ओरोव भाषा में किस शब्द का अर्थ 'भाड़े का मजदूर' है?|थारू|मुंडा|धुईया|धौंगड|D
+'ओ सदानीरा' के लेखक जगदीशचंद्र माथुर का निबंध-संग्रह कौन-सा है?|कोणार्क|बोलते क्षण|ओ मेरे सपने|धोर का तारा|A
+'सिचाही की मौं' मोहन राकेश की एक ...... है।|कहानी|निबंध|डायरी|एकांकी|D
+मोहन राकेश ने किस कहानी-संग्रह की रचना की?|जानवर और जानवर|विपथगा|सलाम|बिखरे मोती|A
+नामवर सिंह किस साप्ताहिक पत्र के संपादक रहे?|जनयुग|सारिका|दिनमान|प्रताप|A
+'जून' आत्मकथा के लेखक का एक कविता-संकलन है-|मुकुल|अब और नहीं|लहर|संशयात्मा|B
+'हँसते हुए मेरा अकेलापन' किस गद्य-विधा का पाठ है?|कहानी|डायरी|निबंध|एकांकी|B
+'हँसते हुए मेरा अकेलापन' में मलयज अपने लिखे को क्या बनाना चाहते हैं?|एक तटस्थ घोंसला|केवल कोरे पृष्ठों पर अंकित शब्द|अपने कर्म की साक्षी और संघर्ष की प्रवक्ता|दिन भर की घटनाओं का हिसाब-किताब|C
+'तिरिछ' कहानी में धापा कौन था?|स्टेट बैंक का कैशियर|बैंक का चपरासी|स्टेट बैंक का नेपाली चौकीदार|बैंक के बाहर पान की दुकान वाला|C
+जे० कृष्णमूर्ति का जन्म-स्थान कहाँ है?|देहरादून, उत्तराखंड|मदनपल्ली, चित्तूर, आंध्र प्रदेश|जीअनपुर, वाराणसी, उत्तर प्रदेश|लमही, वाराणसी, उत्तर प्रदेश|B
+'क्रांति करना, सोखना और प्रेम करना-ये तीनों पृथक्-पृथक् प्रक्रियाएँ नहीं हैं' - यह कथन किस पाठ में आया है?|संपूर्ण क्रांति|बातचीत|अर्थनारीश्वर|शिक्षा|B
+'पद्मावत' के प्रारंभिक स्थितिखंड और अंतिम उपयोग खंड से लिया गया पाठ कौन-सा है?|छप्पय|पद|कट्टक|कवित|A
+'धनि सो पुरुष जस कीति जायू। कूल मेरा मैं न कायू' - इस पंक्ति में कवि क्या कहना चाहता है?|फूल के झड़ते ही उसकी सुगंध भी नष्ट हो जाती है|धन कमाने वाला पुरुष ही संसार में धन्य है|रूप और सुंदरता ही मनुष्य की सच्ची पहचान है|मनुष्य नहीं रहता, पर उसका यश फूल की सुगंध की तरह बना रहता है|D
+मलिक मुहम्मद जायसी का निवास-स्थान कहाँ था?|जायस|दिल्ली|राजापुर|देहरादून|A
+'पद्मावत' और 'अखरावट' के रचनाकार की एक अन्य कृति है-|चित्ररेखा|साहित्यलहरी|भक्तमाल|गीतावली|B
+'जागिए, ब्रजराज कुँवर, कैवल-कैसुम फूले' - यह पंक्ति किस शीर्षक कविता की है?|छप्पय|पद (तुलसीदास)|पद (सूरदास)|कवित|D
+नामादास के अनुसार किस कवि ने बिना पक्षपात के सबके हित की बात कही?|सूरदास|तुलसीदास|कबीर|रैदास|B
+सुगंधापासक रामभक्त कवि नामादास ...... के समकालीन थे।|तुलसीदास|मलिक मुहम्मद जायसी|भूषण|जयशंकर प्रसाद|A
+कवि भूषण को 'भूषण' की उपाधि किस राजा के द्वारा दी गई थी?|राजा शिव सिंह द्वारा|राजा रुद्रसाह के द्वारा|राजा विक्रमादित्य द्वारा|राजा राम सिंह द्वारा|B
+'शिवा बावनी' में संकलित मुक्तकों की संख्या है-|10|384|52|316|B
+छत्रसाल की करवाल (तलवार) का बखान किस कविता में किया गया है?|कट्टक|छप्पय|कवित्त|पद|C
+'कामायनी' की नायिका श्रद्धा के आत्मगान 'तुमुल कोलाहल कलह में' के कवि कौन है?|सुभद्रा कुमारी चौहान|शमशेर बहादुर सिंह|गजानन माधव मुक्तिबोध|जयशंकर प्रसाद|D
+'कामायनी' के कवि की अन्य रचना कौन-सी है?|मुकुल|प्रेम पथिक|चाँद का मुँह टेढ़ा है|कुछ कविताएँ|B
+श्रद्धा के गीत में मन 'चिर-विशाद' में विलीन है और 'व्यथा के तिमिर वन' में घिरा है। इस विषाद और व्यथा का कारण क्या है?|उषा (भोर) का आगमन|मलय पवन का बहना|जीवन का निरंतर संघर्ष और अशांति|वसंत (कुसुम ऋतु) का आगमन|C
+वर्ग 9 के बाद पढ़ाई अधूरी छोड़कर सुभद्रा कुमारी चौहान किस आंदोलन में कूद पड़ीं?|सविनय अवज्ञा आंदोलन|गदर पार्टी का आंदोलन|संपूर्ण क्रांति आंदोलन|असहयोग आंदोलन|D
+'राख से लीपा हुआ चौका' - यह पंक्ति किस शीर्षक कविता की है?|पुत्र-वियोग|अधिनायक|उषा|हार-जीत|A
+'स्थापुर (ग्वालियर) में जन्मे गजानन माधव मुक्तिबोध का जन्म-वर्ष है-|1921 ई०|1915 ई०|1917 ई०|1916 ई०|C
+'चाँद द्वारा एक, ....... की आहट एक।' - मुक्तिबोध की इस पंक्ति में रिक्त स्थान पर कौन-सा शब्द आएगा?|शब्द|प्राण|चित्र|जीवन|A
+'यहाँ नहीं है कोई'- किसकी कविता का अंतिम प्रश्न है?|निराला, छायावाद|रहीम, जीवनदर्शन|पंत, शिवानी|जयशंकर प्रसाद|A
+अशोक वाजपेयी की काव्य-कृति कौन-सी है?|हार-जीत|उषा|गोरी का घर|पहले नहीं थे कोई|A
+अशोक वाजपेयी की कविता-संग्रह में से एक है-|आलाप और प्रतिध्वनि|भूरी-भूरी खाक धूल|पागलट|इबारत से गिरी मायाएँ|C
+अशोक वाजपेयी संपादित ...... में रहकर साहित्य लेखन करते हैं।|सागर|दूज|वागर्थ|दिल्ली|C
+आधुनिकता बोध की कविता इनमें से कौन है?|गोरी का घर|हार-जीत|अधिनायक|यहाँ नहीं थे कोई|B
+आधुनिकता का कविता-संग्रह 'कविता के पास' किस वर्ष प्रकाशित हुआ?|1970|2000|2004|2007|C
+'रस्सी का टुकड़ा' कहानी में सांप्रदायिक सद्भाव के बीज किसान और किस पात्र के बीच संवाद से पनपते हैं?|भोला|मानसिंह|गोविंद सिंह|यमुना|D
+उत्तम चौधरी की कहानी इनमें से कौन-सी है?|रस्सी का टुकड़ा|बेरंगी|कल्क की मौत|उसने कहा था|A
+अफ्रीका देश का गाँधी जिन्हें लोगों ने कहानी कौन-सी है?|कल्क की मौत|बेरंगी|रस्सी का टुकड़ा|तिरिछ|A`;
+
+const questions = D.split('\n').map(r=>{const a=r.split('|');return {q:a[0],o:[a[1],a[2],a[3],a[4]],a:a[5].trim()};});
+
+const shortAnswerData = [
+  ["निबंध (कोई एक): (i) नशा: एक सामाजिक बुराई (ii) छात्र और अनुशासन (iii) स्वच्छता और स्वास्थ्य (iv) हमारे पड़ोसी-देश", "Ans. यहाँ छात्रों को अपने विचारों से निबंध लिखना है। (स्वयं लिखें)"],
+  ["व्याख्या (कोई दो): (i) \"जहाँ आदमी को अपनी विरादरी मजबूत बनाने के लिए खाने, पीने, चलने, फिरने आदि की जरूरत है, वहाँ बातचीत की भी उसको अत्यंत आवश्यकता है...\"", "Ans. सन्दर्भ: यह पंक्ति 'बातचीत' निबंध से ली गई है।\nप्रसंग: लेखक बातचीत की आवश्यकता पर प्रकाश डाल रहा है।\nव्याख्या: मनुष्य अपनी भावनाओं और विचारों को व्यक्त करने के लिए बातचीत पर निर्भर है। बातचीत के बिना उसका जीवन अधूरा है।"],
+  ["व्याख्या (कोई दो): (ii) \"नारी की पार्थिवता तब आवश्य हुई जब मानव जाति ने कृषि का आविष्कार किया...\"", "Ans. सन्दर्भ: यह पंक्ति 'अर्थनारीश्वर' निबंध से ली गई है।\nप्रसंग: लेखक नारी की स्थिति में आए बदलावों का वर्णन कर रहा है।\nव्याख्या: कृषि के आविष्कार के बाद मनुष्य स्थिर हुआ और उसने नारी को अपने साथ बाँध लिया, जिससे नारी की स्थिति में बदलाव आया।"]
+];
+const descriptiveQuestions = shortAnswerData.map((r,i)=>({q:r[0], a:r[1]}));
+
+const TOTAL = questions.length;
+let userName="", userAnswers=new Array(TOTAL).fill(null), clickHistory={};
+let timeLeft=195*60, timerInterval=null, startTime=0, submitted=false;
+let userIP="Fetching...", userLocation="Unknown", ipSource="-";
+let deviceDetails={}, behavioralData={tabSwitches:0,rightClicks:0,copyAttempts:0};
+let globalAdminData=[], currentModalUserIndex=-1, currentModalFilter='all', hasNotified50=false;
+
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+
+function fmtQuestion(text){
+  let s=esc(text);
+  s=s.replace(/\*\*(.+?)\*\*/g,'<span class="hl">$1</span>');
+  return s.replace(/\n/g,'<br>');
+}
+function fmtOpt(text){ return esc(text); }
+
+document.addEventListener("DOMContentLoaded",()=>{
+  const c=document.getElementById('desc-ans-container');
+  c.innerHTML = descriptiveQuestions.map(dq=>`
+    <div class="card p-5 border-l-4 border-l-primary">
+      <p class="font-bold text-ink mb-3 hindi text-[15px]">${fmtQuestion(dq.q)}<span class="badge-mark">विषयनिष्ठ</span></p>
+      <div class="text-sm text-ink bg-blue-50 p-4 rounded-xl overflow-x-auto hindi border border-blue-100"><b class="text-primary">उत्तर:</b> ${fmtQuestion(dq.a)}</div>
+    </div>`).join('');
+});
+
+/* ============= FORENSICS ============= */
+function getCanvasFingerprint(){ try{ const c=document.createElement('canvas'), x=c.getContext('2d'); x.textBaseline="top"; x.font="14px 'Arial'"; x.fillStyle="#f60"; x.fillRect(125,1,62,20); x.fillStyle="#069"; x.fillText("Studycare, testing fingerprint!",2,15); return btoa(c.toDataURL()).slice(-30); }catch(e){ return "Blocked"; } }
+async function getAudioFingerprint(){ try{ const ctx=new (window.OfflineAudioContext||window.webkitOfflineAudioContext)(1,44100,44100); const o=ctx.createOscillator(); o.type='triangle'; o.frequency.setValueAtTime(10000,ctx.currentTime); const c=ctx.createDynamicsCompressor(); c.threshold.setValueAtTime(-50,ctx.currentTime); o.connect(c); c.connect(ctx.destination); o.start(0); const b=await ctx.startRendering(); return b.getChannelData(0).slice(4500,5000).reduce((a,v)=>a+Math.abs(v),0).toString().slice(-10); }catch(e){ return "Blocked"; } }
+async function getHardwareDetails(){
+  let model=''; let ua=navigator.userAgent;
+  if (navigator.userAgentData && navigator.userAgentData.getHighEntropyValues){ try{ const h=await navigator.userAgentData.getHighEntropyValues(['model','platform','platformVersion']); if(h.model && h.model.trim()!=="") model=h.model; }catch(e){} }
+  if (!model||model==="K"||model==="Unknown"){
+    if (/iPhone/i.test(ua)) model="Apple iPhone";
+    else if (/iPad/i.test(ua)) model="Apple iPad";
+    else if (/Macintosh/i.test(ua)) model="Apple Mac";
+    else if (/Android/i.test(ua)){ const m1=ua.match(/Android\s[0-9\.]+;\s([^;)]+?)(?:\s+Build\/|\s*\))/); if(m1&&m1[1]&&m1[1]!=="K"&&!m1[1].includes("wv")) model=m1[1].trim(); else { const m2=ua.match(/Android\s[0-9\.]+;\s([a-zA-Z0-9_-]+)/); if(m2&&m2[1]!=="K") model=m2[1].trim(); } }
+    else if (/Windows NT/i.test(ua)) model="Windows PC";
+    else if (/Linux/i.test(ua)) model="Linux Device";
+  }
+  if (!model||model==="K") model="Privacy Blocked (Unknown)";
+  let battery="API Blocked"; try{ if(navigator.getBattery){ const b=await navigator.getBattery(); battery=`${Math.round(b.level*100)}% ${b.charging?'(Charging)':''}`; } }catch(e){}
+  let net="Unknown"; try{ const c=navigator.connection||navigator.mozConnection||navigator.webkitConnection; if(c) net=`${c.effectiveType||''} | ${c.downlink||'?'}Mbps`; }catch(e){}
+  let gpu="Unknown"; try{ const gl=document.createElement('canvas').getContext('webgl'); const d=gl.getExtension('WEBGL_debug_renderer_info'); if(d) gpu=gl.getParameter(d.UNMASKED_RENDERER_WEBGL); }catch(e){}
+  deviceDetails={ ua, model, platform:navigator.platform||'-', screen:`${screen.width}x${screen.height}`, cores:navigator.hardwareConcurrency||'-', memory:navigator.deviceMemory?navigator.deviceMemory+'GB':'-', lang:navigator.language||'-', tz:Intl.DateTimeFormat().resolvedOptions().timeZone||'-', battery, net, gpu, canvasHash:getCanvasFingerprint(), audioHash:await getAudioFingerprint() };
+}
+document.addEventListener('visibilitychange',()=>{ if(document.hidden) behavioralData.tabSwitches++; });
+document.addEventListener('contextmenu',()=>{ behavioralData.rightClicks++; });
+document.addEventListener('copy',()=>{ behavioralData.copyAttempts++; });
+
+async function getIPAndLocation(){
+  const sources=[
+    {url:'https://ipapi.co/json/', map:d=>({ip:d.ip,city:d.city,region:d.region,country:d.country_name,org:d.org,src:'ipapi.co'})},
+    {url:'https://ipwho.is/', map:d=>({ip:d.ip,city:d.city,region:d.region,country:d.country,org:d.connection?.isp,src:'ipwho.is'})}
+  ];
+  for (const s of sources){ try{ const r=await fetch(s.url); if(!r.ok) continue; const d=await r.json(); const m=s.map(d); if(m.ip){ userIP=m.ip; userLocation=`${m.city||''}, ${m.region||''}, ${m.country||''}`.replace(/^,\s*|,\s*$/g,''); ipSource=m.src; deviceDetails.ipOrg=m.org||'-'; return; } }catch(e){} }
+  userIP="Blocked"; ipSource="none";
+}
+
+getIPAndLocation().then(getHardwareDetails).then(async()=>{
+  try{
+    const counterRef=window.firebaseRef(window.firebaseDB,'global_counter_brilliant_hindi4');
+    const res=await window.firebaseRunTransaction(counterRef,c=>(c||0)+1);
+    if(!res.committed) return;
+    const visitorNum=res.snapshot.val();
+    const resultsRef=window.firebaseRef(window.firebaseDB,'brilliant_hindi4_results');
+    await window.firebasePush(resultsRef,{ name:`User ${visitorNum}`, event:"Website Visit", score:0,correct:0,wrong:0,unattempted:0,timeTaken:"-",totalClicks:0, ip:userIP,ipSource,location:userLocation, deviceModel:deviceDetails.model||'Unknown', deviceDetails, behavioralData, timestamp:new Date().toLocaleString(), ts:Date.now(), answers:{}, clickHistory:{} });
+  }catch(e){ console.error(e); }
+});
+
+/* ============= 5-CLICK ADMIN FIX ============= */
+window.tc = 0;
+window.tt = null;
+const titleEl = document.getElementById('main-title');
+if (titleEl) {
+  titleEl.addEventListener('click', () => {
+    window.tc++;
+    if (window.tc === 1) {
+      window.tt = setTimeout(() => { window.tc = 0; }, 2000);
+    }
+    titleEl.style.transform = 'scale(0.96)';
+    setTimeout(() => { titleEl.style.transform = 'scale(1)'; }, 120);
+    if (window.tc >= 5) {
+      clearTimeout(window.tt);
+      window.tc = 0;
+      window.openAdminPanel();
+    }
+  });
+}
+
+window.openAdminPanel = function(){
+  ['start-screen','result-screen','quiz-screen'].forEach(id=>{ const el=document.getElementById(id); if(el) el.classList.add('hidden'); });
+  document.getElementById('admin-screen').classList.remove('hidden');
+  window.loadAdminData();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+};
+
+window.exitAdmin = function(){
+  document.getElementById('admin-screen').classList.add('hidden');
+  document.getElementById('start-screen').classList.remove('hidden');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+};
+
+window.startQuiz=function(){
+  userName=document.getElementById('username').value.trim();
+  if(!userName){ alert("कृपया अपना नाम लिखें!"); return; }
+  document.getElementById('start-screen').classList.add('hidden');
+  document.getElementById('quiz-screen').classList.remove('hidden');
+  window.renderAllQuestions(); window.updateProgress(); startTime=Date.now(); window.startTimer();
+};
+
+window.renderAllQuestions=function(){
+  const container=document.getElementById('all-questions-container'); let html='';
+  questions.forEach((q,index)=>{
+    let optionsHTML=q.o.map((opt,i)=>`
+      <label class="block relative">
+        <input type="radio" name="q${index}" value="${LETTERS[i]}" class="option-radio" onchange="selectOption(${index}, '${LETTERS[i]}')">
+        <div class="option-label">
+          <span class="letter-box">${LETTERS[i]}</span>
+          <span class="text-[15px] text-ink leading-relaxed hindi flex-1 min-w-0">${fmtOpt(opt)}</span>
+        </div>
+      </label>`).join('');
+    html+=`
+      <div class="question-card p-4 md:p-6 mb-4 pl-5 md:pl-7" data-qindex="${index}">
+        <div class="flex items-start mb-4">
+          <span class="qnum-badge">${index+1}</span>
+          <div class="qtext hindi flex-1 min-w-0">${fmtQuestion(q.q)}</div>
+        </div>
+        <div class="flex flex-col gap-2.5">${optionsHTML}</div>
+      </div>`;
+  });
+  container.innerHTML=html;
+};
+
+window.switchTab=function(tab){
+  ['obj','desc'].forEach(t=>{
+    const el=document.getElementById('tab-'+t);
+    if(el) el.classList.toggle('active', t===tab);
+  });
+  document.getElementById('all-questions-container').classList.toggle('hidden', tab!=='obj');
+  document.getElementById('subjective-container').classList.toggle('hidden', tab!=='desc');
+};
+
+window.selectOption=function(qi,letter){
+  if(submitted) return;
+  userAnswers[qi]=letter;
+  if(!clickHistory[qi]) clickHistory[qi]=[];
+  const timeSpent=startTime?Math.floor((Date.now()-startTime)/1000):0;
+  clickHistory[qi].push({opt:letter,time:timeSpent});
+  window.updateProgress();
+  const attempted=userAnswers.filter(a=>a!==null).length;
+  if(attempted===50 && !hasNotified50){ hasNotified50=true; alert("⚠️ सूचना: बिहार बोर्ड में केवल 50 वस्तुनिष्ठ प्रश्नों का ही उत्तर देना है!"); }
+};
+
+window.updateProgress=function(){
+  const done=userAnswers.filter(a=>a!==null).length;
+  const el=document.getElementById('progress');
+  if(el) el.innerText=`(${done}/${TOTAL})`;
+  const bar=document.getElementById('progress-bar');
+  if(bar) bar.style.width = ((done/TOTAL)*100).toFixed(1)+'%';
+};
+
+window.startTimer=function(){
+  const display=document.getElementById('timer-display'); clearInterval(timerInterval);
+  timerInterval=setInterval(()=>{
+    if(timeLeft<=0){ clearInterval(timerInterval); alert("समय समाप्त! टेस्ट सबमिट किया गया।"); window.submitQuiz(true,"Timeout"); return; }
+    timeLeft--; const m=Math.floor(timeLeft/60), s=timeLeft%60;
+    display.innerText=`${m<10?'0':''}${m}:${s<10?'0':''}${s}`;
+    if(timeLeft<=300) display.classList.add('timer-warn'); else display.classList.remove('timer-warn');
+  },1000);
+};
+
+window.promptSubmit=function(){
+  if(submitted) return;
+  const left=userAnswers.filter(a=>a===null).length;
+  let msg="क्या आप वाकई टेस्ट सबमिट करना चाहते हैं?";
+  if(left>0) msg=`आपने ${left} प्रश्न छोड़े हैं। क्या आप वाकई सबमिट करना चाहते हैं?`;
+  if(confirm(msg)) window.submitQuiz(true,"Manual Submit");
+};
+
+window.submitQuiz=function(force,reason="Manual"){
+  if(submitted) return; clearInterval(timerInterval); submitted=true;
+  let score=0,correct=0,wrong=0,skipped=0;
+  questions.forEach((q,i)=>{ const ua=userAnswers[i]; if(ua===null) skipped++; else if(ua===q.a){ score++; correct++; } else wrong++; });
+  const percentage=Math.round((score/TOTAL)*100);
+
+  const scoreDisp=document.getElementById('inline-score-display');
+  scoreDisp.classList.remove('hidden');
+  document.getElementById('inline-score').innerText=score;
+  document.getElementById('inline-percentage').innerText=percentage+'%';
+  document.getElementById('inline-correct').innerText=`✅ ${correct} सही`;
+  document.getElementById('inline-wrong').innerText=`❌ ${wrong} गलत`;
+  document.getElementById('inline-left').innerText=`⚪ ${skipped} छोड़े`;
+
+  questions.forEach((q,index)=>{
+    const card=document.querySelector(`.question-card[data-qindex="${index}"]`); if(!card) return;
+    const labels=card.querySelectorAll('.option-label'); const ua=userAnswers[index];
+    labels.forEach((label,optIdx)=>{
+      const letter=LETTERS[optIdx]; label.style.pointerEvents='none';
+      if(letter===q.a){ label.classList.add('option-correct'); if(!label.querySelector('.badge-correct')){ const b=document.createElement('span'); b.className='badge-correct ml-auto'; b.textContent='✓ सही'; label.appendChild(b); } }
+      else if(ua===letter && letter!==q.a){ label.classList.add('option-wrong'); if(!label.querySelector('.badge-wrong')){ const b=document.createElement('span'); b.className='badge-wrong ml-auto'; b.textContent='✗ आपका उत्तर'; label.appendChild(b); } }
+    });
+  });
+
+  const btn=document.getElementById('submit-btn');
+  if(btn){ btn.innerText="✅ टेस्ट सबमिट हो गया"; btn.disabled=true; }
+  setTimeout(()=>{ scoreDisp.scrollIntoView({behavior:'smooth',block:'center'}); }, 100);
+
+  const secs=Math.floor((Date.now()-startTime)/1000), tTaken=`${Math.floor(secs/60)}m ${secs%60}s`;
+  let totalClicks=0; Object.values(clickHistory).forEach(a=>totalClicks+=a.length);
+  const resultsRef=window.firebaseRef(window.firebaseDB,'brilliant_hindi4_results');
+  window.firebasePush(resultsRef,{ name:userName,event:"Test Submitted",score,correct,wrong,unattempted:skipped,timeTaken:tTaken,totalClicks, ip:userIP,ipSource,location:userLocation, deviceModel:deviceDetails.model||'Unknown', deviceDetails, behavioralData, submitReason:reason, timestamp:new Date().toLocaleString(), ts:Date.now(), answers:userAnswers, clickHistory }).catch(e=>console.error(e));
+};
+
+window.loadAdminData=function(){
+  const tb=document.getElementById('admin-table-body'); tb.innerHTML='<tr><td colspan="9" class="text-center py-4 text-gray-500">Loading Data...</td></tr>';
+  const dbRef=window.firebaseRef(window.firebaseDB,'brilliant_hindi4_results');
+  window.firebaseGet(dbRef).then(snapshot=>{
+    if(!snapshot.exists()){ tb.innerHTML='<tr><td colspan="9" class="text-center py-4 text-gray-500">No data found yet.</td></tr>'; return; }
+    globalAdminData=[]; snapshot.forEach(c=>{ const val=c.val(); if(val&&typeof val==='object'){ val._key=c.key; globalAdminData.push(val); } });
+    globalAdminData.sort((a,b)=>(b.ts||0)-(a.ts||0)); renderAdminTable(globalAdminData);
+  }).catch(e=>{ tb.innerHTML=`<tr><td colspan="9" class="text-center py-4 text-red-500 font-bold">Error: ${esc(e.message)}</td></tr>`; });
+};
+
+function renderAdminTable(data){
+  const tb=document.getElementById('admin-table-body'); let html='';
+  data.forEach(d=>{
+    const originalIndex=globalAdminData.indexOf(d);
+    const eventBadge=d.event==='Website Visit'?'<span class="bg-slate-200 text-slate-700 px-2 py-1 rounded text-xs font-bold">Visit</span>':'<span class="bg-emerald-100 text-emerald-800 px-2 py-1 rounded text-xs font-bold">Test</span>';
+    const ts=d.behavioralData?d.behavioralData.tabSwitches:0;
+    const tsColor=ts>3?'text-red-500 font-bold':(ts>0?'text-orange-500 font-bold':'text-gray-500');
+    const modelStr=d.deviceModel||(d.deviceDetails?d.deviceDetails.model:'Unknown');
+    html+=`<tr class="admin-row border-b border-slate-100" onclick="openUserModal(${originalIndex})">
+      <td class="p-3 text-xs text-gray-500">${esc(d.timestamp)}</td><td class="p-3">${eventBadge}</td>
+      <td class="p-3 font-bold text-gray-800">${esc(d.name)}</td><td class="p-3 font-bold text-primary">${esc(d.score)}</td>
+      <td class="p-3 text-correct font-semibold">${esc(d.correct)}</td><td class="p-3 text-wrong font-semibold">${esc(d.wrong)}</td>
+      <td class="p-3 font-bold text-blue-600">${esc(d.totalClicks||0)}</td><td class="p-3 ${tsColor}">${ts}</td>
+      <td class="p-3 text-xs text-gray-500">${esc(modelStr)}</td></tr>`;
+  });
+  tb.innerHTML=html;
+}
+
+window.filterAdminData=function(){
+  const q=document.getElementById('admin-search').value.toLowerCase();
+  const f=globalAdminData.filter(d=>(d.name&&d.name.toLowerCase().includes(q))||(d.ip&&d.ip.toLowerCase().includes(q))||(d.deviceModel&&d.deviceModel.toLowerCase().includes(q)));
+  renderAdminTable(f);
+};
+
+window.openUserModal=function(index){ currentModalUserIndex=index; currentModalFilter='all'; renderUserModal(); };
+
+window.renderUserModal=function(){
+  const user=globalAdminData[currentModalUserIndex]; if(!user) return;
+  const modal=document.getElementById('userModal'), title=document.getElementById('modal-title'), body=document.getElementById('modal-body');
+  title.innerText=`Forensics: ${user.name}`;
+  let answersArr=Array.isArray(user.answers)?user.answers:[], clickHist=user.clickHistory||{};
+  let correctList=[],wrongList=[],highConfusionCount=0;
+  for(const [qi,clicks] of Object.entries(clickHist)){ if(!Array.isArray(clicks)||clicks.length===0) continue; if(clicks.length>=4) highConfusionCount++; }
+  let questionsData=[];
+  if(user.event==='Test Submitted'&&answersArr.length){
+    answersArr.forEach((ans,i)=>{ const q=questions[i]; if(!q) return; const qNum=i+1, ch=clickHist[i]||[]; let status='skipped'; if(ans===q.a){ correctList.push(qNum); status='correct'; } else if(ans){ wrongList.push(qNum); status='wrong'; } questionsData.push({q,ans,qNum,status,ch}); });
+  }
+  const bd=user.behavioralData||{tabSwitches:0,rightClicks:0,copyAttempts:0}, dd=user.deviceDetails||{}, finalModel=user.deviceModel||dd.model||"Unknown Device";
+  let html=`
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+    <div class="bg-blue-50 p-3 rounded-xl border border-blue-200 text-center"><div class="text-xs text-blue-600 font-bold mb-1">Tab Switches</div><div class="text-2xl font-black ${bd.tabSwitches>2?'text-red-500':'text-blue-700'}">${bd.tabSwitches}</div></div>
+    <div class="bg-orange-50 p-3 rounded-xl border border-orange-200 text-center"><div class="text-xs text-orange-600 font-bold mb-1">Right Clicks</div><div class="text-2xl font-black text-orange-700">${bd.rightClicks}</div></div>
+    <div class="bg-red-50 p-3 rounded-xl border border-red-200 text-center"><div class="text-xs text-red-600 font-bold mb-1">Copy Attempts</div><div class="text-2xl font-black text-red-700">${bd.copyAttempts}</div></div>
+    <div class="bg-purple-50 p-3 rounded-xl border border-purple-200 text-center"><div class="text-xs text-purple-600 font-bold mb-1">High Confusion</div><div class="text-2xl font-black text-purple-700">${highConfusionCount}</div></div>
+  </div>
+  <div class="bg-gray-50 p-4 rounded-xl border border-gray-200">
+    <h4 class="font-bold text-primary mb-3 flex items-center gap-2"><span class="text-xl">🌐</span> Network & Location</h4>
+    <div class="space-y-2 text-sm"><p><b>IP:</b> <span class="font-mono bg-gray-200 px-1 rounded">${esc(user.ip)}</span></p><p><b>Location:</b> ${esc(user.location)}</p><p><b>ISP:</b> ${esc(dd.ipOrg||'-')}</p></div>
+  </div>
+  <div class="bg-gray-50 p-4 rounded-xl border border-gray-200">
+    <h4 class="font-bold text-primary mb-3 flex items-center gap-2"><span class="text-xl">📱</span> Device & Hardware</h4>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-4 gap-y-2 text-sm">
+      <p class="text-lg font-bold text-gray-800 col-span-1 md:col-span-2">Model: <span class="text-primary">${esc(finalModel)}</span></p>
+      <p><b>Platform:</b> ${esc(dd.platform||'-')}</p><p><b>Screen:</b> ${esc(dd.screen||'-')}</p>
+      <p><b>Cores:</b> ${esc(dd.cores||'-')} | <b>RAM:</b> ${esc(dd.memory||'-')}</p><p><b>Battery:</b> ${esc(dd.battery||'-')}</p>
+    </div>
+    <div class="mt-4 pt-3 border-t border-gray-200"><p class="text-xs mb-1 text-gray-500"><b>Canvas Hash:</b></p><div class="fingerprint-hash">${esc(dd.canvasHash||'Not Collected')}</div><p class="text-xs mb-1 mt-2 text-gray-500"><b>Audio Hash:</b></p><div class="fingerprint-hash">${esc(dd.audioHash||'Not Collected')}</div></div>
+  </div>`;
+
+  if(user.event==='Test Submitted'){
+    html+=`<div class="bg-white p-4 rounded-xl border-2 border-primary/30">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 gap-4">
+        <h4 class="font-bold text-primary flex items-center gap-2"><span class="text-xl">📝</span> Question-wise Breakdown</h4>
+        <div class="flex gap-2 w-full md:w-auto">
+          <button onclick="setModalFilter('all')" class="flex-1 md:flex-none px-4 py-1.5 rounded-lg text-sm font-bold ${currentModalFilter==='all'?'bg-primary text-white':'bg-gray-100 text-gray-700'}">All (${questionsData.length})</button>
+          <button onclick="setModalFilter('correct')" class="flex-1 md:flex-none px-4 py-1.5 rounded-lg text-sm font-bold ${currentModalFilter==='correct'?'bg-green-500 text-white':'bg-green-50 text-green-700'}">Correct (${correctList.length})</button>
+          <button onclick="setModalFilter('wrong')" class="flex-1 md:flex-none px-4 py-1.5 rounded-lg text-sm font-bold ${currentModalFilter==='wrong'?'bg-red-500 text-white':'bg-red-50 text-red-700'}">Wrong (${wrongList.length})</button>
+        </div>
+      </div>
+      <div class="max-h-[500px] overflow-y-auto pr-2 space-y-4" id="modal-questions-container"></div></div>`;
+  } else {
+    html+=`<div class="bg-blue-50 p-4 rounded-xl border border-blue-100 text-sm text-blue-800 font-semibold text-center">User visited but did not start/submit.</div>`;
+  }
+  body.innerHTML=html;
+  if(user.event==='Test Submitted') renderModalQuestions(questionsData);
+  modal.classList.remove('hidden'); modal.classList.add('flex');
+};
+
+window.setModalFilter=function(f){ currentModalFilter=f; window.renderUserModal(); };
+
+function renderModalQuestions(allData){
+  const container=document.getElementById('modal-questions-container'); if(!container) return;
+  let filteredData=allData;
+  if(currentModalFilter==='correct') filteredData=allData.filter(d=>d.status==='correct');
+  else if(currentModalFilter==='wrong') filteredData=allData.filter(d=>d.status==='wrong');
+  filteredData.sort((a,b)=>a.qNum-b.qNum);
+  if(filteredData.length===0){ container.innerHTML='<p class="text-gray-500 text-center py-4">No questions match this filter.</p>'; return; }
+  let html='';
+  filteredData.forEach(d=>{
+    const {q,ans,qNum,status,ch}=d;
+    let statusBadge,rowBg,borderCol;
+    if(status==='correct'){ statusBadge=`<span class="px-2 py-0.5 rounded bg-green-200 text-green-800 text-[10px] font-bold">✅ सही</span>`; rowBg='bg-green-50/50'; borderCol='border-green-200'; }
+    else if(status==='wrong'){ statusBadge=`<span class="px-2 py-0.5 rounded bg-red-200 text-red-800 text-[10px] font-bold">❌ गलत</span>`; rowBg='bg-red-50/50'; borderCol='border-red-200'; }
+    else { statusBadge=`<span class="px-2 py-0.5 rounded bg-gray-200 text-gray-800 text-[10px] font-bold">छोड़ा</span>`; rowBg='bg-gray-50'; borderCol='border-gray-200'; }
+    html+=`<div class="p-4 rounded-xl border-l-4 ${borderCol} ${rowBg} border border-gray-100 flex flex-col gap-2">
+      <div class="flex justify-between items-start gap-2"><div class="font-bold text-gray-800 text-sm md:text-base leading-snug hindi"><span class="qnum-badge">${qNum}</span>${fmtQuestion(q.q)}</div><div>${statusBadge}</div></div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs md:text-sm hindi">
+        <div class="text-gray-600"><b>आपका उत्तर:</b> ${ans?`<span class="${status==='wrong'?'hl-wrong':'hl-correct'}">${ans}) ${fmtOpt(q.o[LETTERS.indexOf(ans)])}</span>`:'<span class="italic text-gray-400">नहीं दिया</span>'}</div>
+        <div class="text-gray-600"><b>सही उत्तर:</b> <span class="hl-correct">${q.a}) ${fmtOpt(q.o[LETTERS.indexOf(q.a)])}</span></div>
+      </div></div>`;
+  });
+  container.innerHTML=html;
+}
+
+window.closeModal=function(){ const m=document.getElementById('userModal'); m.classList.add('hidden'); m.classList.remove('flex'); };
+
+window.exportToCSV=function(){
+  if(globalAdminData.length===0) return alert("No data to export!");
+  let csvContent="data:text/csv;charset=utf-8,Date,Event,Name,Score,Correct,Wrong,Skipped,Clicks,TabSwitches,Time,IP,Location,Device\n";
+  globalAdminData.forEach(row=>{ const ts=row.behavioralData?row.behavioralData.tabSwitches:0; const model=row.deviceModel||(row.deviceDetails?row.deviceDetails.model:'Unknown'); csvContent+=`${row.timestamp},${row.event},"${row.name}",${row.score},${row.correct},${row.wrong},${row.unattempted},${row.totalClicks},${ts},${row.timeTaken},${row.ip},"${row.location}",${model}\n`; });
+  const encodedUri=encodeURI(csvContent); const link=document.createElement("a");
+  link.setAttribute("href",encodedUri); link.setAttribute("download","brilliant_hindi4_forensics.csv");
+  document.body.appendChild(link); link.click(); document.body.removeChild(link);
+};
+</script>
+</body>
+</html>

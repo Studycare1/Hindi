@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studycare - Hindi Model Paper 4 (Forensic)</title>
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: { sans: ['Poppins','system-ui','sans-serif'], hindi: ['"Noto Sans Devanagari"','"Mangal"','serif'] },
+      colors: {
+        primary:'#0ea5e9', primaryDark:'#0284c7', primaryLight:'#e0f2fe',
+        correct:'#10b981', wrong:'#ef4444', unattempted:'#94a3b8',
+        ink:'#0f172a', paper:'#f0f9ff'
+      }
+    }
+  }
+}
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --blue:#0ea5e9; --blue-d:#0284c7; --ink:#0f172a;
+    --paper:#f0f9ff; --card:#ffffff;
+    --green:#10b981; --red:#ef4444; --slate:#64748b;
+  }
+  *{ -webkit-tap-highlight-color: transparent; }
+  html,body{ overscroll-behavior-y:contain; }
+  body{
+    background:
+      radial-gradient(1100px 500px at 12% -8%, #bae6fd 0%, transparent 60%),
+      radial-gradient(900px 480px at 90% 0%, #e0f2fe 0%, transparent 55%),
+      linear-gradient(180deg,#f0f9ff 0%, #e0f2fe 40%, #f8fafc 100%);
+    color:var(--ink);
+    font-family:'Poppins','Noto Sans Devanagari',system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    min-height:100vh;
+  }
+  .glass { background: rgba(255,255,255,.78); backdrop-filter: blur(14px) saturate(140%); border:1px solid rgba(255,255,255,.9); }
+  .card { background: var(--card); border:1px solid #e0f2fe; border-radius:20px; }
+
+  #main-title{
+    font-size: 2.4rem; letter-spacing:-.5px;
+    background: linear-gradient(180deg,#38bdf8 0%, #0ea5e9 55%, #0284c7 100%);
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 4px 10px rgba(14,165,233,.25)); transition: transform .15s ease;
+  }
+  #main-title:hover{ transform: scale(1.02); }
+  @media(min-width:768px){ #main-title{ font-size: 3.1rem; } }
+
+  .btn-3d {
+    position:relative; display:inline-flex; align-items:center; justify-content:center;
+    gap:.55rem; font-weight:700; color:#fff; border-radius:16px;
+    padding:.95rem 1.4rem; background:linear-gradient(180deg,#38bdf8 0%, #0ea5e9 55%, #0284c7 100%);
+    box-shadow: 0 1px 0 #0284c7, 0 2px 0 #0369a1, 0 3px 0 #075985, 0 4px 0 #0c4a6e, 0 10px 20px rgba(14,165,233,.35);
+    transform: translateY(0); transition: transform .08s ease, box-shadow .08s ease, filter .15s ease;
+    border:1px solid rgba(255,255,255,.25); text-shadow: 0 1px 0 rgba(0,0,0,.18);
+    user-select:none; cursor:pointer;
+  }
+  .btn-3d:hover{ transform: translateY(-1px); filter:brightness(1.05); }
+  .btn-3d:active{ transform: translateY(3px); box-shadow: 0 1px 0 #0c4a6e, 0 2px 0 #0c4a6e, inset 0 1px 2px rgba(0,0,0,.18); }
+  .btn-3d:disabled{ filter:grayscale(.3) brightness(.9); cursor:not-allowed; transform:none; }
+
+  .btn-3d-light{
+    color:#0ea5e9; background:linear-gradient(180deg,#ffffff 0%, #e0f2fe 100%);
+    box-shadow: 0 1px 0 #bae6fd, 0 2px 0 #7dd3fc, 0 3px 0 #38bdf8, 0 4px 0 #0ea5e9, 0 8px 14px rgba(14,165,233,.18);
+    border:1px solid #bae6fd; text-shadow:none;
+  }
+  .btn-3d-green{
+    background: linear-gradient(180deg,#34d399 0%, #10b981 55%, #059669 100%);
+    box-shadow: 0 1px 0 #059669, 0 2px 0 #047857, 0 3px 0 #065f46, 0 4px 0 #064e3b, 0 10px 20px rgba(16,185,129,.35);
+  }
+
+  .tab-btn{ position:relative; padding:.7rem 1.1rem; border-radius:14px; font-weight:700; font-size:.86rem; white-space:nowrap; transition: all .18s ease; border:1px solid #e0f2fe; color:#334155; background:#f8fafc; cursor:pointer; }
+  .tab-btn.active{ color:#fff; background:linear-gradient(180deg,#38bdf8, #0ea5e9 60%, #0284c7); border-color:#0ea5e9; box-shadow: 0 6px 16px rgba(14,165,233,.3); }
+
+  .question-card{
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    border:1px solid #e0f2fe; border-radius: 22px;
+    box-shadow: 0 2px 4px rgba(15,23,42,.03), 0 12px 28px rgba(14,165,233,.06);
+    position:relative; overflow:hidden; animation: cardIn .35s ease both;
+  }
+  .question-card::before{
+    content:""; position:absolute; left:0; top:0; bottom:0; width:6px;
+    background: linear-gradient(180deg,#38bdf8, #0ea5e9 60%, #0284c7);
+    border-radius:22px 0 0 22px;
+  }
+  @keyframes cardIn{ from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none} }
+
+  .qnum-badge{
+    display:inline-flex; align-items:center; justify-content:center;
+    min-width:2.6em; height:2.6em; padding:0 .6em;
+    background: linear-gradient(180deg,#38bdf8, #0ea5e9 60%, #0284c7);
+    color:#fff; font-weight:800; font-size:.9rem; border-radius:14px;
+    margin-right:.6rem; vertical-align:middle; flex-shrink:0;
+  }
+
+  .qtext{ font-size:1.045rem; line-height:1.85; color:#0f172a; font-weight:600; }
+  @media(min-width:768px){ .qtext{ font-size:1.11rem; } }
+
+  .option-label{
+    position:relative; display:flex; align-items:flex-start; gap:.75rem;
+    padding:.9rem 1rem; border-radius:16px; cursor:pointer;
+    border:1.6px solid #f1f5f9; background:#ffffff; transition: all .16s ease;
+  }
+  .option-label:hover{ border-color:#7dd3fc; background:#f0f9ff; transform:translateY(-1px); }
+
+  .letter-box{
+    flex-shrink:0; width:2.1rem; height:2.1rem; display:flex; align-items:center; justify-content:center;
+    border-radius:11px; font-weight:800; font-size:.85rem; color:#46557a;
+    background:linear-gradient(180deg,#ffffff,#f0f9ff); border:1.6px solid #bae6fd;
+  }
+  .option-radio{ display:none; }
+  .option-radio:checked + .option-label{ border-color:#0ea5e9; background: linear-gradient(180deg,#f0f9ff, #e0f2fe); }
+  .option-radio:checked + .option-label .letter-box{ background: linear-gradient(180deg,#38bdf8, #0ea5e9 60%, #0284c7); border-color:#0ea5e9; color:#fff; }
+
+  .option-correct{ background: linear-gradient(180deg,#ecfdf5, #d1fae5) !important; border-color:#10b981 !important; }
+  .option-correct .letter-box{ background: linear-gradient(180deg,#34d399, #10b981 60%, #059669) !important; color:#fff !important; border-color:#10b981 !important; }
+  .option-wrong{ background: linear-gradient(180deg,#fef2f2, #fee2e2) !important; border-color:#ef4444 !important; }
+  .option-wrong .letter-box{ background: linear-gradient(180deg,#f87171, #ef4444 60%, #b91c1c) !important; color:#fff !important; border-color:#ef4444 !important; }
+
+  .hl{ background:#fef08a; color:#854d0e; padding:1px 5px; border-radius:5px; font-weight:700; }
+  .hl-correct{ background:#d1fae5; color:#065f46; padding:1px 5px; border-radius:5px; font-weight:700; }
+  .hl-wrong{ background:#fee2e2; color:#991b1b; padding:1px 5px; border-radius:5px; font-weight:700; }
+
+  .badge-mark{ display:inline-flex; align-items:center; font-size:10.5px; font-weight:800; color:#0ea5e9; background:#e0f2fe; padding:3px 9px; border-radius:999px; margin-left:.5em; vertical-align:middle; border:1px solid #bae6fd; }
+  .badge-correct{ background: linear-gradient(180deg,#34d399, #10b981); color:#fff; font-size:10.5px; font-weight:800; padding:3px 8px; border-radius:999px; }
+  .badge-wrong{ background: linear-gradient(180deg,#f87171, #ef4444); color:#fff; font-size:10.5px; font-weight:800; padding:3px 8px; border-radius:999px; }
+
+  .timer-pill{
+    background: linear-gradient(180deg,#ffffff,#f0f9ff); color:#0ea5e9; font-weight:800; font-size:1rem;
+    padding:.45rem 1rem; border-radius:12px; border:1px solid #bae6fd;
+    font-variant-numeric: tabular-nums; min-width:96px; text-align:center;
+  }
+  .timer-warn{ color:#ef4444; animation: pulse 1.2s infinite; }
+  @keyframes pulse{ 0%,100%{opacity:1} 50%{opacity:.55} }
+
+  .progress-bar-outer{ height:6px; background:#e0f2fe; border-radius:999px; overflow:hidden; }
+  .progress-bar-inner{ height:100%; background:linear-gradient(90deg,#38bdf8,#0ea5e9); border-radius:999px; transition: width .35s ease; }
+
+  .fingerprint-hash{ font-family:ui-monospace,monospace; font-size:10px; background:#e0f2fe; padding:3px 6px; border-radius:5px; word-break:break-all; }
+
+  .admin-row{ transition: background .12s ease; }
+  .admin-row:hover{ background:#f0f9ff; cursor:pointer; }
+
+  .modal-scroll::-webkit-scrollbar{ width:8px; }
+  .modal-scroll::-webkit-scrollbar-thumb{ background:#bae6fd; border-radius:8px; }
+
+  .pill-heading{ display:inline-flex; align-items:center; font-size:.78rem; font-weight:800; color:#0ea5e9; background:#e0f2fe; padding:5px 12px; border-radius:999px; }
+
+  @media (max-width:640px){
+    .btn-3d{ padding:.85rem 1.1rem; font-size:.92rem; }
+    .qnum-badge{ min-width:2.2em; height:2.2em; font-size:.8rem; }
+    .qtext{ font-size:.98rem; }
+    #main-title{ font-size: 2rem; }
+  }
+  @keyframes popIn { 0%{opacity:0;transform:scale(.95)} 100%{opacity:1;transform:scale(1)} }
+</style>
+</head>
+<body class="pb-24">
+
+<!-- ========== HEADER ========== -->
+<div class="pt-8 pb-4 relative">
+  <div class="max-w-5xl mx-auto px-4 flex items-center justify-between">
+    <div>
+      <div class="text-[18px] font-black tracking-[4px] text-primary/70 uppercase mb-1">Studycare</div>
+      <h1 id="main-title" class="font-extrabold cursor-pointer select-none tracking-tight leading-tight">
+        XII <span style="background:linear-gradient(180deg,#7dd3fc,#0ea5e9 60%,#0284c7);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;">Hindi Paper 4</span>
+      </h1>
+      <p class="text-sm md:text-base text-slate-500 font-semibold mt-1">• हिन्दी • 100 MCQs • 195 Minutes</p>
+    </div>
+    <div class="hidden md:flex items-center gap-2">
+      <div class="pill-heading">🔒 Forensic Mode</div>
+      <div class="pill-heading">📘 Bihar Board</div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== START SCREEN ========== -->
+<div class="max-w-3xl mx-auto px-4 my-4" id="start-screen">
+  <div class="glass rounded-3xl p-6 md:p-8 shadow-[0_10px_40px_-12px_rgba(14,165,233,.25)]">
+    <div class="rounded-2xl p-5 mb-6" style="background:linear-gradient(135deg,#e0f2fe,#bae6fd); border:1px solid #7dd3fc;">
+      <div class="flex items-start gap-3">
+        <div class="text-2xl">📝</div>
+        <div>
+          <h4 class="text-primary font-bold mb-1">परीक्षार्थियों के लिए निर्देश</h4>
+          <ul class="text-sm space-y-1 text-slate-700 list-disc ml-4">
+            <li>कुल वस्तुनिष्ठ प्रश्न: <b>100</b> (किन्हीं 50 का उत्तर दें) | <b>समय: 3 घंटे 15 मिनट</b></li>
+            <li>खण्ड-अ: वस्तुनिष्ठ प्रश्न (1–100, प्रत्येक 1 अंक)</li>
+            <li>खण्ड-ब: विषयनिष्ठ प्रश्न (निबंध, व्याख्या आदि)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <label class="block text-sm font-bold text-ink mb-2">आपका पूरा नाम</label>
+    <input type="text" id="username"
+      class="w-full px-4 py-3.5 rounded-2xl border-2 border-slate-200 focus:border-primary focus:ring-4 focus:ring-primary/15 outline-none mb-6 transition-all text-lg bg-white"
+      placeholder="शुरू करने के लिए नाम लिखें">
+    <button class="btn-3d w-full text-lg" onclick="startQuiz()">
+      <span class="text-xl">▶</span> टेस्ट शुरू करें
+    </button>
+  </div>
+</div>
+
+<!-- ========== QUIZ SCREEN ========== -->
+<div id="quiz-screen" class="hidden">
+  <div class="sticky top-0 z-40 bg-white/85 backdrop-blur-xl border-b border-slate-200/70 shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-b from-sky-500 to-sky-700 flex items-center justify-center text-white font-black shadow-md">H4</div>
+        <div class="min-w-0">
+          <div class="text-xs text-slate-500 font-semibold">हिन्दी H-4 <span id="progress" class="text-primary font-black"></span></div>
+          <div class="text-sm font-extrabold text-ink truncate">Hindi Model Paper 4</div>
+        </div>
+      </div>
+      <div id="timer-display" class="timer-pill">195:00</div>
+    </div>
+    <div class="max-w-5xl mx-auto px-4 pb-2">
+      <div class="progress-bar-outer"><div class="progress-bar-inner" id="progress-bar" style="width:0%"></div></div>
+    </div>
+    <div class="max-w-5xl mx-auto px-4 pb-3 flex gap-2 overflow-x-auto">
+      <button onclick="switchTab('obj')" id="tab-obj" class="tab-btn active">खण्ड-अ • वस्तुनिष्ठ</button>
+      <button onclick="switchTab('desc')" id="tab-desc" class="tab-btn">खण्ड-ब • विषयनिष्ठ</button>
+    </div>
+  </div>
+
+  <div class="max-w-5xl mx-auto px-3 md:px-4 mt-4" id="all-questions-container"></div>
+  <div id="subjective-container" class="hidden max-w-5xl mx-auto px-3 md:px-4 mt-4"><div id="desc-ans-container" class="space-y-4"></div></div>
+
+  <div class="text-center mt-10 mb-6 px-4">
+    <button id="submit-btn" class="btn-3d btn-3d-green w-full md:w-auto text-lg md:px-16" onclick="promptSubmit()">
+      <span class="text-xl">✅</span> टेस्ट सबमिट करें
+    </button>
+  </div>
+
+  <div id="inline-score-display" class="hidden max-w-5xl mx-auto px-3 md:px-4 mb-10">
+    <div class="card p-6 text-center animate-[popIn_.35s_ease-out]">
+      <div class="pill-heading mb-3">📊 आपका परिणाम</div>
+      <div class="flex justify-center flex-wrap gap-8 items-center mt-2">
+        <div><div class="text-5xl font-black text-primary" id="inline-score">0</div><div class="text-xs text-slate-500 font-bold mt-1">स्कोर / 100</div></div>
+        <div class="w-px h-14 bg-slate-200 hidden md:block"></div>
+        <div><div class="text-5xl font-black text-emerald-600" id="inline-percentage">0%</div><div class="text-xs text-slate-500 font-bold mt-1">प्रतिशत</div></div>
+      </div>
+      <div class="flex justify-center flex-wrap gap-3 mt-5 text-sm font-bold">
+        <span class="text-emerald-700 bg-emerald-50 border border-emerald-200 px-4 py-2 rounded-xl" id="inline-correct">✅ 0 सही</span>
+        <span class="text-red-700 bg-red-50 border border-red-200 px-4 py-2 rounded-xl" id="inline-wrong">❌ 0 गलत</span>
+        <span class="text-slate-600 bg-slate-100 border border-slate-200 px-4 py-2 rounded-xl" id="inline-left">⚪ 0 छोड़े</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== ADMIN SCREEN ========== -->
+<div class="hidden max-w-7xl mx-auto my-6 p-4 md:p-6" id="admin-screen">
+  <div class="card p-5 md:p-6 shadow-xl">
+    <div class="flex items-center justify-between flex-wrap gap-3 mb-5">
+      <div>
+        <div class="pill-heading mb-1">🔒 Forensic Admin</div>
+        <h2 class="text-xl md:text-2xl font-extrabold text-ink">Session Analytics</h2>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <input type="text" id="admin-search" onkeyup="filterAdminData()" placeholder="Search name, IP, device..." class="px-3 py-2 rounded-xl border border-slate-200 outline-none text-sm w-56 focus:border-primary">
+        <button class="btn-3d btn-3d-light text-sm py-2 px-4" onclick="loadAdminData()">🔄 Refresh</button>
+        <button class="btn-3d btn-3d-green text-sm py-2 px-4" onclick="exportToCSV()">⬇ CSV</button>
+        <button class="btn-3d btn-3d-light text-sm py-2 px-4" onclick="exitAdmin()">Exit</button>
+      </div>
+    </div>
+    <div class="overflow-x-auto rounded-xl border border-slate-200">
+      <table class="w-full text-sm text-left whitespace-nowrap">
+        <thead class="bg-gradient-to-b from-sky-500 to-sky-700 text-white text-xs uppercase tracking-wider">
+          <tr><th class="p-3">Time</th><th class="p-3">Event</th><th class="p-3">Name</th><th class="p-3">Score</th><th class="p-3">✅</th><th class="p-3">❌</th><th class="p-3">Clicks</th><th class="p-3">Tabs</th><th class="p-3">Device</th></tr>
+        </thead>
+        <tbody id="admin-table-body" class="divide-y divide-slate-100"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ========== MODAL ========== -->
+<div id="userModal" class="hidden fixed inset-0 z-[100] bg-slate-900/60 backdrop-blur-sm flex justify-center items-center p-3">
+  <div class="bg-white rounded-3xl shadow-2xl w-full max-w-5xl max-h-[95vh] flex flex-col overflow-hidden animate-[popIn_.2s_ease-out]">
+    <div class="flex justify-between items-center p-4 border-b bg-slate-50">
+      <h2 id="modal-title" class="text-lg font-extrabold text-primary truncate">User Forensics</h2>
+      <button onclick="closeModal()" class="w-9 h-9 rounded-full bg-white border border-slate-200 text-slate-500 hover:text-red-500 hover:border-red-300 text-2xl leading-none flex items-center justify-center">&times;</button>
+    </div>
+    <div id="modal-body" class="modal-scroll p-4 md:p-6 overflow-y-auto space-y-5 text-sm"></div>
+  </div>
+</div>
+
+<!-- ========== MAIN SCRIPT ========== -->
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+import { getDatabase, ref, push, get, runTransaction } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyARE0CwN3iqfgFfmTrSv-tZ0EDiXiIeaIM",
+  authDomain: "studycare-physics.firebaseapp.com",
+  databaseURL: "https://studycare-physics-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "studycare-physics",
+  storageBucket: "studycare-physics.firebasestorage.app",
+  messagingSenderId: "72712119080",
+  appId: "1:72712119080:web:4476868e6eb2b4ad28661d"
+};
+const app = initializeApp(firebaseConfig);
+const database = getDatabase(app);
+window.firebaseDB = database; window.firebaseRef = ref; window.firebasePush = push; window.firebaseRunTransaction = runTransaction; window.firebaseGet = get;
+
+const LETTERS = ['A','B','C','D'];
+
+// ================== HINDI MODEL PAPER 4 QUESTIONS ==================
+const D=`'मैं असहाय विवश बैठी ही रही उठ गया छोना मेरा'--यह पंक्ति किस शीर्षक कविता से है?|गाँव का घर|हार-जीत|पुत्र विधोग|उषा|C
+वाक्य के आवश्यक अंग है--|एक|दो|तीन|चार|B
+'बातचीत' शीर्षक निबंध के अनुसार जो कुछ मवाद या धुआं जमा रहता है, वह भाप बनकर निकल पड़ता है। कैसे?|बहस करके|झगड़ा करके|बातचीत के जरिए|हंसने से|C
+'शिवालय' शब्द कौन समास है?|द्विगु समास|अव्ययीभाव समास|तत्पुरुष समास|कर्मधारय समास|C
+'तीर्थयात्रा' शब्द कौन समास है?|द्विगु समास|बहुव्रीहि समास|तत्पुरुष समास|अव्ययीभाव समास|C
+'मालती' किस कहानी की पात्र है?|सिपाही की माँ|रोज|तिरिछ|गौरा|B
+'अंकुरित' शब्द में प्रत्यय है--|अ|रित|इत|त|C
+'हास्यास्पद' शब्द में प्रत्यय है--|द|स्पद|यास्पद|आस्पद|D
+'ओ सदानीरा' शीर्षक पाठ किस विधा के अन्तर्गत आता है?|निबन्ध|कहानी|कविता|नाटक|A
+'रोटी मत खाओ, क्योंकि वह जली है--कौन सर्वनाम है?|अनिश्चयवाचक|संबंधवाचक|निश्चयवाचक|प्रश्नवाचक|B
+वह कौन है, जो पड़ा रो रहा है--किस सर्वनाम का उदाहरण है?|निश्चयवाचक|संबंधवाचक|प्रश्नवाचक|अनिश्चयवाचक|C
+वस्तुधारोगी मानव और धर्माध मानव--एक ही सिक्के के दो पहलू है--यह पंक्ति किसके द्वारा लिखी गयी है?|उदय प्रकाश|जे कृष्णमूर्ति|मलयज|जगदीशचंद्र माथुर|B
+मोहन राकेश के पिता का क्या नाम था?|मदन मोहन मुगलानी|कृष्णमोहन मुगलानी|राधाकृष्ण मुगलानी|रामकृष्ण मुगलानी|B
+'ओ सदानीरा' शीर्षक निबंध में वर्णित मन कैसे ताल है?|गहरे|छोटे और विशाल|उथले और छिछले|गहरे और विशाल|B
+'अब तक वह सो गया होगा' वाक्य है--|विधिवाचक|इच्छावाचक|संदेशवाचक|आज्ञावाचक|C
+'चित्ररेखा' किस कवि की रचना है?|जायसी|मुक्तिबोध|जयशंकर प्रसाद|रघुवीर सहाय|C
+हिन्दी साहित्य में गजानन माधव मुक्तिबोध का उदय कैसे कवि के रूप में हुआ?|प्रयोगवादी|प्रगतिवादी|प्रद्यवादी|छायावादी|B
+'हाथ का मैल होना' मुहावरे का अर्थ है--|गंदा होना|कीमती होना|तुच्छ होना|सच होना|C
+'तृतीय बोलना' मुहावरे का अर्थ है--|बदल जाना|धाक जमना|दुःखी होना|आवाज बिगड़ जाना|D
+ज्ञानेन्द्रपति बिहार लोकसेवा आयोग द्वारा चयनित होकर किस पद पर पदस्थापित हुए?|प्रखण्ड विकास पदाधिकारी|कारा-अधीक्षक|पुलिस-उपाधीक्षक|अंचलाधिकारी|B
+'वैद्य' का विलोम है--|नवैद्य|अवैद्य|कुवैद्य|इनमें से कोई नहीं|B
+'नयन' का सन्धि-विछेद है--|ने + अन|न + यन|ने + एन|इनमें से कोई नहीं|A
+'बातचीत' शीर्षक के निबन्धकार है—|नामवर सिह|बालकृष्ण भट्ट|जै कृष्णमूर्ति|उदय प्रकाश|B
+'आनन्दित' में कौन-सा प्रत्यय है?|दित|इत|दित|इत|B
+'अकल का अंधा' मुहावरे का अर्थ है—|दृष्टिहीन होना|मुख्य होना|चालाक होना|इनमें से कोई नहीं|A
+कौन-सी रचना बालकृष्ण भट्ट की नहीं है?|नूतन ब्रह्मचारी|सौ अजान एक सुजान|सद्भाव का अभाव|परीक्षा गुरु|C
+भारतीय सिपाहियों का किसके साथ संघर्ष हुआ था?|फ्रांसीसियों के साथ|तुर्कों के साथ|अंग्रेजों के साथ|जर्मनों के साथ|C
+किस अस्पताल में 'दिनकर' का निधन हुआ था?|अपोलो अस्पताल|श्रीराम नसिंह होम|पी.एम.एसी.एच. पटना|विलिंगडन नसिंह होम|D
+'दिनकर' को किस कृति पर भारतीय ज्ञानपीठ पुरस्कार प्राप्त हुआ?|अर्थनारीश्वर|उर्वशी|हुंकार|कुरुक्षेत्र|B
+कौन-सी रचना अज्ञेय की नहीं है?|अपने-अपने अजनबी|भग्नदूत|एक बूँद सहसा उछली|तिरिछ|D
+कौन-सा निबंध भगत सिंह का लिखा हुआ नहीं है?|अछूत समस्या|सत्याग्रह और हड़तालें|नवरात्र|मैं नास्तिक क्यों हूँ|C
+'तीनकठिया' प्रथा का संबंध है—|ईख से|तम्बाकू से|मसाला से|नील से|D
+निम्नलिखित में बिशनी की पड़ोसिन कौन है?|आभा|विमला|कुन्ती|माधुरी|B
+कौन-सी पुस्तक नामवर सिंह की है?|पीली छतरीवाली लड़की|'पृथ्वीराज रासो की भाषा'|अंतराल|न आनेवाला कल|B
+'जूठन' क्या है?|कहानी|उपन्यास|रिपोर्टाज|आत्मकथा|D
+'आपको क्या चाहिए?' वाक्य है—|आज्ञावाचक|इच्छावाचक|प्रश्नवाचक|विधिवाचक|C
+'आपकी यात्रा मंगलमय हो!' वाक्य है—|संदेहवाचक|इच्छावाचक|विधिवाचक|प्रश्नवाचक|B
+किनका लेखन विकसित या विकासशील दुनिया तथा अविकसित अफ्रीका के बीच की दूरी दिखाता है?|मोपासों|लोपेज|चेखव|मलयज|B
+'अदरख' शब्द है—|स्त्रीलिंग|पुल्लिंग|उभयलिंग|इनमें से कोई नहीं|B
+'गुस्सा' शब्द है—|स्त्रीलिंग|पुल्लिंग|उभयलिंग|इनमें से कोई नहीं|B
+'नीरस' का संधि-विच्छेद है—|नी + रस|नि + रस|निर् + रस|नीर + स|B
+कहानी विद्या को आधुनिक क्य देने वे किनका सम्प्रेषणीय योग्यत है?|मोपासों|लोपेज|चेखव|मलयज|B
+'संसार' शब्द कौन संज्ञा है?|समूहवाचक|व्यक्तिवाचक|भाववाचक|जातिवाचक|D
+अंतोन चेखव की कहानी है—|क्लर्क की मौत|रस्सी का टुकड़ा|बेरंगी|तिरिछ|A
+'शीर्षक भयकी देना' मुहावरा का अर्थ है—|डॉक हॉकना|बढ़ा-चढ़ाकर बताना|प्रसन्न होना|दुखी होना|B
+'विद्यालय' का सन्धि-विच्छेद है—|विद्या + लय|विद्या + अलय|विद्य + आलय|विद्या + आलय|D
+'आपे से बाहर होना' मुहावरे का अर्थ है—|घर से बाहर हो जाना|बहुत क्रोधित होना|पागल हो जाना|दुखी होना|B
+'गौव का घर' शीर्षक कविता किस कविता-संग्रह से ली है?|मातृभूमि|युगवाणी|पुरानी कविताएँ|नई कविताएँ|A
+'मानवता' शब्द में कौन संज्ञा है?|जातिवाचक|व्यक्तिवाचक|भाववाचक|समूहवाचक|C
+'मोती' का लिंग निर्णय करें:|पुलिंग|स्त्रीलिंग|उभयलिंग|इनमें से कोई नहीं|A
+'कामायनी' महाकाव्य में कामायनी कौन है?|मनु|श्रद्धा|इड़ा|पुरुरवा|B
+'द फर्स्ट एंड लास्ट प्रीडम' किसकी कृति है?|अब्दुल कलाम आजाद|पट्टाटीप सीतारमैया|जै कृष्णमूर्ति|जाविर हुसैन|C
+जायसी रचित 'पद्मावत' की भाषा क्या है?|अवधी|ब्रज|खड़ीबोली|अवसाद|A
+वस्तुभावाची से मिलने से पूर्व सूर किस भाव के पद गाते हैं?|प्रेम|विरक्ति|हास्य|अवसाद|B
+इनमें से कौन-सी रचना तुलसी की है?|लानपत्रिका|प्रणयपत्रिका|सीता स्वयंवर|दिनपत्रिका|C
+'कानि' का अर्थ होता है?|एक आँख का न होना|एक कानवाला|अविश्वास|विश्वास, प्रतीति|D
+शिवाजी के पुत्र का नाम था—|रुद्रप्रताप|शाहूजी|भानुप्रताप|यज्ञसेन|B
+प्रसादजी के पिता का नाम था—|रविरत्न प्रसाद साहु|देवी प्रसाद साहु|कालिका प्रसाद साहु|चंडिका प्रसाद साहु|C
+सुभद्रा कुमारी चौहान का जन्म कब हुआ?|16 अगस्त, 1904 ई को|2 जुलाई, 1920 ई को|18 मई, 1930 ई को|12 अगस्त, 1905 ई को|A
+कौन-सी कृति शमशेर बहादुर सिंह की नहीं है?|इतने पास अपने|उदिता|टूटी हुई बिखरी हुई|भारत : इतिहास और संस्कृति|D
+कौन-सी रचना मुक्तिबोध की है?|दिव्यदान|मुझे चाँद चाहिए|भोर का तारा|चाँद का मुँह टेढ़ा|D
+सरोज किस संधि का उदाहरण है?|स्वर संधि|व्यंजन संधि|विसर्ग संधि|इनमें से कोई नहीं|A
+परमात्मा किस संधि का उदाहरण है?|यण संधि|गुण संधि|वृद्धि संधि|दीर्घ संधि|B
+'नवग्रह' शब्द किस समास का उदाहरण है?|द्विगु|अव्ययीभाव|कर्मधारय|तत्पुरुष|A
+अधिकरण तत्पुरुष में—|पहला पद प्रधान होता है|दूसरा पद प्रधान होता है|दोनों पद प्रधान होते है|प्रथम एवं तृतीय पद प्रधान होता है|B
+'चतुरानन' शब्द किस समास का उदाहरण है?|बहुव्रीहि|अव्ययीभाव|कर्मधारय|तत्पुरुष|C
+अनुकूल का विलोम है?|प्रतिकूल|विल्कूल|अनु|कूल|A
+श्रीगणेश का विलोम है?|श्रीराधा|विनाश|इतिश्री|इनमें से कोई नहीं|C
+मानव का विलोम है?|राक्षस|दानव|आदमी|मनुष्य|B
+निम्नलिखित में स्त्री प्रत्यय होगा?|नशीला|भवदीय|भावुक|याचिका|D
+निम्नलिखित में से कौन-सा शब्द प्रत्यय से बना है?|देहदान|पीकदान|जीवनदान|धनदान|B
+पति का पर्यायवाची नहीं है?|वस्तुभाव|स्वामी|भार्या|धन्य|C
+अमिय का पर्यायवाची है?|विष|सुधा|मधु|आय|B
+'उड़न छु होना' मुहावरा का क्या अर्थ होगा?|जादू करना|यंकट देखकर भागना|नजर न आना|डर का छिपना|C
+'कामकाज में कोरा होना' मुहावरा का क्या अर्थ होगा?|काम न करना|काम समाप्त करना|काम पूरा न करना|काम न जानना|D
+आरोग्य का पर्यायवाची नहीं है?|निरोग|स्वस्थ|रोगी|अच्छा|C`;
+
+const questions = D.split('\n').map(r=>{const a=r.split('|');return {q:a[0],o:[a[1],a[2],a[3],a[4]],a:a[5].trim()};});
+
+const shortAnswerData = [
+  ["निबंध (कोई एक): (i) पर्यावरण संरक्षण (ii) विज्ञान के चमत्कार (iii) राष्ट्रभाषा हिन्दी", "Ans. यहाँ छात्रों को अपने विचारों से निबंध लिखना है। (स्वयं लिखें)"],
+  ["व्याख्या (कोई दो): (i) \"हमें तो नीतियों से झगड़ा है...\"", "Ans. सन्दर्भ: यह पंक्ति 'संपूर्ण क्रांति' से ली गई है।\nप्रसंग: जयप्रकाश नारायण गलत नीतियों के विरोध की बात कह रहे हैं।\nव्याख्या: लेखक का कहना है कि वे किसी व्यक्ति या दल के विरोधी नहीं हैं, बल्कि गलत नीतियों और सिद्धांतों के विरोधी हैं।"],
+  ["व्याख्या (कोई दो): (ii) \"नहीं मानक, तू इसे नहीं मारेगा...\"", "Ans. सन्दर्भ: यह पंक्ति 'तिरिछ' कहानी से ली गई है।\nप्रसंग: कहानी का मुख्य पात्र तिरिछ को मारने से मना कर रहा है।\nव्याख्या: यहाँ मानवीय संवेदना और करुणा को दर्शाया गया है।"]
+];
+const descriptiveQuestions = shortAnswerData.map((r,i)=>({q:r[0], a:r[1]}));
+
+const TOTAL = questions.length;
+let userName="", userAnswers=new Array(TOTAL).fill(null), clickHistory={};
+let questionFirstSeen = {};
+let timeLeft=195*60; // 195 minutes
+let timerInterval=null, startTime=0, submitted=false;
+let userIP="Fetching...", userLocation="Unknown", ipSource="-";
+let deviceDetails={}, behavioralData={tabSwitches:0,rightClicks:0,copyAttempts:0};
+let globalAdminData=[], currentModalUserIndex=-1, currentModalFilter='all';
+
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function fmtQuestion(text){ let safe=esc(text); safe=safe.replace(/\*\*(.+?)\*\*/g,'<span class="hl">$1</span>'); return safe.replace(/\n/g,'<br>'); }
+
+document.addEventListener("DOMContentLoaded",()=>{
+  const c=document.getElementById('desc-ans-container');
+  c.innerHTML = descriptiveQuestions.length ? descriptiveQuestions.map(dq=>`
+    <div class="card p-5 border-l-4 border-l-primary mb-4">
+      <p class="font-bold text-ink mb-3 text-[15px]">${fmtQuestion(dq.q)}<span class="badge-mark">2 Marks</span></p>
+      <div class="text-sm text-ink bg-sky-50 p-4 rounded-xl overflow-x-auto border border-sky-100"><b class="text-primary">Answer:</b> ${dq.a}</div>
+    </div>`).join('') : '<p class="text-center text-gray-500 py-6">No descriptive questions.</p>';
+});
+
+// Forensics
+function getCanvasFingerprint(){ try{ const c=document.createElement('canvas'), x=c.getContext('2d'); x.textBaseline="top"; x.font="14px 'Arial'"; x.fillStyle="#f60"; x.fillRect(125,1,62,20); x.fillStyle="#069"; x.fillText("Studycare, testing fingerprint!",2,15); return btoa(c.toDataURL()).slice(-30); }catch(e){ return "Blocked"; } }
+async function getAudioFingerprint(){ try{ const ctx=new (window.OfflineAudioContext||window.webkitOfflineAudioContext)(1,44100,44100); const o=ctx.createOscillator(); o.type='triangle'; o.frequency.setValueAtTime(10000,ctx.currentTime); const c=ctx.createDynamicsCompressor(); c.threshold.setValueAtTime(-50,ctx.currentTime); o.connect(c); c.connect(ctx.destination); o.start(0); const b=await ctx.startRendering(); return b.getChannelData(0).slice(4500,5000).reduce((a,v)=>a+Math.abs(v),0).toString().slice(-10); }catch(e){ return "Blocked"; } }
+async function getHardwareDetails(){
+  let model=''; let ua=navigator.userAgent;
+  if (navigator.userAgentData && navigator.userAgentData.getHighEntropyValues){ try{ const h=await navigator.userAgentData.getHighEntropyValues(['model','platform','platformVersion']); if(h.model && h.model.trim()!=="") model=h.model; }catch(e){} }
+  if (!model||model==="K"||model==="Unknown"){
+    if (/iPhone/i.test(ua)) model="Apple iPhone";
+    else if (/iPad/i.test(ua)) model="Apple iPad";
+    else if (/Macintosh/i.test(ua)) model="Apple Mac";
+    else if (/Android/i.test(ua)){ const m1=ua.match(/Android\s[0-9\.]+;\s([^;)]+?)(?:\s+Build\/|\s*\))/); if(m1&&m1[1]&&m1[1]!=="K"&&!m1[1].includes("wv")) model=m1[1].trim(); else { const m2=ua.match(/Android\s[0-9\.]+;\s([a-zA-Z0-9_-]+)/); if(m2&&m2[1]!=="K") model=m2[1].trim(); } }
+    else if (/Windows NT/i.test(ua)) model="Windows PC";
+    else if (/Linux/i.test(ua)) model="Linux Device";
+  }
+  if (!model||model==="K") model="Privacy Blocked (Unknown)";
+  let battery="API Blocked"; try{ if(navigator.getBattery){ const b=await navigator.getBattery(); battery=`${Math.round(b.level*100)}% ${b.charging?'(Charging)':''}`; } }catch(e){}
+  let net="Unknown"; try{ const c=navigator.connection||navigator.mozConnection||navigator.webkitConnection; if(c) net=`${c.effectiveType||''} | ${c.downlink||'?'}Mbps | RTT: ${c.rtt||'?'}ms`; }catch(e){}
+  let gpu="Unknown"; try{ const gl=document.createElement('canvas').getContext('webgl'); const d=gl.getExtension('WEBGL_debug_renderer_info'); if(d) gpu=gl.getParameter(d.UNMASKED_RENDERER_WEBGL); }catch(e){}
+  deviceDetails={ ua, model, platform:navigator.platform||'-', screen:`${screen.width}x${screen.height} (${window.devicePixelRatio}x DPR)`, cores:navigator.hardwareConcurrency||'-', memory:navigator.deviceMemory?navigator.deviceMemory+'GB':'-', lang:navigator.language||'-', tz:Intl.DateTimeFormat().resolvedOptions().timeZone||'-', battery, net, gpu, canvasHash:getCanvasFingerprint(), audioHash:await getAudioFingerprint() };
+}
+document.addEventListener('visibilitychange',()=>{ if(document.hidden) behavioralData.tabSwitches++; });
+document.addEventListener('contextmenu',()=>{ behavioralData.rightClicks++; });
+document.addEventListener('copy',()=>{ behavioralData.copyAttempts++; });
+
+async function getIPAndLocation(){
+  const sources=[
+    {url:'https://ipapi.co/json/', map:d=>({ip:d.ip,city:d.city,region:d.region,country:d.country_name,org:d.org,src:'ipapi.co'})},
+    {url:'https://ipwho.is/', map:d=>({ip:d.ip,city:d.city,region:d.region,country:d.country,org:d.connection?.isp,src:'ipwho.is'})}
+  ];
+  for (const s of sources){ try{ const r=await fetch(s.url); if(!r.ok) continue; const d=await r.json(); const m=s.map(d); if(m.ip){ userIP=m.ip; userLocation=`${m.city||''}, ${m.region||''}, ${m.country||''}`.replace(/^,\s*|,\s*$/g,''); ipSource=m.src; deviceDetails.ipOrg=m.org||'-'; return; } }catch(e){} }
+  userIP="Blocked"; ipSource="none";
+}
+
+getIPAndLocation().then(getHardwareDetails).then(async()=>{
+  try{
+    const counterRef=window.firebaseRef(window.firebaseDB,'global_counter_hindi_paper4');
+    const res=await window.firebaseRunTransaction(counterRef,c=>(c||0)+1);
+    if(!res.committed) return;
+    const visitorNum=res.snapshot.val();
+    const resultsRef=window.firebaseRef(window.firebaseDB,'hindi_paper4_results');
+    await window.firebasePush(resultsRef,{ name:`User ${visitorNum}`, event:"Website Visit", score:0,correct:0,wrong:0,unattempted:0,timeTaken:"-",totalClicks:0, ip:userIP,ipSource,location:userLocation, deviceModel:deviceDetails.model||'Unknown', deviceDetails, behavioralData, timestamp:new Date().toLocaleString(), ts:Date.now(), answers:{}, clickHistory:{} });
+  }catch(e){ console.error(e); }
+});
+
+window.tc=0; window.tt;
+const titleEl = document.getElementById('main-title');
+if (titleEl) {
+  titleEl.addEventListener('click', () => {
+    window.tc++;
+    if (window.tc === 1) window.tt = setTimeout(() => window.tc = 0, 2000);
+    titleEl.style.transform = 'scale(0.96)';
+    setTimeout(() => { titleEl.style.transform = 'scale(1)'; }, 120);
+    if (window.tc >= 5) { clearTimeout(window.tt); window.tc = 0; window.openAdminPanel(); }
+  });
+}
+
+window.startQuiz=function(){
+  userName=document.getElementById('username').value.trim();
+  if(!userName){ alert("Please enter your name!"); return; }
+  document.getElementById('start-screen').classList.add('hidden');
+  document.getElementById('quiz-screen').classList.remove('hidden');
+  window.renderAllQuestions(); window.updateProgress(); startTime=Date.now(); window.startTimer();
+};
+
+window.renderAllQuestions=function(){
+  const container=document.getElementById('all-questions-container'); let html='';
+  questions.forEach((q,index)=>{
+    let optionsHTML=q.o.map((opt,i)=>`
+      <label class="block relative">
+        <input type="radio" name="q${index}" value="${LETTERS[i]}" class="option-radio" onchange="selectOption(${index}, '${LETTERS[i]}')">
+        <div class="option-label">
+          <span class="letter-box">${LETTERS[i]}</span>
+          <span class="text-[15px] text-ink leading-relaxed flex-1 min-w-0">${esc(opt)}</span>
+        </div>
+      </label>`).join('');
+    html+=`
+      <div class="question-card p-4 md:p-6 mb-4 pl-5 md:pl-7" data-qindex="${index}">
+        <div class="flex items-start mb-4">
+          <span class="qnum-badge">${index+1}</span>
+          <div class="qtext flex-1 min-w-0">${fmtQuestion(q.q)}</div>
+        </div>
+        <div class="flex flex-col gap-2.5">${optionsHTML}</div>
+      </div>`;
+  });
+  container.innerHTML=html;
+};
+
+window.switchTab=function(tab){
+  ['obj','desc'].forEach(t=>{
+    const el = document.getElementById('tab-'+t);
+    if(el) el.classList.toggle('active', t === tab);
+  });
+  document.getElementById('all-questions-container').classList.toggle('hidden', tab !== 'obj');
+  document.getElementById('subjective-container').classList.toggle('hidden', tab !== 'desc');
+};
+
+window.selectOption=function(qi,letter){
+  if(submitted) return;
+  userAnswers[qi]=letter;
+  if(!clickHistory[qi]) clickHistory[qi]=[];
+  if(!questionFirstSeen[qi]) questionFirstSeen[qi]=Math.floor((Date.now()-startTime)/1000);
+  const timeSpent=Math.floor((Date.now()-startTime)/1000);
+  clickHistory[qi].push({opt:letter,time:timeSpent});
+  window.updateProgress();
+};
+
+window.updateProgress=function(){
+  const done = userAnswers.filter(a => a !== null).length;
+  const el = document.getElementById('progress');
+  if(el) el.innerText = `(${done}/${TOTAL})`;
+  const bar = document.getElementById('progress-bar');
+  if(bar) bar.style.width = ((done/TOTAL)*100).toFixed(1) + '%';
+};
+
+window.startTimer=function(){
+  const display=document.getElementById('timer-display'); clearInterval(timerInterval);
+  timerInterval=setInterval(()=>{
+    if(timeLeft<=0){ clearInterval(timerInterval); alert("Time up! Test submitted."); window.submitQuiz(true); return; }
+    timeLeft--; const h=Math.floor(timeLeft/3600), m=Math.floor((timeLeft%3600)/60), s=timeLeft%60;
+    display.innerText = `${h}:${m<10?'0':''}${m}:${s<10?'0':''}${s}`;
+    if(timeLeft<=300) display.classList.add('timer-warn'); else display.classList.remove('timer-warn');
+  },1000);
+};
+
+window.promptSubmit=function(){
+  if(submitted) return;
+  const left=userAnswers.filter(a=>a===null).length;
+  let msg="Are you sure you want to submit your test?";
+  if(left>0) msg=`You left ${left} questions unattempted. Are you sure you want to submit?`;
+  if(confirm(msg)) window.submitQuiz(true);
+};
+
+window.submitQuiz=function(force){
+  if(submitted) return; clearInterval(timerInterval); submitted=true;
+  
+  let score=0,correct=0,wrong=0,skipped=0;
+  questions.forEach((q,i)=>{ const ua=userAnswers[i]; if(ua===null) skipped++; else if(ua===q.a){ score++; correct++; } else wrong++; });
+  const percentage=Math.round((score/TOTAL)*100);
+
+  const scoreDisp=document.getElementById('inline-score-display');
+  if(scoreDisp){
+    scoreDisp.classList.remove('hidden');
+    document.getElementById('inline-score').innerText=score;
+    document.getElementById('inline-percentage').innerText=percentage+'%';
+    document.getElementById('inline-correct').innerText=`✅ ${correct} Correct`;
+    document.getElementById('inline-wrong').innerText=`❌ ${wrong} Wrong`;
+    document.getElementById('inline-left').innerText=`⚪ ${skipped} Skipped`;
+  }
+
+  questions.forEach((q,index)=>{
+    const card=document.querySelector(`.question-card[data-qindex="${index}"]`); 
+    if(!card) return;
+    const labels=card.querySelectorAll('.option-label'); const ua=userAnswers[index];
+    labels.forEach((label,optIdx)=>{
+      const letter=LETTERS[optIdx]; label.style.pointerEvents='none';
+      if(letter===q.a){ label.classList.add('option-correct'); if(!label.querySelector('.badge-correct')){ const b=document.createElement('span'); b.className='badge-correct ml-auto'; b.textContent='✓ Correct'; label.appendChild(b); } }
+      else if(ua===letter && letter!==q.a){ label.classList.add('option-wrong'); if(!label.querySelector('.badge-wrong')){ const b=document.createElement('span'); b.className='badge-wrong ml-auto'; b.textContent='✗ Your Answer'; label.appendChild(b); } }
+    });
+  });
+
+  const btn=document.getElementById('submit-btn');
+  if(btn){ btn.innerText="✅ Test Submitted"; btn.disabled=true; }
+  setTimeout(()=>{ if(scoreDisp) scoreDisp.scrollIntoView({behavior:'smooth',block:'center'}); }, 100);
+
+  const secs=Math.floor((Date.now()-startTime)/1000), tTaken=`${Math.floor(secs/60)}m ${secs%60}s`;
+  let totalClicks=0; Object.values(clickHistory).forEach(a=>totalClicks+=a.length);
+  
+  const resultsRef=window.firebaseRef(window.firebaseDB,'hindi_paper4_results');
+  window.firebasePush(resultsRef,{ 
+    name:userName,
+    event:"Test Submitted",
+    score,
+    correct,
+    wrong,
+    unattempted:skipped,
+    timeTaken:tTaken,
+    totalClicks,
+    ip:userIP,
+    ipSource,
+    location:userLocation, 
+    deviceModel:deviceDetails.model||'Unknown', 
+    deviceDetails, 
+    behavioralData, 
+    timestamp:new Date().toLocaleString(), 
+    ts:Date.now(), 
+    answers:userAnswers, 
+    clickHistory,        
+    questionFirstSeen    
+  }).catch(e=>console.error(e));
+};
+
+window.openAdminPanel=function(){ ['start-screen','result-screen','quiz-screen'].forEach(id=>{ const el=document.getElementById(id); if(el) el.classList.add('hidden'); }); document.getElementById('admin-screen').classList.remove('hidden'); window.loadAdminData(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+window.exitAdmin=function(){ document.getElementById('admin-screen').classList.add('hidden'); document.getElementById('start-screen').classList.remove('hidden'); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+
+window.loadAdminData=function(){
+  const tb=document.getElementById('admin-table-body'); tb.innerHTML='<tr><td colspan="9" class="text-center py-4 text-gray-500">Loading Data...</td></tr>';
+  const dbRef=window.firebaseRef(window.firebaseDB,'hindi_paper4_results');
+  window.firebaseGet(dbRef).then(snapshot=>{
+    if(!snapshot.exists()){ tb.innerHTML='<tr><td colspan="9" class="text-center py-4 text-gray-500">No data found yet.</td></tr>'; return; }
+    globalAdminData=[]; snapshot.forEach(c=>{ const val=c.val(); if(val&&typeof val==='object'){ val._fbKey=c.key; globalAdminData.push(val); } });
+    globalAdminData.sort((a,b)=>(b.ts||0)-(a.ts||0)); renderAdminTable(globalAdminData);
+  }).catch(e=>{ tb.innerHTML=`<tr><td colspan="9" class="text-center py-4 text-red-500 font-bold">Error: ${esc(e.message)}</td></tr>`; });
+};
+
+function renderAdminTable(data){
+  const tb=document.getElementById('admin-table-body'); if (data.length === 0) { tb.innerHTML = '<tr><td colspan="9" class="text-center py-4 text-gray-500">No matching records.</td></tr>'; return; }
+  let html='';
+  data.forEach(d=>{
+    const originalIndex=globalAdminData.findIndex(x => x._fbKey === d._fbKey);
+    const eventBadge=d.event==='Website Visit'?'<span class="bg-slate-200 text-slate-700 px-2 py-1 rounded text-xs font-bold">Visit</span>':'<span class="bg-emerald-100 text-emerald-800 px-2 py-1 rounded text-xs font-bold">Test</span>';
+    const ts=d.behavioralData?d.behavioralData.tabSwitches:0;
+    const tsColor=ts>3?'text-red-500 font-bold':(ts>0?'text-orange-500 font-bold':'text-gray-500');
+    const modelStr=d.deviceModel||(d.deviceDetails?d.deviceDetails.model:'Unknown');
+    html+=`<tr class="admin-row border-b border-slate-100" data-idx="${originalIndex}" onclick="openUserModalFromRow(this)">
+      <td class="p-3 text-xs text-gray-500">${esc(d.timestamp)}</td><td class="p-3">${eventBadge}</td>
+      <td class="p-3 font-bold text-gray-800">${esc(d.name)}</td><td class="p-3 font-bold text-primary">${esc(d.score)}</td>
+      <td class="p-3 text-correct font-semibold">${esc(d.correct)}</td><td class="p-3 text-wrong font-semibold">${esc(d.wrong)}</td>
+      <td class="p-3 font-bold text-blue-600">${esc(d.totalClicks||0)}</td><td class="p-3 ${tsColor}">${ts}</td>
+      <td class="p-3 text-xs text-gray-500">${esc(modelStr)}</td></tr>`;
+  });
+  tb.innerHTML=html;
+}
+
+window.openUserModalFromRow=function(rowEl){ const idx=parseInt(rowEl.dataset.idx,10); if(isNaN(idx)||idx<0) return; window.openUserModal(idx); };
+window.filterAdminData=function(){ const query=(document.getElementById('admin-search').value||'').toLowerCase().trim(); if(!query){ renderAdminTable(globalAdminData); return; } const filtered=globalAdminData.filter(d=>(d.name&&String(d.name).toLowerCase().includes(query))||(d.ip&&String(d.ip).toLowerCase().includes(query))||(d.deviceModel&&String(d.deviceModel).toLowerCase().includes(query))||(d.deviceDetails&&d.deviceDetails.model&&String(d.deviceDetails.model).toLowerCase().includes(query))); renderAdminTable(filtered); };
+window.openUserModal=function(index){ currentModalUserIndex=index; currentModalFilter='all'; renderUserModal(); };
+
+function detectDoubt(ch) {
+  if (!ch || ch.length === 0) return { level: 'None', changes: 0, timeSpent: 0, sequence: '-' };
+  const changes = ch.length - 1;
+  const firstTime = ch[0].time;
+  const lastTime = ch[ch.length - 1].time;
+  const timeSpent = lastTime - firstTime;
+  let level = 'Low';
+  if (changes >= 3 || timeSpent > 60) level = 'High';
+  else if (changes >= 2 || timeSpent > 30) level = 'Medium';
+  else if (changes === 0 && timeSpent < 10) level = 'Instant';
+  const sequence = ch.map(c => (typeof c === 'object' ? c.opt : c)).join(' → ');
+  return { level, changes, timeSpent, sequence };
+}
+
+window.renderUserModal=function(){
+  const user=globalAdminData[currentModalUserIndex]; if(!user) return;
+  const modal=document.getElementById('userModal'), title=document.getElementById('modal-title'), body=document.getElementById('modal-body');
+  title.innerText=`Forensics: ${user.name}`;
+  
+  let answersArr = Array.isArray(user.answers) ? user.answers : (user.answers ? Object.values(user.answers) : []);
+  let clickHist = user.clickHistory || {};
+  let qFirstSeen = user.questionFirstSeen || {};
+  
+  let correctList=[],wrongList=[],doubtList=[],highConfusionCount=0;
+  let questionsData=[];
+  
+  if(user.event==='Test Submitted' && answersArr.length > 0){
+    answersArr.slice(0, questions.length).forEach((ans, i) => {
+      const q=questions[i]; if(!q) return; 
+      const qNum=i+1;
+      const ch = clickHist[i] || clickHist[String(i)] || [];
+      const doubt = detectDoubt(ch);
+      let status='skipped'; 
+      if(ans===q.a){ correctList.push(qNum); status='correct'; } 
+      else if(ans){ wrongList.push(qNum); status='wrong'; }
+      if (doubt.level === 'High') { doubtList.push(qNum); highConfusionCount++; }
+      questionsData.push({q,ans,qNum,status,ch,doubt,firstSeen:qFirstSeen[i]??null}); 
+    });
+  }
+
+  const bd=user.behavioralData||{tabSwitches:0,rightClicks:0,copyAttempts:0}, dd=user.deviceDetails||{}, finalModel=user.deviceModel||dd.model||"Unknown Device";
+  const accuracy = questionsData.length ? ((correctList.length / questionsData.length) * 100).toFixed(1) : 0;
+
+  let html=`
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+    <div class="bg-blue-50 p-3 rounded-xl border border-blue-200 text-center"><div class="text-xs text-blue-600 font-bold mb-1">Tab Switches</div><div class="text-2xl font-black ${bd.tabSwitches>2?'text-red-500':'text-blue-700'}">${bd.tabSwitches}</div></div>
+    <div class="bg-orange-50 p-3 rounded-xl border border-orange-200 text-center"><div class="text-xs text-orange-600 font-bold mb-1">Right Clicks</div><div class="text-2xl font-black text-orange-700">${bd.rightClicks}</div></div>
+    <div class="bg-red-50 p-3 rounded-xl border border-red-200 text-center"><div class="text-xs text-red-600 font-bold mb-1">Copy Attempts</div><div class="text-2xl font-black text-red-700">${bd.copyAttempts}</div></div>
+    <div class="bg-purple-50 p-3 rounded-xl border border-purple-200 text-center"><div class="text-xs text-purple-600 font-bold mb-1">High Doubt</div><div class="text-2xl font-black text-purple-700">${highConfusionCount}</div></div>
+  </div>
+  <div class="bg-gray-50 p-4 rounded-xl border border-gray-200">
+    <h4 class="font-bold text-primary mb-3 flex items-center gap-2"><span class="text-xl">🌐</span> Network & Location</h4>
+    <div class="space-y-2 text-sm"><p><b>IP:</b> <span class="font-mono bg-gray-200 px-1 rounded">${esc(user.ip)}</span> (${esc(user.ipSource||'-')})</p><p><b>Location:</b> ${esc(user.location)}</p><p><b>ISP/Org:</b> ${esc(dd.ipOrg||'-')}</p><p><b>Connection:</b> ${esc(dd.net||'-')}</p></div>
+  </div>
+  <div class="bg-gray-50 p-4 rounded-xl border border-gray-200">
+    <h4 class="font-bold text-primary mb-3 flex items-center gap-2"><span class="text-xl">📱</span> Device & Hardware Forensics</h4>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-4 gap-y-2 text-sm">
+      <p class="text-lg font-bold text-gray-800 col-span-1 md:col-span-2">Model: <span class="text-primary">${esc(finalModel)}</span></p>
+      <p><b>Platform:</b> ${esc(dd.platform||'-')}</p><p><b>Screen:</b> ${esc(dd.screen||'-')}</p>
+      <p><b>CPU Cores:</b> ${esc(dd.cores||'-')} | <b>RAM:</b> ${esc(dd.memory||'-')}</p><p><b>Battery:</b> ${esc(dd.battery||'-')}</p>
+      <p><b>Language:</b> ${esc(dd.lang||'-')} | <b>Timezone:</b> ${esc(dd.tz||'-')}</p>
+      <p class="col-span-1 md:col-span-2"><b>GPU Renderer:</b> <span class="text-xs">${esc(dd.gpu||'-')}</span></p>
+    </div>
+    <div class="mt-4 pt-3 border-t border-gray-200"><p class="text-xs mb-1 text-gray-500"><b>Canvas Hash (Incognito Detection):</b></p><div class="fingerprint-hash">${esc(dd.canvasHash||'Not Collected')}</div><p class="text-xs mb-1 mt-2 text-gray-500"><b>Audio Hash (Hardware ID):</b></p><div class="fingerprint-hash">${esc(dd.audioHash||'Not Collected')}</div></div>
+  </div>`;
+
+  if(user.event==='Test Submitted'){
+    html+=`
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+      <div class="bg-green-50 p-3 rounded-xl border border-green-200 text-center"><div class="text-xs text-green-600 font-bold mb-1">✅ Sahi</div><div class="text-2xl font-black text-green-700">${correctList.length}</div></div>
+      <div class="bg-red-50 p-3 rounded-xl border border-red-200 text-center"><div class="text-xs text-red-600 font-bold mb-1">❌ Galat</div><div class="text-2xl font-black text-red-700">${wrongList.length}</div></div>
+      <div class="bg-gray-50 p-3 rounded-xl border border-gray-200 text-center"><div class="text-xs text-gray-600 font-bold mb-1">⚪ Left</div><div class="text-2xl font-black text-gray-700">${questionsData.length - correctList.length - wrongList.length}</div></div>
+      <div class="bg-primary/10 p-3 rounded-xl border border-primary/30 text-center"><div class="text-xs text-primary font-bold mb-1">🎯 Accuracy</div><div class="text-2xl font-black text-primary">${accuracy}%</div></div>
+    </div>`;
+    if (doubtList.length > 0) {
+      html += `
+        <div class="bg-yellow-50 p-4 rounded-xl border-2 border-yellow-300">
+          <h4 class="font-bold text-yellow-800 mb-2">⚠️ Doubt Analysis (${doubtList.length} questions)</h4>
+          <p class="text-sm text-yellow-700 mb-2">In questions pe 3+ option changes ya 60s+ laga — weak areas:</p>
+          <div class="flex flex-wrap gap-1">${doubtList.map(n => `<span class="bg-yellow-200 text-yellow-900 px-2 py-1 rounded text-xs font-bold">Q${n}</span>`).join('')}</div>
+        </div>`;
+    }
+    html+=`
+    <div class="bg-white p-4 rounded-xl border-2 border-primary/30">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 gap-4">
+        <h4 class="font-bold text-primary flex items-center gap-2"><span class="text-xl">📝</span> Question-wise Breakdown</h4>
+        <div class="flex gap-2 w-full md:w-auto">
+          <button onclick="setModalFilter('all')" class="flex-1 md:flex-none px-4 py-1.5 rounded-lg text-sm font-bold border-2 transition-all ${currentModalFilter==='all'?'bg-primary text-white border-primary':'bg-gray-100 text-gray-700 border-transparent'}">All (${questionsData.length})</button>
+          <button onclick="setModalFilter('correct')" class="flex-1 md:flex-none px-4 py-1.5 rounded-lg text-sm font-bold border-2 transition-all ${currentModalFilter==='correct'?'bg-green-500 text-white border-green-500':'bg-green-50 text-green-700 border-transparent'}">Correct (${correctList.length})</button>
+          <button onclick="setModalFilter('wrong')" class="flex-1 md:flex-none px-4 py-1.5 rounded-lg text-sm font-bold border-2 transition-all ${currentModalFilter==='wrong'?'bg-red-500 text-white border-red-500':'bg-red-50 text-red-700 border-transparent'}">Wrong (${wrongList.length})</button>
+          <button onclick="setModalFilter('doubt')" class="flex-1 md:flex-none px-4 py-1.5 rounded-lg text-sm font-bold border-2 transition-all ${currentModalFilter==='doubt'?'bg-yellow-500 text-white border-yellow-500':'bg-yellow-50 text-yellow-700 border-transparent'}">Doubt (${doubtList.length})</button>
+        </div>
+      </div>
+      <div class="max-h-[500px] overflow-y-auto pr-2 space-y-4" id="modal-questions-container"></div>
+    </div>`;
+  } else {
+    html+=`<div class="bg-blue-50 p-4 rounded-xl border border-blue-100 text-sm text-blue-800 font-semibold text-center">User visited the website but did not start/submit the test.</div>`;
+  }
+  body.innerHTML=html;
+  if(user.event==='Test Submitted') renderModalQuestions(questionsData);
+  modal.classList.remove('hidden'); modal.classList.add('flex');
+};
+
+window.setModalFilter=function(f){ currentModalFilter=f; window.renderUserModal(); };
+
+function renderModalQuestions(allData){
+  const container=document.getElementById('modal-questions-container'); if(!container) return;
+  let filteredData=allData;
+  if(currentModalFilter==='correct') filteredData=allData.filter(d=>d.status==='correct');
+  else if(currentModalFilter==='wrong') filteredData=allData.filter(d=>d.status==='wrong');
+  else if(currentModalFilter==='doubt') filteredData=allData.filter(d=>d.doubt.level==='High');
+  filteredData.sort((a,b)=>a.qNum-b.qNum);
+  if(filteredData.length===0){ container.innerHTML='<p class="text-gray-500 text-center py-4">No questions match this filter.</p>'; return; }
+  let html='';
+  filteredData.forEach(d=>{
+    const {q,ans,qNum,status,ch,doubt,firstSeen}=d;
+    let statusBadge,rowBg,borderCol;
+    if(status==='correct'){ statusBadge=`<span class="px-2 py-0.5 rounded bg-green-200 text-green-800 text-[10px] font-bold uppercase tracking-wider">✅ Correct</span>`; rowBg='bg-green-50/50'; borderCol='border-green-200'; }
+    else if(status==='wrong'){ statusBadge=`<span class="px-2 py-0.5 rounded bg-red-200 text-red-800 text-[10px] font-bold uppercase tracking-wider">❌ Wrong</span>`; rowBg='bg-red-50/50'; borderCol='border-red-200'; }
+    else { statusBadge=`<span class="px-2 py-0.5 rounded bg-gray-200 text-gray-800 text-[10px] font-bold uppercase tracking-wider">Skipped</span>`; rowBg='bg-gray-50'; borderCol='border-gray-200'; }
+    
+    const doubtColor = doubt.level === 'High' ? 'bg-red-100 text-red-800' : doubt.level === 'Medium' ? 'bg-orange-100 text-orange-800' : doubt.level === 'Instant' ? 'bg-blue-100 text-blue-800' : 'bg-green-100 text-green-800';
+    let clickTraceStr='—';
+    if(ch.length){ clickTraceStr=ch.map(c=>{ const isObj=typeof c==='object'; const opt=isObj?c.opt:c; const time=isObj?` <span class="text-gray-400 text-[10px]">(${c.time}s)</span>`:''; return `<span class="inline-block bg-white border border-gray-300 px-1.5 py-0.5 rounded shadow-sm mb-1">${opt}${time}</span>`; }).join(' <span class="text-gray-400">➔</span> '); }
+    
+    html+=`<div class="p-4 rounded-xl border-l-4 ${borderCol} ${rowBg} border border-gray-100 shadow-sm flex flex-col gap-2">
+      <div class="flex justify-between items-start gap-2"><div class="font-bold text-gray-800 text-sm md:text-base leading-snug">Q${qNum}. ${fmtQuestion(q.q)}</div><div class="flex flex-col items-end gap-1 flex-shrink-0">${statusBadge}</div></div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs md:text-sm mt-1">
+        <div class="text-gray-600"><b>Your Answer:</b> ${ans?`<span class="${status==='wrong'?'hl-wrong':'hl-correct'}">${ans}) ${esc(q.o[LETTERS.indexOf(ans)])}</span>`:'<span class="italic text-gray-400">Not Attempted</span>'}</div>
+        <div class="text-gray-600"><b>Correct Answer:</b> <span class="hl-correct">${q.a}) ${esc(q.o[LETTERS.indexOf(q.a)])}</span></div>
+      </div>
+      <div class="mt-2 pt-2 border-t border-gray-200/50 flex flex-col gap-2">
+        <div class="flex flex-wrap items-center gap-2 text-[11px]">
+          <span class="px-2 py-0.5 rounded font-bold ${doubtColor}">🎯 Doubt: ${doubt.level}</span>
+          <span class="px-2 py-0.5 rounded bg-gray-200 text-gray-700">🔄 ${doubt.changes} changes</span>
+          <span class="px-2 py-0.5 rounded bg-gray-200 text-gray-700">⏱️ ${doubt.timeSpent}s on question</span>
+          ${firstSeen!==null?`<span class="px-2 py-0.5 rounded bg-gray-200 text-gray-700">🕐 first seen @ ${firstSeen}s</span>`:''}
+        </div>
+        <div class="text-[11px] text-gray-500"><b>Click Trace:</b> ${clickTraceStr}</div>
+      </div></div>`;
+  });
+  container.innerHTML=html;
+}
+
+window.closeModal=function(){ const m=document.getElementById('userModal'); m.classList.add('hidden'); m.classList.remove('flex'); };
+window.exportToCSV=function(){
+  if(globalAdminData.length===0) return alert("No data to export!");
+  let csvContent="data:text/csv;charset=utf-8,Date,Event,Name,Score,Correct,Wrong,Skipped,Clicks,TabSwitches,RightClicks,CopyAttempts,Time,IP,Location,Device,CanvasHash\n";
+  globalAdminData.forEach(row=>{ const escapedName=`"${row.name}"`; const ts=row.behavioralData?row.behavioralData.tabSwitches:0; const rc=row.behavioralData?row.behavioralData.rightClicks:0; const ca=row.behavioralData?row.behavioralData.copyAttempts:0; const canvas=row.deviceDetails?row.deviceDetails.canvasHash:'-'; const model=row.deviceModel||(row.deviceDetails?row.deviceDetails.model:'Unknown'); csvContent+=`${row.timestamp},${row.event},${escapedName},${row.score},${row.correct},${row.wrong},${row.unattempted},${row.totalClicks},${ts},${rc},${ca},${row.timeTaken},${row.ip},${row.location},${model},${canvas}\n`; });
+  const encodedUri=encodeURI(csvContent); const link=document.createElement("a");
+  link.setAttribute("href",encodedUri); link.setAttribute("download","hindi_paper4_forensics.csv");
+  document.body.appendChild(link); link.click(); document.body.removeChild(link);
+};
+</script>
+</body>
+</html>
